@@ -91,7 +91,7 @@ export default function KhaoSanPage() {
         { q: "What time does Khao San Road get busy?", a: "It usually peaks after 22:00 and is loudest on Friday and Saturday. Soi Rambuttri gets going earlier and stays calmer." },
         { q: "Is Khao San Road safe at night?", a: "It is crowded rather than dangerous. Keep your bag zipped on the strip and watch ATM fees and friendly bar tabs, which is where people overpay." },
       ]} />
-      <Related links={[{ href: "/bangkok/", label: "Bangkok" }, { href: "/bangkok/muay-thai/", label: "Muay Thai" }, { href: "/bangkok/areas/", label: "Other Bangkok areas" }, { href: "/bangkok/getting-around/", label: "Getting around" }]} />
+      <Related links={[{ href: "/bangkok/", label: "Bangkok" }, { href: "/bangkok/songkran/", label: "Songkran nightlife" }, { href: "/bangkok/muay-thai/", label: "Muay Thai" }, { href: "/bangkok/areas/", label: "Other Bangkok areas" }, { href: "/bangkok/getting-around/", label: "Getting around" }]} />
     </PageShell>
   );
 }
