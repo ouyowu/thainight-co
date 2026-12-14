@@ -1,8 +1,10 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -18,6 +20,15 @@ export default function AlcazarShowPage() {
       title="Alcazar Show Pattaya (2026) – Prices, Times & Tips"
       lead="Alcazar is Pattaya’s better-value cabaret: about 70 minutes, four shows a day, VIP seats around 900 THB."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Show times", value: "Usually 17:00, 18:30, 20:00 and 21:30" },
+          { label: "Length", value: "About 70 minutes" },
+          { label: "Seats", value: "VIP about 900 THB; skip street “VIP” at 700, often far back" },
+          { label: "Getting there", value: "Northbound 2nd Road baht bus, about 15 THB" },
+        ]}
+      />
+
       <Section title="Ticket prices 2026">
         <PriceTable
           caption="Alcazar ticket prices 2026"
@@ -73,6 +84,7 @@ export default function AlcazarShowPage() {
           { href: "/pattaya/baht-bus/", label: "Baht bus" },
         ]}
       />
+      <StickyBookBar link="alcazarPattaya" price="VIP about 900 THB" />
     </PageShell>
   );
 }

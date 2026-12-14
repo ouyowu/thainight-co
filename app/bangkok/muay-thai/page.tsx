@@ -1,8 +1,10 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -18,6 +20,15 @@ export default function MuayThaiBangkokPage() {
       title="Muay Thai Tickets in Bangkok (2026) – Rajadamnern vs Lumpinee"
       lead="A live fight card is one of the best nights out in Bangkok. Pick the stadium by night and location, pick the seat by how close you want to be."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Fight nights", value: "Rajadamnern most nights; Lumpinee strongest Fri–Sat" },
+          { label: "Start", value: "Usually 18:00–19:00. Confirm the card on the day" },
+          { label: "Door prices", value: "1,000–2,500 THB; online is often lower" },
+          { label: "Third class", value: "Door only, not sold in advance" },
+        ]}
+      />
+
       <Section title="The two big stadiums">
         <PriceTable
           caption="Rajadamnern vs Lumpinee"
@@ -117,6 +128,7 @@ export default function MuayThaiBangkokPage() {
           { href: "/pattaya/night-activities/", label: "Muay Thai in Pattaya" },
         ]}
       />
+      <StickyBookBar link="muayThaiBangkok" price="From 1,000 THB" />
     </PageShell>
   );
 }

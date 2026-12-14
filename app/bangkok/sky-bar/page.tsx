@@ -1,5 +1,6 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
@@ -17,6 +18,15 @@ export default function SkyBarPage() {
       title="Sky Bar Bangkok (2026) – Dress Code, Prices & Booking"
       lead="Sky Bar at lebua, State Tower, is Bangkok’s most famous rooftop: river views from about 247 m up, made famous by The Hangover Part II. It’s also one of the most expensive drinks in the city."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Dress code", value: "Smart casual, enforced: no flip-flops, sportswear, or sleeveless shirts for men" },
+          { label: "Arrive", value: "30–45 minutes before sunset for the rail" },
+          { label: "Reservations", value: "Deposit taken off the bill; free changes up to 72 hours before" },
+          { label: "Weather", value: "Rain and wind can close the deck, especially May–October" },
+        ]}
+      />
+
       <Section title="Dress code (enforced)">
         <Bullets>
           <li><strong>Not allowed:</strong> athletic wear, swimwear, sleeveless shirts for men, flip-flops and beach slippers.</li>
