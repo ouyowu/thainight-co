@@ -69,6 +69,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
   "/chiang-mai/boutique-hotels/": "2026-10-14",
   "/chiang-mai/couples-hotels/": "2026-10-14",
   "/chiang-mai/night-markets/": "2026-10-10",
+  "/chiang-mai/first-night/": "2026-12-16",
   "/chiang-mai/nimman-nightlife/": "2026-10-10",
   "/chiang-mai/old-city-nightlife/": "2026-10-10",
   "/phuket/": "2026-10-13",

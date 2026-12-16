@@ -86,7 +86,7 @@ export default function RcaClubsPage() {
         </p>
       </StayNearby>
 
-      <h2 className="text-lg font-semibold text-foreground">FAQ</h2>
+      <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">FAQ</h2>
       <FaqList
         items={[
           {

@@ -81,4 +81,22 @@ export const photos = {
     credit: "Pexels",
     href: "https://www.pexels.com/photo/30594686/",
   },
+  cmSundayMarket: {
+    src: "/images/cm-sunday-market.webp",
+    alt: "Food stalls lit up at the Chiang Mai Sunday night market",
+    credit: "Christophe95 / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Chiang_Mai_Sunday_Night_Market_3.jpg",
+  },
+  cmNightBazaar: {
+    src: "/images/cm-night-bazaar.webp",
+    alt: "Chiang Mai Night Bazaar lit up with lanterns and stall signs",
+    credit: "calflier001 / Wikimedia Commons (CC BY-SA 2.0)",
+    href: "https://commons.wikimedia.org/wiki/File:CHIANG_MAI_NIGHT_BAZAAR_THAILAND_FEB_2012_(6869571256).jpg",
+  },
+  cmNawaratBridge: {
+    src: "/images/cm-nawarat-bridge.webp",
+    alt: "Nawarat Bridge over the Ping River in Chiang Mai, lit at night",
+    credit: "Rinto Jiang / Wikimedia Commons (public domain)",
+    href: "https://commons.wikimedia.org/wiki/File:Nawarat_Bridge_1.jpg",
+  },
 } as const satisfies Record<string, Photo>;

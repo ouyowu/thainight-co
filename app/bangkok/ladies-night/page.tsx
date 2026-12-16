@@ -25,7 +25,7 @@ export default function BangkokLadiesNightPage() {
         .
       </p>
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Treat it as a visitor concept</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Treat it as a visitor concept</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>Useful if you want a normal bar/club evening, groups, or couples.</li>
                     <li>
@@ -39,7 +39,7 @@ export default function BangkokLadiesNightPage() {
         </ul>
       </section>
       <section>
-        <h2 className="text-lg font-semibold text-foreground">No calendar on this page</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">No calendar on this page</h2>
         <p className="mt-2">
           We do not publish a venue-by-venue ladies-night timetable. Names, nights, and “free drink”
           rules move. Verify on the day — venue social, the door, or{" "}
@@ -54,7 +54,7 @@ export default function BangkokLadiesNightPage() {
         </p>
       </section>
       <section>
-        <h2 className="text-lg font-semibold text-foreground">How to use it</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">How to use it</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>Soi 11 early if you want rooftops / mixed bars; clubs later (smart casual).</li>
           <li>RCA if you want a purpose-built club strip. Thonglor if you want upscale bars.</li>

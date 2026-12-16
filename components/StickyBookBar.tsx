@@ -12,11 +12,11 @@ export function StickyBookBar({ link, price, label = "Check tickets" }: StickyBo
   const href = affiliates[link];
   if (!hasAffiliate(href)) return null;
   return (
-    <div className="sticky-book-bar fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-3 border-t border-line bg-background/95 px-4 py-3 backdrop-blur md:hidden">
+    <div className="sticky-book-bar fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-3 border-t-[3px] border-accent bg-[#0f0c0a]/95 px-4 py-2.5 backdrop-blur md:hidden">
       <p className="text-sm font-semibold tabular-nums text-foreground">{price}</p>
       <a
         href={href}
-        className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-accent-ink"
+        className="sign sign-yellow font-sign flex min-h-11 items-center px-4 text-lg"
         target="_blank"
         rel="sponsored nofollow noopener"
       >

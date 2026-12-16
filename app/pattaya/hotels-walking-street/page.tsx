@@ -24,7 +24,7 @@ export default function HotelsWalkingStreetPage() {
       </p>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">The layout</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">The layout</h2>
         <div className="mt-3">
           <AreaSketch
             caption="Schematic: beach, Beach Road, Walking Street at the south end, Second Road inland, Central between them."
@@ -52,7 +52,7 @@ export default function HotelsWalkingStreetPage() {
       </section>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Central vs Beach Road vs Second Road</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Central vs Beach Road vs Second Road</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>
             <strong>Central Pattaya.</strong> Default. Between Beach Road and Second Road. Food,
@@ -78,7 +78,7 @@ export default function HotelsWalkingStreetPage() {
       </section>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Stay types</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Stay types</h2>
         <p className="mt-2">
           Types only. Example of type: a mid hotel a few sois off Beach Road with a 24-hour desk.
           No brand, no invented rate.
@@ -91,7 +91,7 @@ export default function HotelsWalkingStreetPage() {
       </section>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Timing and transport</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Timing and transport</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>
             First-timers: arrive Walking Street 21:30–22:00, full walk once, one sit. Details:{" "}

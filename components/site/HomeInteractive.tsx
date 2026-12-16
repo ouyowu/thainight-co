@@ -8,7 +8,6 @@ import { GuideCard } from "@/components/site/GuideCard";
 import { demoCategories, demoCities, demoGuides, guidesIn, type DemoCity, type DemoGuide } from "@/lib/demo-guides";
 import { LAST_UPDATED } from "@/lib/site";
 
-const teal = "#2bbbad";
 
 const iconCategories = ["Rooftops", "Shows", "Night markets", "Taxis", "First-timer", "Safety", "Areas"] as const;
 
@@ -44,23 +43,23 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
     <div>
         <form
           onSubmit={filter.applySearch}
-          className="relative z-20 mx-auto -mt-16 grid max-w-5xl gap-3 bg-white p-4 shadow-xl sm:-mt-20 sm:grid-cols-[1fr_180px_180px_auto] sm:items-end sm:px-5"
+          className="relative z-20 mx-auto -mt-16 grid max-w-5xl gap-3 bg-card p-4 sm:-mt-20 sm:grid-cols-[1fr_180px_180px_auto] sm:items-end sm:px-5"
         >
           <label className="block text-sm">
-            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-zinc-500">What</span>
+            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">What</span>
             <input
               value={filter.query}
               onChange={(event) => filter.setQuery(event.target.value)}
               placeholder="Rooftops, taxis, cabaret…"
-              className="w-full border border-zinc-200 px-3 py-3 text-base outline-none focus:border-accent"
+              className="w-full border border-line bg-background px-3 py-3 text-base outline-none focus:border-accent"
             />
           </label>
           <label className="block text-sm">
-            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-zinc-500">City</span>
+            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">City</span>
             <select
               value={filter.city}
               onChange={(event) => filter.setCity(event.target.value)}
-              className="w-full border border-zinc-200 bg-white px-3 py-3 text-base outline-none focus:border-accent"
+              className="w-full border border-line bg-background px-3 py-3 text-base outline-none focus:border-accent"
             >
               <option>All</option>
               {demoCities.map((city) => (
@@ -69,11 +68,11 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
             </select>
           </label>
           <label className="block text-sm">
-            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-zinc-500">Category</span>
+            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">Category</span>
             <select
               value={filter.category}
               onChange={(event) => filter.setCategory(event.target.value)}
-              className="w-full border border-zinc-200 bg-white px-3 py-3 text-base outline-none focus:border-accent"
+              className="w-full border border-line bg-background px-3 py-3 text-base outline-none focus:border-accent"
             >
               <option>All</option>
               {demoCategories.map((category) => (
@@ -81,20 +80,20 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
               ))}
             </select>
           </label>
-          <button type="submit" className="bg-accent px-6 py-3 text-sm font-semibold tracking-wide text-white">
+          <button type="submit" className="sign sign-yellow font-sign px-6 py-2 text-xl">
             Search
           </button>
-          <p className="text-sm text-zinc-500 sm:col-span-4">Search opens a guide when there is one match. Otherwise the cards below update.</p>
+          <p className="text-sm text-muted sm:col-span-4">Search opens a guide when there is one match. Otherwise the cards below update.</p>
         </form>
 
-      <div className="relative z-20 mx-auto -mt-2 max-w-5xl bg-white px-2 py-4 shadow-md sm:px-4">
+      <div className="relative z-20 mx-auto -mt-2 max-w-5xl bg-card px-2 py-4 sm:px-4">
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-7">
           {iconCategories.map((category) => (
             <button
               key={category}
               type="button"
               onClick={() => pickCategory(category)}
-              className="flex flex-col items-center gap-2 px-2 py-3 text-sm text-zinc-700 hover:text-accent"
+              className="flex flex-col items-center gap-2 px-2 py-3 text-sm text-foreground hover:text-accent"
             >
               <CategoryIcon name={category} />
               <span>{category}</span>
@@ -104,8 +103,7 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
       </div>
 
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-        <p className="script-face text-center text-3xl text-accent">discover</p>
-        <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">Most popular categories</h2>
+        <h2 className="font-sign text-center text-4xl sm:text-5xl">Most popular categories</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {categoryCards.map((card) => (
             <a key={card.href} href={card.href} className="group block">
@@ -126,16 +124,15 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
 
       <section className="bg-card py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <p className="script-face text-center text-3xl text-accent">find out</p>
-          <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">How it works</h2>
+          <h2 className="font-sign text-center text-4xl sm:text-5xl">How it works</h2>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {steps.map((step) => (
-              <article key={step.n} className="relative bg-white px-6 pb-8 pt-10 text-center shadow-sm">
-                <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 bg-white px-3 text-lg font-semibold text-accent">
+              <article key={step.n} className="relative bg-card px-6 pb-8 pt-10 text-center">
+                <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 bg-card px-3 text-lg font-semibold text-accent">
                   {step.n}.
                 </span>
                 <h3 className="text-lg font-semibold">{step.title}</h3>
-                <p className="mt-3 text-sm leading-6 text-zinc-500">{step.body}</p>
+                <p className="mt-3 text-sm leading-6 text-muted">{step.body}</p>
               </article>
             ))}
           </div>
@@ -148,17 +145,16 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
         </div>
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 mx-auto flex max-w-6xl flex-col justify-center px-4 py-16 text-white sm:px-6 sm:py-20">
-          <h2 className="max-w-xl text-3xl font-bold leading-tight sm:text-5xl">Walking Street, shows and how to get there</h2>
-          <a href="/pattaya/areas/walking-street/" className="mt-6 inline-flex w-fit bg-accent px-5 py-3 text-sm font-semibold text-white">
+          <h2 className="font-sign max-w-xl text-4xl leading-none sm:text-6xl">Walking Street, shows and how to get there</h2>
+          <a href="/pattaya/areas/walking-street/" className="sign sign-yellow font-sign mt-6 inline-flex w-fit px-5 py-2 text-xl">
             View guide
           </a>
         </div>
       </section>
 
       <section id="listings" className="mx-auto max-w-6xl scroll-mt-28 px-4 py-16 sm:px-6">
-        <p className="script-face text-center text-3xl text-accent">checkout</p>
-        <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">Guides to open</h2>
-        <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-6 text-zinc-500 sm:text-base">
+        <h2 className="font-sign text-center text-4xl sm:text-5xl">Guides to open</h2>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-6 text-muted sm:text-base">
           Published Thai Night guides. No phone numbers or review scores.
         </p>
         {filter.filtered.length === 0 ? (
@@ -171,21 +167,21 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
           </div>
         )}
         {filter.filtered.length > cards.length ? (
-          <p className="mt-6 text-center text-sm text-zinc-500">
+          <p className="mt-6 text-center text-sm text-muted">
             Showing {cards.length} of {filter.filtered.length}. Narrow the search to open one guide.
           </p>
         ) : null}
       </section>
 
-      <section className="bg-[#f7f7f7]">
+      <section className="bg-card">
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 sm:px-6 md:grid-cols-2">
           <GuideMedia guide={soi} className="h-72" sizes="(max-width: 768px) 100vw, 50vw" />
           <div>
-            <h2 className="text-3xl font-bold leading-tight sm:text-4xl">Know before you go.</h2>
-            <p className="mt-4 text-sm leading-7 text-zinc-600 sm:text-base">
+            <h2 className="font-sign text-4xl leading-none sm:text-5xl">Know before you go.</h2>
+            <p className="mt-4 text-sm leading-7 text-muted sm:text-base">
               Free guides for first-timers and returning visitors. No paid rankings. Confirm prices, hours and dress codes on the spot.
             </p>
-            <a href="/bangkok/first-timer/" className="mt-6 inline-flex bg-accent px-5 py-3 text-sm font-semibold text-white">
+            <a href="/bangkok/first-timer/" className="sign sign-yellow font-sign mt-6 inline-flex px-5 py-2 text-xl">
               View guide
             </a>
             <PhotoCredit guide={soi} />
@@ -199,35 +195,33 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
         </div>
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative z-10 px-4 py-16 text-center text-white sm:py-20">
-          <p className="script-face text-3xl">plan the night</p>
-          <h2 className="mt-1 text-3xl font-bold sm:text-5xl">Shows, markets and taxi prices</h2>
+          <h2 className="font-sign text-4xl sm:text-6xl">Shows, markets and taxi prices</h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-white/85 sm:text-base">
             Cabaret tickets, night-market days and airport taxi ranges are already written up. Open the guide, then confirm on the day.
           </p>
-          <a href="/prices/" className="mt-6 inline-flex px-6 py-3 text-sm font-semibold text-white" style={{ background: teal }}>
+          <a href="/prices/" className="sign sign-green font-sign mt-6 inline-flex px-6 py-2 text-xl">
             Open prices
           </a>
         </div>
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p className="script-face text-center text-3xl text-accent">read our</p>
-        <h2 className="text-center text-3xl font-bold sm:text-4xl">Latest guides</h2>
+        <h2 className="font-sign text-center text-4xl sm:text-5xl">Latest guides</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {posts.map((guide) => (
             <article key={guide.href}>
               <a href={guide.href} className="block">
                 <div className="relative">
                   <GuideMedia guide={guide} className="h-52" sizes="(max-width: 768px) 100vw, 33vw" />
-                  <span className="absolute left-3 top-3 bg-accent px-2 py-1 text-center text-xs font-bold leading-tight text-white">
+                  <span className="absolute left-3 top-3 bg-accent px-2 py-1 text-center text-xs font-bold leading-tight text-accent-ink">
                     {LAST_UPDATED}
                   </span>
                 </div>
-                <p className="mt-3 text-sm text-zinc-500">
+                <p className="mt-3 text-sm text-muted">
                   {guide.city} · {guide.category}
                 </p>
                 <h3 className="mt-1 text-xl font-semibold">{guide.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-zinc-600">{guide.description}</p>
+                <p className="mt-2 text-sm leading-6 text-muted">{guide.description}</p>
               </a>
               <PhotoCredit guide={guide} />
             </article>
@@ -237,7 +231,7 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
 
       <section className="bg-card py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <h2 className="text-center text-3xl font-bold">Cities</h2>
+          <h2 className="font-sign text-center text-4xl sm:text-5xl">Cities</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {demoCities.map((city) => {
               const sample = guidesIn(city)[0];
@@ -248,8 +242,7 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
                   </div>
                   <div className="absolute inset-0 bg-black/40" />
                   <div className="relative flex h-full flex-col justify-end p-4">
-                    <p className="script-face text-2xl">guides in</p>
-                    <p className="text-2xl font-bold">{city}</p>
+                    <p className="font-sign text-3xl">{city}</p>
                     <p className="text-sm">{guidesIn(city).length} guides</p>
                   </div>
                 </a>
@@ -266,7 +259,7 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
 
 function EmptyGuides() {
   return (
-    <div className="mt-8 border border-zinc-200 bg-zinc-50 p-6 text-sm leading-6">
+    <div className="mt-8 border border-line bg-card p-6 text-sm leading-6">
       <p>No guide matches that search. Open a city hub:</p>
       <ul className="mt-3 space-y-1">
         {demoCities.map((city) => (

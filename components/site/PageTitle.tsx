@@ -19,15 +19,17 @@ export function PageTitle({
           <GuideMedia guide={guide} className="h-full" sizes="100vw" priority />
         </div>
       ) : (
-        <div className="absolute inset-0 bg-[#2a2a2a]" />
+        <div className="absolute inset-0 bg-card" />
       )}
-      <div className="absolute inset-0 bg-black/50" />
-      <div className="relative z-10 mx-auto max-w-4xl px-4 py-16 text-center text-white">
-        <h1 className="text-3xl font-bold tracking-tight text-pretty sm:text-5xl">{title}</h1>
-        <div className="mt-4">
+      <div className="absolute inset-0 bg-gradient-to-b from-black/30 to-background" />
+      <div className="relative z-10 mx-auto max-w-4xl px-4 py-14 text-center text-white">
+        <h1 className="sign sign-yellow font-sign inline-block -rotate-1 px-4 py-3 text-3xl leading-none text-pretty sm:px-6 sm:text-5xl">
+          {title}
+        </h1>
+        <div className="mt-5">
           <Crumbs path={path} onDark />
         </div>
-        {updated ? <p className="mt-3 text-sm text-white/80">Last updated: {updated}</p> : null}
+        {updated ? <p className="mt-3 text-sm text-white/85">Last updated: {updated}</p> : null}
       </div>
     </section>
   );
