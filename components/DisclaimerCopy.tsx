@@ -6,7 +6,7 @@ export function DisclaimerCopy({ heading = "h2" }: DisclaimerCopyProps) {
   return (
     <section>
       {heading === "h2" ? (
-        <h2 className="text-lg font-semibold text-foreground">Disclaimer</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Disclaimer</h2>
       ) : null}
       <p className={heading === "h2" ? "mt-2" : undefined}>
         Thai Night provides general information about nightlife areas in Bangkok and Pattaya.

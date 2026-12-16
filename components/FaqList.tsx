@@ -9,7 +9,7 @@ export function FaqList({ items }: { items: FaqItem[] }) {
       <FaqJsonLd items={items} />
       {items.map((item) => (
         <section key={item.q}>
-          <h2 className="text-lg font-semibold text-foreground">{item.q}</h2>
+          <h2 className="text-lg font-semibold text-accent">{item.q}</h2>
           <p className="mt-2">{item.a}</p>
         </section>
       ))}

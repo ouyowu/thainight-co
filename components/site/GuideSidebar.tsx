@@ -54,9 +54,9 @@ export function GuideSidebar({ path }: { path: string }) {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search guides"
-            className="min-w-0 flex-1 border border-zinc-200 px-3 py-2 text-sm outline-none focus:border-accent"
+            className="min-w-0 flex-1 border border-line bg-card px-3 py-2 text-sm outline-none focus:border-accent"
           />
-          <button type="submit" className="bg-accent px-3 py-2 text-sm font-semibold text-white">
+          <button type="submit" className="bg-accent px-3 py-2 text-sm font-semibold text-accent-ink">
             Search
           </button>
         </form>
@@ -94,7 +94,7 @@ export function GuideSidebar({ path }: { path: string }) {
                 <a href={guide.href} className="font-semibold leading-5 hover:text-accent">
                   {guide.title}
                 </a>
-                <p className="text-zinc-500">{guide.city}</p>
+                <p className="text-muted">{guide.city}</p>
               </li>
             ))}
           </ul>

@@ -27,6 +27,7 @@ const LABELS: Record<string, string> = {
   "muay-thai": "Muay Thai",
   "dinner-cruise": "Dinner cruise",
   "night-markets": "Night markets",
+  "first-night": "First night",
   "ladies-night": "Ladies night",
   "bar-types": "Bar types",
   "where-to-stay": "Where to stay",

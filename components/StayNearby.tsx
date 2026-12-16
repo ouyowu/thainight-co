@@ -13,7 +13,7 @@ export function StayNearby({ label, link, children }: StayNearbyProps) {
   if (!hasAffiliate(affiliates[link])) return null;
   return (
     <section>
-      <h2 className="text-lg font-semibold text-foreground">Stay nearby</h2>
+      <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Stay nearby</h2>
       {children}
       <div className="mt-3">
         <HotelCta label={label} link={link} />

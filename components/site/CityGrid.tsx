@@ -26,23 +26,23 @@ export function CityGrid({ cards }: { cards: DemoGuide[] }) {
     <div>
       <form
         onSubmit={onSubmit}
-        className="mb-10 grid gap-3 border border-zinc-100 bg-white p-4 shadow-sm sm:grid-cols-[1fr_200px_auto] sm:items-end"
+        className="mb-10 grid gap-3 border border-line bg-card p-4 sm:grid-cols-[1fr_200px_auto] sm:items-end"
       >
         <label className="block text-sm">
-          <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-zinc-500">What</span>
+          <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">What</span>
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Rooftops, taxis, markets…"
-            className="w-full border border-zinc-200 px-3 py-3 text-base outline-none focus:border-accent"
+            className="w-full border border-line bg-background px-3 py-3 text-base outline-none focus:border-accent"
           />
         </label>
         <label className="block text-sm">
-          <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-zinc-500">Category</span>
+          <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">Category</span>
           <select
             value={category}
             onChange={(event) => setCategory(event.target.value)}
-            className="w-full border border-zinc-200 bg-white px-3 py-3 text-base outline-none focus:border-accent"
+            className="w-full border border-line bg-background px-3 py-3 text-base outline-none focus:border-accent"
           >
             <option>All</option>
             {categories.map((item) => (
@@ -50,12 +50,12 @@ export function CityGrid({ cards }: { cards: DemoGuide[] }) {
             ))}
           </select>
         </label>
-        <button type="submit" className="bg-accent px-6 py-3 text-sm font-semibold text-white">
+        <button type="submit" className="bg-accent px-6 py-3 text-sm font-semibold text-accent-ink">
           Search
         </button>
       </form>
       {filtered.length === 0 ? (
-        <p className="border border-zinc-200 bg-zinc-50 p-6 text-sm leading-6">
+        <p className="border border-line bg-card p-6 text-sm leading-6">
           No guide in this city matches that search. Clear the filter or open another city from the sidebar.
         </p>
       ) : (

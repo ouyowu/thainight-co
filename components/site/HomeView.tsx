@@ -26,35 +26,53 @@ const cityIntros = [
   },
 ] as const;
 
+const firstNight = demoGuides.find((guide) => guide.href === "/chiang-mai/first-night/")!;
+const citySign = ["sign-green", "sign-cream", "sign-red", "sign-yellow"] as const;
+
 export function HomeView() {
   return (
     <div>
-      <section className="relative">
-        <div className="relative min-h-[520px] sm:min-h-[600px]">
-          <div className="absolute inset-0">
-            <GuideMedia guide={demoGuides[0]} className="h-full" sizes="100vw" priority />
-          </div>
-          <div className="absolute inset-0 bg-black/45" />
-          <div className="relative z-10 mx-auto max-w-4xl px-4 pb-28 pt-16 text-center text-white sm:pb-32 sm:pt-20">
-            <p className="script-face text-3xl text-white/90 sm:text-5xl">explore</p>
-            <h1 className="mt-2 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 opacity-45">
+          <GuideMedia guide={firstNight} className="h-full" sizes="100vw" priority />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background" />
+        <div className="relative z-10 mx-auto grid max-w-5xl grid-cols-[3.5rem_1fr] gap-3 px-4 pb-24 pt-8 sm:grid-cols-[5rem_1fr] sm:gap-5 sm:px-6 sm:pb-32 sm:pt-14">
+          <p className="sign sign-red row-span-3 flex justify-center gap-2 px-2 py-4 [writing-mode:vertical-rl]">
+            <span className="font-sign text-xl sm:text-3xl">After dark</span>
+            <span lang="th" className="font-thai border-r-2 border-white/50 pr-1 text-sm sm:text-base">
+              เที่ยวกลางคืน
+            </span>
+          </p>
+          <div className="sign sign-cream -rotate-1 px-4 py-4 sm:px-6">
+            <h1 className="font-sign text-3xl leading-none sm:text-5xl">
               Thailand Nightlife Guides 2026: Bangkok, Pattaya, Chiang Mai and Phuket
             </h1>
-            <p className="mx-auto mt-4 max-w-3xl text-sm leading-6 text-white/90 sm:text-base">
+            <p className="mt-3 text-sm leading-6 sm:text-base">
               Practical nightlife guides for Bangkok, Pattaya, Chiang Mai and Phuket: rooftop bars, clubs, Muay Thai,
               cabaret shows, night markets, real 2026 prices and common scams.
             </p>
-            <ul className="mx-auto mt-6 grid max-w-3xl gap-3 text-left sm:grid-cols-2">
-              {cityIntros.map((city) => (
-                <li key={city.href} className="bg-black/40 px-3 py-2 text-sm leading-5">
-                  <a href={city.href} className="font-semibold underline">
-                    {city.name}
-                  </a>
-                  <span> — {city.text}</span>
-                </li>
-              ))}
-            </ul>
           </div>
+          <a
+            href={firstNight.href}
+            className="sign sign-yellow ml-0 grid grid-cols-[auto_1fr] items-center gap-x-4 px-4 py-3 sm:ml-8"
+          >
+            <span className="font-sign row-span-2 text-4xl tabular-nums leading-none sm:text-5xl">17:30</span>
+            <span className="font-sign text-lg leading-tight sm:text-2xl">{firstNight.title}</span>
+            <span lang="th" className="font-thai text-sm">
+              ประตูท่าแพ → ตลาด → แม่น้ำปิง
+            </span>
+          </a>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {cityIntros.map((city, index) => (
+              <li key={city.href}>
+                <a href={city.href} className={`sign ${citySign[index]} block px-3 py-2`}>
+                  <span className="font-sign block text-xl leading-tight">{city.name}</span>
+                  <span className="text-sm leading-5">{city.text}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
       <Suspense fallback={null}>

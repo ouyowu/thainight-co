@@ -41,8 +41,8 @@ export function Header() {
   }
 
   return (
-    <div className="sticky top-0 z-40 bg-white">
-      <div className="border-b border-zinc-100 text-xs text-zinc-500">
+    <div className="sticky top-0 z-40 bg-background/95 backdrop-blur">
+      <div className="border-b border-line text-xs text-muted">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2 sm:px-6">
           <p>Practical nightlife guides · English</p>
           <Link href="/about/" className="hover:text-foreground">
@@ -50,13 +50,12 @@ export function Header() {
           </Link>
         </div>
       </div>
-      <header className="border-b border-zinc-100">
+      <header className="border-b border-line">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-4 py-4 sm:px-6">
-          <Link href="/" className="shrink-0 leading-none">
-            <span className="text-2xl font-bold tracking-tight text-foreground">Thai Night</span>
-            <span className="script-face ml-1 text-xl text-accent">guides</span>
+          <Link href="/" className="sign sign-yellow font-sign shrink-0 px-2.5 py-1 text-xl leading-none">
+            Thai Night
           </Link>
-          <nav aria-label="Primary" className="hidden items-center gap-6 text-[13px] font-medium tracking-wide xl:flex">
+          <nav aria-label="Primary" className="font-sign hidden items-center gap-6 text-base font-bold xl:flex">
             {nav.map((item) => {
               const here = pathname.endsWith("/") ? pathname : `${pathname}/`;
               const active = item.href === "/" ? here === "/" : here === item.href || here.startsWith(item.href);
@@ -70,18 +69,18 @@ export function Header() {
           <div className="flex items-center gap-2">
             <button
               type="button"
-              className="border border-zinc-200 px-3 py-2 text-sm"
+              className="min-h-11 border border-line px-3 py-2 text-sm"
               aria-expanded={searchOpen}
               onClick={() => setSearchOpen((open) => !open)}
             >
               Search
             </button>
-            <Link href="/bangkok/first-timer/" className="hidden bg-accent px-4 py-2 text-sm font-semibold text-white sm:inline-block">
+            <Link href="/bangkok/first-timer/" className="sign sign-red font-sign hidden px-3 py-1.5 text-base sm:inline-block">
               First-timer guide
             </Link>
             <button
               type="button"
-              className="border border-zinc-200 px-3 py-2 text-sm xl:hidden"
+              className="min-h-11 border border-line px-3 py-2 text-sm xl:hidden"
               aria-expanded={menuOpen}
               onClick={() => setMenuOpen((open) => !open)}
             >
@@ -90,7 +89,7 @@ export function Header() {
           </div>
         </div>
         {searchOpen ? (
-          <form onSubmit={onSearch} className="border-t border-zinc-100 px-4 py-3 sm:px-6" role="search">
+          <form onSubmit={onSearch} className="border-t border-line px-4 py-3 sm:px-6" role="search">
             <div className="mx-auto flex max-w-6xl">
               <label className="sr-only" htmlFor="site-search">
                 Search guides
@@ -100,16 +99,16 @@ export function Header() {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search guides"
-                className="min-w-0 flex-1 border border-zinc-200 px-3 py-3 text-base outline-none focus:border-accent"
+                className="min-w-0 flex-1 border border-line bg-card px-3 py-3 text-base outline-none focus:border-accent"
               />
-              <button type="submit" className="bg-accent px-5 py-3 text-sm font-semibold text-white">
+              <button type="submit" className="bg-accent px-5 py-3 text-sm font-semibold text-accent-ink">
                 Search
               </button>
             </div>
           </form>
         ) : null}
         {menuOpen ? (
-          <nav aria-label="Mobile" className="grid gap-1 border-t border-zinc-100 px-4 py-3 text-sm xl:hidden">
+          <nav aria-label="Mobile" className="grid gap-1 border-t border-line px-4 py-3 text-sm xl:hidden">
             {nav.map((item) => (
               <Link key={item.href} href={item.href} className="py-2" onClick={() => setMenuOpen(false)}>
                 {item.label}

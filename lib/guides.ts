@@ -63,6 +63,7 @@ export const pattayaAreas = [
 
 export const chiangMaiGuides = [
   { href: "/chiang-mai/first-timer/", label: "First-timer guide" },
+  { href: "/chiang-mai/first-night/", label: "Your first night (route)" },
   { href: "/chiang-mai/where-to-stay/", label: "Where to stay for nightlife" },
   { href: "/chiang-mai/luxury-hotels/", label: "Luxury hotels" },
   { href: "/chiang-mai/boutique-hotels/", label: "Boutique hotels" },
