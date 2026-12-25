@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Phuket Beach Clubs 2026 – Minimum Spend, Prices & Which to Choose",
-  "Phuket beach clubs compared for 2026: Catch, Café del Mar, XANA, Dream Beach Club and Bimi — minimum spend, cocktail prices, hours and how to book a daybed.",
+  "Phuket beach clubs compared for 2026: Catch, Café del Mar, XANA and Bimi — minimum spend, cocktail prices, hours and how to book a daybed.",
   "/phuket/beach-clubs/",
 );
 
@@ -25,7 +25,6 @@ export default function PhuketBeachClubsPage() {
           rows={[
             ["Catch Beach Club", "Bang Tao", "about 6,000–8,000", "350–500"],
             ["Café del Mar", "Kamala", "about 3,000–5,000", "350–500"],
-            ["Dream Beach Club", "Layan", "about 3,000–6,000", "350–500"],
             ["XANA Beach Club", "Bang Tao (Angsana)", "about 2,500–4,000", "300–450"],
             ["Bimi Beach Club", "Rawai", "No minimum, walk-in", "250–400"],
           ]}
