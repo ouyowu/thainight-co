@@ -36,7 +36,7 @@ export default function ChiangMaiCouplesHotelsPage() {
           ]}
         />
         <p className="text-sm text-muted">
-          Ranges checked 14 October 2026. Entry rates are not the private-pool suite. Confirm on
+          Ranges checked 14 October 2026. On 25 December 2026, Agoda’s lowest room at the Four Seasons was about ฿30,500–31,300 on a March, a June and a September 2027 night, above the band below. Entry rates are not the private-pool suite. Confirm on
           the spot. Thai Night does not rank hotels and does not take payment for placement. Each hotel button opens Agoda with that hotel shown first.
         </p>
         <Bullets>

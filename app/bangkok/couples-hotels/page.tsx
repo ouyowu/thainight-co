@@ -42,7 +42,7 @@ export default function BangkokCouplesHotelsPage() {
         />
         <p className="text-sm text-muted">
           Ranges checked 14 October 2026. On 25 December 2026, Agoda’s lowest room at The Siam for a
-          February 2027 night was about ฿23,700, above the band; a June night was about ฿19,200. Confirm on the spot. Thai Night does not rank hotels
+          February 2027 night was about ฿23,700, above the band; a June night was about ฿19,200. Capella showed one room left on both nights, at about ฿35,900 and about ฿33,000, above its band; that may not be its entry room. Confirm on the spot. Thai Night does not rank hotels
           and does not take payment for placement. Each hotel button opens Agoda with that hotel shown first.
         </p>
         <Bullets>
