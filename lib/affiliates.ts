@@ -35,7 +35,8 @@ const AGODA_HOTEL = {
   mandarinOrientalBangkok: agodaHotel("10713"),
   fourSeasonsBangkok: agodaHotel("8634385"),
   siamHotelBangkok: agodaHotel("296765"),
-  capellaBangkok: agodaHotel("16997294"),
+  // 98324922 read from agoda.com/capella-bangkok on 25 December 2026; the October id no longer pinned the hotel.
+  capellaBangkok: agodaHotel("98324922"),
   pillarsSuitesBangkok: agodaHotel("1266554"),
   fourSeasonsChiangMai: agodaHotel("10742"),
   pillarsHouseChiangMai: agodaHotel("288296"),
