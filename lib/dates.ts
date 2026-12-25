@@ -91,7 +91,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
   "/thailand/": "2026-10-15",
   "/thailand/alcohol-ban-days-2026/": "2026-10-15",
   "/koh-samui/where-to-stay/": "2026-10-15",
-  "/thailand/esim-for-tourists/": "2026-10-14",
+  "/thailand/esim-for-tourists/": "2026-12-25",
   "/scams/": "2026-10-15",
   "/budgets/": "2026-10-15",
   "/cash/": "2026-10-09",

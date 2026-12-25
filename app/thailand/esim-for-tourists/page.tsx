@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Thailand eSIM for Tourists 2026",
-  "Tourist eSIM options for Thailand: Airalo and Nomad ranges checked in October 2026, plus the Klook Thailand eSIM. Confirm the price on the seller page.",
+  "Tourist eSIM options for Thailand: Airalo and Nomad ranges checked in December 2026, plus the Klook Thailand eSIM. Confirm the price on the seller page.",
   "/thailand/esim-for-tourists/",
 );
 
@@ -16,7 +16,7 @@ export default function TouristEsimPage() {
     <PageShell
       path="/thailand/esim-for-tourists/"
       title="Thailand eSIM for Tourists (2026)"
-      lead="Buy a travel eSIM before you fly, install it on Wi-Fi, and turn it on when you land. You need data for Grab, maps and hotel messages. Prices below are the sellers’ own USD lists on 14 October 2026."
+      lead="Buy a travel eSIM before you fly, install it on Wi-Fi, and turn it on when you land. You need data for Grab, maps and hotel messages. Prices below are the sellers’ own USD lists on 25 December 2026."
     >
       <Section title="What to buy">
         <p>
@@ -33,24 +33,24 @@ export default function TouristEsimPage() {
         </Bullets>
       </Section>
 
-      <Section title="Published prices, 14 October 2026">
+      <Section title="Published prices, 25 December 2026">
         <PriceTable
           caption="Airalo and Nomad Thailand eSIM prices"
           headers={["Plan", "Airalo", "Nomad"]}
           rows={[
-            ["Small short plan", "1 GB / 3 days, US$4", "1 GB / 7 days, US$5"],
-            ["A few gigabytes", "3 GB / 7 days, US$6; 5 GB / 7 days, US$7", "3 GB / 30 days, US$6; 5 GB / 30 days, US$8"],
-            ["10 GB", "US$10 for 7 days; US$10.50 for 15 days; US$11 for 30 days", "US$10 for 30 days"],
-            ["Unlimited, 10 days", "US$31", "US$15, marked on sale"],
-            ["Larger bundle", "50 GB / 30 days, US$27.50", "50 GB / 10 days, US$15"],
+            ["Small short plan", "1 GB / 3 days, US$4", "1 GB / 7 days, US$4"],
+            ["A few gigabytes", "3 GB / 7 days, US$6; 5 GB / 7 days, US$7", "3 GB / 30 days, US$5; 5 GB / 30 days, US$7"],
+            ["10 GB", "US$9 for 7 days; US$10 for 15 days; US$11 for 30 days", "US$9 for 30 days"],
+            ["Unlimited, 3 days", "US$9", "US$8"],
+            ["Unlimited, 10 days", "US$25", "US$13"],
+            ["Larger bundle", "50 GB / 30 days, US$27", "50 GB / 10 days, US$12"],
           ]}
         />
         <p className="text-sm text-muted">
           Airalo figures are from the Thailand eSIM store (fixed-data list and the unlimited list)
           at airalo.com/thailand-esim. Nomad figures are from the Thailand plan list at
-          nomadesim.com/thailand-eSIM. Both change. Confirm on the seller page before you pay.
-          Airalo’s unlimited 3-day plan was US$9.50 on the same page; it is left out of the table
-          because Nomad did not list a matching 3-day unlimited price.
+          nomadesim.com/thailand-eSIM. Both change: ten of these fourteen prices were higher on 14 October 2026, by up to US$6. Confirm on the seller
+          page before you pay.
         </p>
       </Section>
 
@@ -87,7 +87,7 @@ export default function TouristEsimPage() {
         items={[
           {
             q: "How much is a Thailand eSIM in 2026?",
-            a: "On 14 October 2026, Airalo listed 1 GB for 3 days at US$4 and 10 GB for 30 days at US$11. Nomad listed 1 GB for 7 days at US$5 and 10 GB for 30 days at US$10. Confirm on the seller page.",
+            a: "On 25 December 2026, Airalo listed 1 GB for 3 days at US$4 and 10 GB for 30 days at US$11. Nomad listed 1 GB for 7 days at US$4 and 10 GB for 30 days at US$9. Confirm on the seller page.",
           },
           {
             q: "Should I buy the eSIM before I fly?",

@@ -17,7 +17,7 @@ export default function AirportTaxiPricePage() {
     <PageShell
       path="/pattaya/bangkok-airport-to-pattaya-taxi-price/"
       title="Bangkok Airport to Pattaya Taxi Price (2026)"
-      lead="Short answer: expect about 1,200–1,700 THB for a car from Suvarnabhumi (BKK) to Pattaya, plus motorway tolls. The airport bus costs about 120–160 THB but runs only a few times a day."
+      lead="Short answer: expect about 1,200–1,700 THB for a car from Suvarnabhumi (BKK) to Pattaya, plus motorway tolls. The airport bus costs about 140–160 THB but runs only a few times a day."
     >
       <Section title="2026 prices compared">
         <PriceTable
@@ -28,7 +28,7 @@ export default function AirportTaxiPricePage() {
             ["Grab / Bolt", "About 1,200–1,500", "Live app price; rises with demand and rain"],
             ["Pre-booked private transfer", "From about 1,500", "Driver meets you with a sign; fixed price to the hotel door"],
             ["Driver offers inside arrivals", "Usually 1,500+", "Negotiable; check the car is licensed"],
-            ["Airport bus", "About 120–160 per person", "A few departures a day; about 2 hours"],
+            ["Airport bus", "About 140–160 per person", "A few departures a day; about 2 hours"],
           ]}
         />
         <p className="text-sm text-muted">
@@ -84,7 +84,7 @@ export default function AirportTaxiPricePage() {
 
       <Section title="Airport bus details">
         <Bullets>
-          <li>The state-run airport bus to Pattaya started in 2025. Recent guides put the fare at about 135 THB to North Pattaya and about 158 THB to Jomtien.</li>
+          <li>The state-run airport bus to Pattaya started in 2025. Guides in December 2026 put the fare at about 140 THB to North Pattaya and about 160 THB to Jomtien; the airport’s own page says about 140–190 THB.</li>
           <li>It leaves from Level 1, Gate 8. A few departures a day; published timetables differ between sources, so check the current one before you plan around it.</li>
           <li>Drop-offs are on Sukhumvit Road at North, Central and South Pattaya and Thepprasit; take a baht bus or Grab to your hotel.</li>
           <li>Private coach lines also run from the airport to Jomtien. Their timetables change; book or confirm the day before.</li>
@@ -121,7 +121,7 @@ export default function AirportTaxiPricePage() {
           { q: "How much is a taxi from Bangkok airport to Pattaya in 2026?", a: "Roughly 1,200–1,700 THB per car depending on how you book, plus Motorway 7 tolls paid at the exit booth." },
           { q: "Do Suvarnabhumi taxis use the meter to Pattaya?", a: "Usually not. The airport’s rules use the meter for short trips; longer trips like Pattaya are priced by agreement. Agree the fare before the car leaves." },
           { q: "Is Grab cheaper than a taxi to Pattaya?", a: "Often similar — about 1,200–1,500 THB — but Grab shows the price upfront, which avoids haggling." },
-          { q: "Is there a bus from Suvarnabhumi to Pattaya?", a: "Yes. The airport bus costs about 120–160 THB depending on the drop-off and takes about two hours, with only a few departures a day. It leaves from Level 1, Gate 8." },
+          { q: "Is there a bus from Suvarnabhumi to Pattaya?", a: "Yes. The airport bus costs about 140–160 THB depending on the drop-off and takes about two hours, with only a few departures a day. It leaves from Level 1, Gate 8." },
           { q: "How far is Pattaya from Suvarnabhumi?", a: "About 127 km by road, mostly on Motorway 7." },
           { q: "How long does it take?", a: "About 1.5–2 hours by car in normal traffic; Friday evenings and holidays are slower." },
         ]}
