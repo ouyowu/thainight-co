@@ -14,7 +14,7 @@ const CHECKED = "Prices checked 14 December 2026";
 
 export const metadata = pageMeta(
   "Chiang Mai First Night 2026: Tha Phae Gate, Night Market, River",
-  "Your first night in Chiang Mai: 17:30 at Tha Phae Gate, then the night market, then dinner by the Ping River. About ฿400–800 on foot; guided from US$20.41.",
+  "Your first night in Chiang Mai: 17:30 at Tha Phae Gate, then the night market, then dinner by the Ping River. About ฿400–800 on foot; guided from about US$21.",
   PATH,
 );
 
@@ -80,7 +80,7 @@ export default function ChiangMaiFirstNightPage() {
       path={PATH}
       title="Chiang Mai: your first night"
       showUpdated={false}
-      opening="Be at Tha Phae Gate at 17:30, walk into the night market, and end with dinner by the Ping River. On foot it costs about ฿400–800 per person; a guided version starts from US$20.41."
+      opening="Be at Tha Phae Gate at 17:30, walk into the night market, and end with dinner by the Ping River. On foot it costs about ฿400–800 per person; a guided version starts from about US$21."
     >
       <p className="text-sm text-muted">{CHECKED}. They change — confirm before you pay.</p>
 
@@ -92,7 +92,7 @@ export default function ChiangMaiFirstNightPage() {
           rel="sponsored nofollow noopener"
         >
           <span>Book the guided night</span>
-          <span className="whitespace-nowrap tabular-nums">from US$20.41</span>
+          <span className="whitespace-nowrap tabular-nums">from about US$21</span>
         </a>
         <p className="mt-2 text-sm text-muted">
           GetYourGuide: Chiang Mai night tuk-tuk tour with street food and markets.{" "}
@@ -109,7 +109,7 @@ export default function ChiangMaiFirstNightPage() {
           ["Start", "Tha Phae Gate, 17:30"],
           ["Route", "Gate → night market → Ping River dinner"],
           ["On foot", "About ฿400–800 per person"],
-          ["Guided", "From US$20.41"],
+          ["Guided", "From about US$21"],
           ["Sunday", "Sunday Walking Street"],
           ["Other nights", "Night Bazaar"],
         ]}
@@ -140,7 +140,7 @@ export default function ChiangMaiFirstNightPage() {
           },
           {
             q: "How much does a first night in Chiang Mai cost?",
-            a: "About ฿400–800 per person if you walk it yourself. A guided night tour starts from US$20.41 (prices checked 14 December 2026).",
+            a: "About ฿400–800 per person if you walk it yourself. A guided night tour starts from about US$21 (prices checked 14 December 2026).",
           },
           {
             q: "Is the Sunday Walking Street open every night?",
@@ -157,7 +157,7 @@ export default function ChiangMaiFirstNightPage() {
         ]}
       />
 
-      <StickyBookBar link="gygChiangMaiNightTour" price="Guided from US$20.41" label="Book" />
+      <StickyBookBar link="gygChiangMaiNightTour" price="Guided from about US$21" label="Book" />
     </PageShell>
   );
 }

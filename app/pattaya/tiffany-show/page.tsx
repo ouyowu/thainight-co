@@ -43,6 +43,10 @@ export default function TiffanyShowPage() {
           ]}
         />
         <CheckedNote />
+        <p className="text-sm text-muted">
+          On 25 December 2026 the cheapest ticket we found online was about 1,000 THB. Mezzanine seats at about 800–900 THB
+          were not listed that day; ask at the box office.
+        </p>
       </Section>
 
       <BookingBox title="Book Tiffany’s" items={[{ label: "Tiffany’s Show tickets", link: "cabaretPattaya" }]} />
@@ -79,7 +83,7 @@ export default function TiffanyShowPage() {
           { href: "/pattaya/baht-bus/", label: "Baht bus" },
         ]}
       />
-      <StickyBookBar link="cabaretPattaya" price="From about 800 THB" />
+      <StickyBookBar link="cabaretPattaya" price="Online from about 1,000 THB" />
     </PageShell>
   );
 }

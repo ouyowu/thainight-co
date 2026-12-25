@@ -62,7 +62,7 @@ const GYG = {
   alcazarPattaya: gyg("/pattaya-l182/pattaya-alcazar-cabaret-show-admission-ticket-t979815"),
   cabaretPhuket: gyg("/patong-l93618/phuket-simon-cabaret-show-tickets-optional-first-3-rows-t944502"),
   dinnerCruise: gyg("/bangkok-l169/bangkok-white-orchid-chao-phraya-dinner-cruise-free-beer-t616103"),
-  // Checked on getyourguide.com 16 December 2026; price US$20.41 from Yang's 14 December check.
+  // Checked on getyourguide.com 25 December 2026: lowest listed price US$20.83 (US$20.41 on 14 December), so the page says "about US$21".
   chiangMaiNightTour: gyg("/chiang-mai-l271/chiang-mai-evening-tuk-tuk-tour-with-dinner-markets-t1379845/"),
 };
 

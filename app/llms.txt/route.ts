@@ -10,6 +10,11 @@ export function GET() {
     return `## ${city}\n\n${lines.join("\n")}`;
   });
 
+  // Guides outside the four city sections (e.g. Koh Samui) still need a line.
+  const others = demoGuides
+    .filter((guide) => !(demoCities as readonly string[]).includes(guide.city))
+    .map((guide) => `- [${guide.title}](${SITE_URL}${guide.href}): ${guide.description}`);
+
   const body = `# ${SITE_NAME}
 
 > Practical nightlife guides for Bangkok, Pattaya, Phuket and Chiang Mai: areas, rooftop bars, Muay Thai, cabaret shows, night markets, taxi prices, budgets and scams. Prices checked ${LAST_UPDATED}. Thai Night does not cover adult-entertainment venues.
@@ -18,7 +23,7 @@ ${sections.join("\n\n")}
 
 ## Thailand-wide
 
-- [All prices](${SITE_URL}/prices/): Drink, ticket and transport prices across the four cities.
+${others.length ? `${others.join("\n")}\n` : ""}- [All prices](${SITE_URL}/prices/): Drink, ticket and transport prices across the four cities.
 - [Budgets](${SITE_URL}/budgets/): What a night out costs, from beer bars to shows.
 - [Scams](${SITE_URL}/scams/): Common nightlife and transport scams and how to avoid them.
 - [Safety](${SITE_URL}/safety/): Practical safety advice for nights out.
