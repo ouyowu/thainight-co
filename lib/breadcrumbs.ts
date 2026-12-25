@@ -1,4 +1,4 @@
-import { SITE_URL } from "@/lib/site";
+import { routes, SITE_URL } from "@/lib/site";
 
 const LABELS: Record<string, string> = {
   bangkok: "Bangkok",
@@ -7,6 +7,13 @@ const LABELS: Record<string, string> = {
   phuket: "Phuket",
   thailand: "Thailand",
   "koh-samui": "Koh Samui",
+  "soi-11-rooftop-bars": "Soi 11 rooftop bars",
+  "sky-bar": "Sky Bar",
+  "taxi-fare": "Taxi fares",
+  "tiffany-show": "Tiffany's Show",
+  "alcazar-show": "Alcazar Show",
+  "bangkok-airport-to-pattaya-taxi-price": "Airport to Pattaya taxi",
+  "baht-bus": "Baht bus",
   "jodd-fairs-vs-asiatique": "Jodd Fairs vs Asiatique",
   songkran: "Songkran",
   "alcohol-ban-days-2026": "Alcohol ban days 2026",
@@ -75,6 +82,8 @@ export function breadcrumbsFor(path: string): Crumb[] {
   let acc = "";
   for (const part of parts) {
     acc += `/${part}`;
+    // A parent with no page of its own (e.g. /koh-samui/) would be a dead link.
+    if (`${acc}/` !== path && !(routes as readonly string[]).includes(`${acc}/`)) continue;
     crumbs.push({
       name: LABELS[part] ?? part.replace(/-/g, " "),
       url: `${SITE_URL}${acc}/`,
