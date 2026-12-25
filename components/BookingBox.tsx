@@ -14,8 +14,8 @@ export function BookingBox({ title = "Book ahead", items }: BookingBoxProps) {
   const live = items.filter((item) => hasAffiliate(affiliates[item.link]));
   if (live.length === 0) return null;
   return (
-    <aside className="rounded-lg border border-accent/40 bg-accent/5 p-4">
-      <h2 className="text-base font-semibold text-foreground">{title}</h2>
+    <aside className="border-l-4 border-tarp bg-card p-4">
+      <h2 className="font-sign text-xl text-foreground">{title}</h2>
       <ul className="mt-2 space-y-1">
         {live.map((item) => {
           const alt = alternateSeller[item.link];
@@ -29,7 +29,7 @@ export function BookingBox({ title = "Book ahead", items }: BookingBoxProps) {
                     href={alt.href}
                     className="text-xs text-muted hover:text-accent"
                     target="_blank"
-                    rel="sponsored noopener"
+                    rel="sponsored nofollow noopener"
                   >
                     compare on {alt.seller}
                   </a>

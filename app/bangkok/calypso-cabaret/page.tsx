@@ -1,12 +1,14 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Calypso Cabaret Bangkok Tickets 2026 – Prices, Show Times & How to Get There",
+  "Calypso Cabaret Bangkok 2026 – Prices, Show Times & Getting There",
   "Calypso Cabaret at Asiatique in 2026: online vs walk-up ticket prices, dinner and cruise combos, show times, the free shuttle boat and the photo-tip trap.",
   "/bangkok/calypso-cabaret/",
 );
@@ -18,6 +20,15 @@ export default function CalypsoPage() {
       title="Calypso Cabaret Bangkok Tickets (2026)"
       lead="Booked online, a Calypso ticket is about 900 THB with a reserved seat; walk-up at the box office is about 1,200 THB with first-come seating. The show runs roughly an hour at Warehouse 3, Asiatique."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Price", value: "About 900 THB online (reserved seat), about 1,200 THB at the door" },
+          { label: "Show times", value: "Early show about 19:15–19:45; later show about 21:00–21:45 most months" },
+          { label: "Length", value: "About an hour, Warehouse 3, Asiatique" },
+          { label: "Getting there", value: "BTS Saphan Taksin → Sathorn Pier → free shuttle boat" },
+        ]}
+      />
+
       <Section title="2026 ticket prices">
         <PriceTable
           caption="Calypso Cabaret ticket prices 2026"
@@ -81,6 +92,7 @@ export default function CalypsoPage() {
           { href: "/bangkok/one-night-plan/", label: "One-night plans" },
         ]}
       />
+      <StickyBookBar link="cabaretBangkok" price="About 900 THB online" />
     </PageShell>
   );
 }

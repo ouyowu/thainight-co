@@ -3,6 +3,9 @@ import { Analytics } from "@/components/Analytics";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import "@fontsource/barlow-condensed/700.css";
+import "@fontsource/barlow-condensed/800.css";
+import "@fontsource/noto-sans-thai/600.css";
 import "./globals.css";
 
 const geistSans={variable:""};const geistMono={variable:""};

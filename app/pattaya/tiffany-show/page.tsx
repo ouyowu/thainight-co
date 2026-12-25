@@ -1,8 +1,10 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -18,6 +20,15 @@ export default function TiffanyShowPage() {
       title="Tiffany’s Show Pattaya (2026) – Prices, Times & Seats"
       lead="Pattaya’s best-known cabaret: a 75-minute production on Pattaya 2nd Road with three shows a night. Seats run from about 800 THB to over 2,000 THB."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Show times", value: "Usually 18:00, 19:30 and 21:00" },
+          { label: "Length", value: "About 75 minutes" },
+          { label: "Dress code", value: "Smart casual; beachwear and flip-flops are frowned on" },
+          { label: "Best value", value: "Mezzanine, about 800–900 THB" },
+        ]}
+      />
+
       <Section title="Ticket prices 2026">
         <PriceTable
           caption="Tiffany’s Show ticket prices 2026"
@@ -68,6 +79,7 @@ export default function TiffanyShowPage() {
           { href: "/pattaya/baht-bus/", label: "Baht bus" },
         ]}
       />
+      <StickyBookBar link="cabaretPattaya" price="From about 800 THB" />
     </PageShell>
   );
 }

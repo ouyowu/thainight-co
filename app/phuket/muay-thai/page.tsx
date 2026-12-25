@@ -1,13 +1,15 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Muay Thai Phuket 2026 – Bangla Boxing Stadium & Patong Stadium Tickets",
-  "Watching Muay Thai in Patong in 2026: Bangla Boxing Stadium vs Patong Boxing Stadium, fight nights, start times, ticket prices (about 1,500–1,900 THB) and how to book.",
+  "Muay Thai Phuket 2026 – Bangla Boxing & Patong Stadium Tickets",
+  "Muay Thai in Patong in 2026: Bangla Boxing Stadium vs Patong Boxing Stadium, fight nights, start times, tickets about 1,500–1,900 THB, and how to book.",
   "/phuket/muay-thai/",
 );
 
@@ -18,6 +20,14 @@ export default function PhuketMuayThaiPage() {
       title="Muay Thai in Phuket (2026) – Bangla & Patong Stadiums"
       lead="Two stadiums in Patong run tourist-friendly fight nights with the first bout around 21:00 — late enough to fit after dinner or a cabaret show. Stadium seats are about 1,500 THB, ringside about 1,800–1,900 THB."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "First bout", value: "About 21:00; doors 20:00–20:30" },
+          { label: "Price", value: "Stadium seat about 1,500 THB; ringside 1,800–1,900 THB" },
+          { label: "Fits", value: "After dinner or a cabaret show" },
+        ]}
+      />
+
       <Section title="The two stadiums">
         <PriceTable
           caption="Phuket Muay Thai stadiums 2026"
@@ -62,6 +72,7 @@ export default function PhuketMuayThaiPage() {
           { href: "/phuket/", label: "Phuket nightlife" },
         ]}
       />
+      <StickyBookBar link="muayThaiPhuket" price="From about 1,500 THB" />
     </PageShell>
   );
 }

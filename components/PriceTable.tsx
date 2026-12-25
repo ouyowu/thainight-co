@@ -8,16 +8,16 @@ type PriceTableProps = {
 
 export function PriceTable({ caption, headers, rows }: PriceTableProps) {
   return (
-    <div className="max-w-full overflow-x-auto rounded-lg border border-line">
+    <div className="board max-w-full overflow-x-auto">
       <table className="w-full table-fixed border-collapse text-left text-sm">
         {caption ? <caption className="sr-only">{caption}</caption> : null}
-        <thead className="bg-card">
+        <thead>
           <tr>
             {headers.map((header) => (
               <th
                 key={header}
                 scope="col"
-                className="border-b border-line px-2 py-2 font-semibold break-words text-foreground sm:px-3 sm:py-2.5"
+                className="board-label border-b border-dashed border-white/25 px-2 py-2 font-semibold break-words sm:px-3 sm:py-2.5"
               >
                 {header}
               </th>
@@ -26,11 +26,11 @@ export function PriceTable({ caption, headers, rows }: PriceTableProps) {
         </thead>
         <tbody>
           {rows.map((row, rowIndex) => (
-            <tr key={rowIndex} className="odd:bg-background even:bg-card/60">
+            <tr key={rowIndex}>
               {row.map((cell, index) => (
                 <td
                   key={`${rowIndex}-${index}`}
-                  className="border-b border-line px-2 py-2 align-top break-words sm:px-3 sm:py-2.5"
+                  className="border-b border-dashed border-white/15 px-2 py-2 align-top break-words text-white sm:px-3 sm:py-2.5"
                 >
                   {cell}
                 </td>

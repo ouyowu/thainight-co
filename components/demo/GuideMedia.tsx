@@ -13,7 +13,7 @@ type GuideMediaProps = {
 export function GuideMedia({ guide, className = "", sizes, priority, caption = false }: GuideMediaProps) {
   const photo = guidePhoto(guide);
   return (
-    <div className={`relative overflow-hidden bg-zinc-200 ${className}`} style={photo ? undefined : { background: guide.tone }}>
+    <div className={`relative overflow-hidden bg-card ${className}`} style={photo ? undefined : { background: guide.tone }}>
       {photo ? (
         <Image
           src={photo.src}
@@ -37,9 +37,9 @@ export function PhotoCredit({ guide }: { guide: DemoGuide }) {
   const photo = guidePhoto(guide);
   if (!photo) return null;
   return (
-    <p className="mt-1 text-xs leading-4 text-zinc-500">
+    <p className="mt-1 text-xs leading-4 text-muted">
       Photo:{" "}
-      <a href={photo.href} className="underline underline-offset-2 hover:text-zinc-800" rel="noreferrer">
+      <a href={photo.href} className="underline underline-offset-2 hover:text-foreground" rel="noreferrer">
         {photo.credit}
       </a>
     </p>

@@ -4,8 +4,8 @@ const TOUR_URL =
 
 export function SisterTour() {
   return (
-    <aside className="rounded-lg border border-line bg-card p-4">
-      <h2 className="text-base font-semibold text-foreground">Daytime: elephant sanctuary visit</h2>
+    <aside className="border-l-4 border-bottle bg-card p-4">
+      <h2 className="font-sign text-xl text-foreground">Daytime: elephant sanctuary visit</h2>
       <p className="mt-2">
         Before a night out, spend the day at an ethical elephant sanctuary outside Chiang Mai.{" "}
         <strong>ThaiEleHub</strong> runs day tours focused on bathing and feeding — no riding.{" "}

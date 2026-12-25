@@ -1,13 +1,21 @@
 @import "tailwindcss";
 
+/*
+ * Night-market light-box signs (design direction 3, 2026-12-16).
+ * Dark wall, cream light-box faces, and the three awning colours of a
+ * Chiang Mai stall: tarp red, turmeric yellow, bottle green.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #1c1c1c;
-  --muted: #6b7280;
-  --card: #f6f7f8;
-  --line: #e5e7eb;
-  --accent: #ff4b6e;
-  --accent-ink: #ffffff;
+  --background: #1c1714; /* the wall behind the signs */
+  --foreground: #fff4dc; /* light-box cream */
+  --muted: #c2b29c;
+  --card: #26201b;
+  --line: #4a3d35;
+  --accent: #f4c21b; /* turmeric: links and the one "press here" colour */
+  --accent-ink: #17110d;
+  --tarp: #d8322b;
+  --bottle: #1f7a48;
+  --chalk: #233229; /* price boards */
 }
 
 @theme inline {
@@ -18,38 +26,113 @@
   --color-line: var(--line);
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-tarp: var(--tarp);
+  --color-bottle: var(--bottle);
+  --color-chalk: var(--chalk);
+  --font-sans: "Avenir Next", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sign: "Barlow Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --font-thai: "Noto Sans Thai", "Sukhumvit Set", "Thonburi", sans-serif;
 }
 
 html {
   overflow-x: hidden;
+  color-scheme: dark;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-sans);
   overflow-x: hidden;
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
-.script-face,
-.demo-script {
-  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
-  font-style: italic;
+/* ---------- signs ---------- */
+
+.font-sign {
+  font-family: var(--font-sign);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.font-thai {
+  font-family: var(--font-thai);
+  font-weight: 600;
+  text-transform: none;
+}
+
+/* A lit light-box: cream frame, hard dark edge, soft glow in its own colour. */
+.sign {
+  --glow: rgb(255 244 220 / 0.25);
+  border: 3px solid #fff4dc;
+  color: #17110d;
+  box-shadow:
+    0 0 0 2px rgb(0 0 0 / 0.5),
+    0 0 24px var(--glow);
+}
+.sign-red {
+  --glow: rgb(216 50 43 / 0.5);
+  background: var(--tarp);
+  color: #fff;
+}
+.sign-yellow {
+  --glow: rgb(244 194 27 / 0.45);
+  background: var(--accent);
+  color: #17110d;
+}
+.sign-green {
+  --glow: rgb(31 122 72 / 0.5);
+  background: var(--bottle);
+  color: #fff;
+}
+.sign-cream {
+  background: #fff4dc;
+  color: #17110d;
+}
+a.sign,
+button.sign {
+  transition: box-shadow 0.15s ease;
+}
+a.sign:hover,
+button.sign:hover {
+  box-shadow:
+    0 0 0 2px rgb(0 0 0 / 0.5),
+    0 0 34px var(--glow);
+}
+
+/* A stall's chalk price board: wooden frame, green slate. */
+.board {
+  background: var(--chalk);
+  border: 6px solid #5b3b22;
+  box-shadow: inset 0 0 28px rgb(0 0 0 / 0.45);
+  color: #fff;
+}
+.board-label {
+  color: #cfe0d3;
 }
 
 .widget-title {
   margin-bottom: 1rem;
-  border-bottom: 1px solid #e5e7eb;
-  padding-bottom: 0.55rem;
-  font-size: 1.05rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.4rem;
+  font-family: var(--font-sign);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Room under the footer for the phone-only StickyBookBar. */
+@media (max-width: 47.99rem) {
+  body:has(.sticky-book-bar) {
+    padding-bottom: 4.5rem;
+  }
 }

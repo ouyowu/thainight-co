@@ -152,6 +152,17 @@ export const demoGuides: DemoGuide[] = [
     category: "Night markets",
     description:
       "Sunday Walking Street, Wualai Saturday market, Night Bazaar, Chang Phueak and Chiang Mai Gate — days, hours and how to bargain.",
+    image: "cmNightBazaar",
+    tone: "#3a2e22",
+  },
+  {
+    href: "/chiang-mai/first-night/",
+    title: "Chiang Mai: your first night",
+    city: "Chiang Mai",
+    category: "First-timer",
+    description:
+      "17:30 at Tha Phae Gate, then the night market, then dinner by the Ping River. Sunday and other-night versions, costs and the 18:00 anthem.",
+    image: "cmSundayMarket",
     tone: "#3a2e22",
   },
   {

@@ -1,9 +1,11 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { StayNearby } from "@/components/StayNearby";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StayNearby } from "@/components/StayNearby";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -19,6 +21,15 @@ export default function MaxMuayThaiPage() {
       title="Max Muay Thai Stadium Pattaya (2026) – Ticket Price"
       lead="A visitor ticket at Max Muay Thai Stadium is 1,500 THB for a VIP seat. That is the only published price. Front-row seats exist but are limited — ask which seat you are actually getting before you pay."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Fight nights", value: "Usually every night" },
+          { label: "Start", value: "Weekdays about 19:00, weekends about 19:45; doors an hour before" },
+          { label: "Ticket", value: "1,500 THB VIP seat, the only published price" },
+          { label: "Watch out", value: "Sellers outside the gate. Buy at the counter or online" },
+        ]}
+      />
+
       <Section title="Ticket price 2026">
         <PriceTable
           caption="Max Muay Thai Stadium ticket prices 2026"
@@ -105,6 +116,7 @@ export default function MaxMuayThaiPage() {
           { href: "/pattaya/baht-bus/", label: "Baht bus" },
         ]}
       />
+      <StickyBookBar link="muayThaiPattaya" price="1,500 THB VIP seat" />
     </PageShell>
   );
 }

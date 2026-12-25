@@ -1,8 +1,10 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -18,6 +20,15 @@ export default function SimonCabaretPage() {
       title="Simon Cabaret Phuket Tickets (2026)"
       lead="Phuket’s best-known cabaret: about 70 minutes on Sirirat Road in Patong, with shows at 18:00, 19:30 and 21:00. Online tickets start from about 800 THB."
     >
+      <KnowBeforeYouGo
+        items={[
+          { label: "Show times", value: "18:00, 19:30 and 21:00; doors about 30 minutes before" },
+          { label: "Length", value: "About 70 minutes" },
+          { label: "Price", value: "From about 800 THB online" },
+          { label: "Where", value: "8 Sirirat Road, Patong, a short Grab from Bangla Road" },
+        ]}
+      />
+
       <Section title="Tickets and seats">
         <PriceTable
           caption="Simon Cabaret tickets 2026"
@@ -67,6 +78,7 @@ export default function SimonCabaretPage() {
           { href: "/phuket/", label: "Phuket nightlife" },
         ]}
       />
+      <StickyBookBar link="cabaretPhuket" price="From about 800 THB" />
     </PageShell>
   );
 }

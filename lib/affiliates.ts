@@ -62,6 +62,8 @@ const GYG = {
   alcazarPattaya: gyg("/pattaya-l182/pattaya-alcazar-cabaret-show-admission-ticket-t979815"),
   cabaretPhuket: gyg("/patong-l93618/phuket-simon-cabaret-show-tickets-optional-first-3-rows-t944502"),
   dinnerCruise: gyg("/bangkok-l169/bangkok-white-orchid-chao-phraya-dinner-cruise-free-beer-t616103"),
+  // Checked on getyourguide.com 16 December 2026; price US$20.41 from Yang's 14 December check.
+  chiangMaiNightTour: gyg("/chiang-mai-l271/chiang-mai-evening-tuk-tuk-tour-with-dinner-markets-t1379845/"),
 };
 
 /** Klook affiliate site "Thai Night" (AID 139170). Klook tracks any klook.com URL that carries aid. */
@@ -111,6 +113,7 @@ export const affiliates = {
   rooftopBangkok: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_ROOFTOP_BANGKOK, KLOOK.rooftopBangkok),
   transferBangkokPattaya: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_TRANSFER_BKK_PATTAYA, KLOOK.transferBangkokPattaya),
   esim: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_ESIM, KLOOK.esim),
+  gygChiangMaiNightTour: GYG.chiangMaiNightTour,
   // GetYourGuide alternatives, shown next to the Klook button so readers can compare.
   gygMuayThaiBangkok: GYG.muayThaiBangkok,
   gygMuayThaiPattaya: GYG.muayThaiPattaya,

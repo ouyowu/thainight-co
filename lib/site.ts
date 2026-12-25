@@ -89,6 +89,7 @@ export const routes = [
   "/chiang-mai/boutique-hotels/",
   "/chiang-mai/couples-hotels/",
   "/chiang-mai/night-markets/",
+  "/chiang-mai/first-night/",
   "/chiang-mai/nimman-nightlife/",
   "/chiang-mai/old-city-nightlife/",
   "/phuket/",

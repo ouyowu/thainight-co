@@ -28,12 +28,10 @@ const legal = [
 
 export function Footer() {
   return (
-    <footer className="mt-auto bg-[#1b1b1b] text-zinc-300">
+    <footer className="mt-auto border-t-4 border-accent bg-[#120f0d] text-muted">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="text-lg font-semibold text-white">
-            Thai Night <span className="script-face text-accent">guides</span>
-          </p>
+          <p className="sign sign-yellow font-sign inline-block px-2.5 py-1 text-xl leading-none">Thai Night</p>
           <p className="mt-4 text-sm leading-7">
             Practical nightlife guides for Bangkok, Pattaya, Phuket and Chiang Mai.
           </p>
@@ -42,8 +40,8 @@ export function Footer() {
         <LinkColumn title="Guides" links={guides} />
         <LinkColumn title="About" links={legal} />
       </div>
-      <div className="border-t border-white/10">
-        <p className="mx-auto max-w-6xl px-4 py-5 text-sm leading-6 text-zinc-400 sm:px-6">
+      <div className="border-t border-line">
+        <p className="mx-auto max-w-6xl px-4 py-5 text-sm leading-6 text-muted sm:px-6">
           © Thai Night. Legal drinking age in Thailand is 20. Information is for general guidance only and may change.
           Confirm prices and conditions locally. We are not responsible for third-party venues or services.
         </p>
@@ -55,11 +53,11 @@ export function Footer() {
 function LinkColumn({ title, links }: { title: string; links: { href: string; label: string }[] }) {
   return (
     <div>
-      <h2 className="mb-4 border-b border-white/15 pb-2 text-base font-semibold text-white">{title}</h2>
+      <h2 className="font-sign mb-4 border-b border-line pb-2 text-lg text-foreground">{title}</h2>
       <ul className="space-y-2 text-sm">
         {links.map((item) => (
           <li key={item.href}>
-            <Link href={item.href} className="hover:text-white">
+            <Link href={item.href} className="hover:text-accent">
               {item.label}
             </Link>
           </li>

@@ -12,9 +12,13 @@ type Redirect = { source: string; destination: string; permanent: boolean; has?:
 
 const migrationRedirects: Redirect[] = onRootDomain
   ? [
-      // One canonical host: old Vercel URL and www go to the root domain.
-      { source: "/:path*", has: [{ type: "host", value: "thainight-co.vercel.app" }], destination: `${ROOT}/:path*`, permanent: true },
-      { source: "/:path*", has: [{ type: "host", value: "www.thainight.co" }], destination: `${ROOT}/:path*`, permanent: true },
+      // One canonical host: old Vercel URL and www go to the root domain in one hop.
+      // :path* drops the trailing slash, so pages get it back here; files (llms.txt,
+      // sitemap.xml, favicon.ico) match first and keep their exact path.
+      ...["thainight-co.vercel.app", "www.thainight.co"].flatMap((host) => [
+        { source: "/:file(.*\\.[a-z0-9]+)", has: [{ type: "host" as const, value: host }], destination: `${ROOT}/:file`, permanent: true },
+        { source: "/:path*", has: [{ type: "host" as const, value: host }], destination: `${ROOT}/:path*/`, permanent: true },
+      ]),
       // Planner routes keep working on the subdomain.
       ...["plan", "deals", "login", "privacy", "terms"].map((p) => ({
         source: `/${p}/:path*`,

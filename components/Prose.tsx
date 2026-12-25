@@ -22,7 +22,7 @@ export function Section({
 }) {
   return (
     <section>
-      <h2 id={id} className="text-lg font-semibold text-foreground">
+      <h2 id={id} className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">
         {title}
       </h2>
       <div className="mt-2 space-y-3">{children}</div>

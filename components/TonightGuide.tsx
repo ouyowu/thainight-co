@@ -26,7 +26,7 @@ export function TonightGuide({ city, children }: TonightGuideProps) {
     <PageShell path={path} title={`Tonight in ${city}`} showUpdated={false}>
       {children ?? <p className="text-sm text-muted">Last checked: {LAST_CHECKED}</p>}
       <section>
-        <h2 className="text-lg font-semibold text-foreground">What’s on this week</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">What’s on this week</h2>
         <p className="mt-2">
           We only list events we have confirmed. Nothing confirmed for this week yet — check venue
           social pages and the guides below.
@@ -34,7 +34,7 @@ export function TonightGuide({ city, children }: TonightGuideProps) {
       </section>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Regular weekly patterns</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Regular weekly patterns</h2>
         <div className="mt-3">
           <PriceTable
             caption="Regular weekly patterns"
@@ -45,7 +45,7 @@ export function TonightGuide({ city, children }: TonightGuideProps) {
       </section>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">How we update this page</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">How we update this page</h2>
         <p className="mt-2">
           We check major event aggregators, venue social pages, and recent visitor reports.
           Listings are not exhaustive and can change. Always verify on the day.
@@ -53,7 +53,7 @@ export function TonightGuide({ city, children }: TonightGuideProps) {
       </section>
 
       <section>
-        <h2 className="text-lg font-semibold text-foreground">Quick links</h2>
+        <h2 className="font-sign border-l-4 border-accent pl-3 text-2xl leading-tight text-foreground">Quick links</h2>
         <ul className="mt-2 space-y-1">
           <li>
             <Link href={firstTimer} className="text-accent hover:underline">
