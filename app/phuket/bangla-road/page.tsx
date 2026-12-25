@@ -16,14 +16,14 @@ export default function BanglaRoadPage() {
     <PageShell
       path="/phuket/bangla-road/"
       title="Bangla Road, Patong (2026) – Clubs, Prices & Tips"
-      lead="Bangla Road turns pedestrian around 18:00 and peaks from 23:00 to 01:00. The big clubs run until about 04:00. Expect a 500 THB cover at Illuzion; most others are free to enter."
+      lead="Bangla Road turns pedestrian around 18:00 and peaks from 23:00 to 01:00. The big clubs run until about 04:00. Expect a cover from about 500 THB at Illuzion, more on headline DJ nights; most others are free to enter."
     >
       <Section title="The main clubs">
         <PriceTable
           caption="Bangla Road clubs 2026"
           headers={["Club", "Cover (THB)", "Drinks (THB)", "Music · Hours"]}
           rows={[
-            ["Illuzion", "about 500", "Cocktails 350–500", "EDM, house, hip-hop · ~20:30–04:00"],
+            ["Illuzion", "from about 500; more on headline DJ nights", "Cocktails 350–500", "EDM, house, hip-hop · ~20:30–04:00"],
             ["Sugar Club", "Free most nights", "Cocktails 250–400", "Hip-hop · ~21:00–04:00"],
             ["Seduction", "Free most nights", "Cocktails 200–350", "EDM, Top 40 · ~22:00–04:00"],
             ["Tiger", "Free", "Beer 100–150", "Mixed, sports screens · ~20:00–04:00"],
@@ -58,7 +58,7 @@ export default function BanglaRoadPage() {
       <FaqList
         items={[
           { q: "What time does Bangla Road get busy?", a: "It closes to traffic around 18:00, fills from about 21:00 and peaks between 23:00 and 01:00." },
-          { q: "How much is entry to Illuzion Phuket?", a: "About 500 THB cover on most nights; other big Bangla clubs are usually free to enter." },
+          { q: "How much is entry to Illuzion Phuket?", a: "From about 500 THB on most nights, and 1,200 THB or more when a headline DJ plays; other big Bangla clubs are usually free to enter." },
           { q: "What time do Bangla Road clubs close?", a: "Big clubs run until about 04:00; many bars close around 02:00." },
         ]}
       />

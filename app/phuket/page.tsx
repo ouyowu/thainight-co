@@ -38,7 +38,7 @@ export default function PhuketPage() {
           rows={[
             ["Beer, Bangla Road bar", "100–200"],
             ["Cocktail, Bangla Road club", "200–500"],
-            ["Illuzion cover", "about 500"],
+            ["Illuzion cover", "from about 500"],
             ["Beach club minimum spend", "0–8,000 per group (varies by club)"],
             ["Grab within Patong", "150–300"],
           ]}
