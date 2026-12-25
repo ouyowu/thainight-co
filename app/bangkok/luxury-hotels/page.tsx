@@ -36,7 +36,9 @@ export default function BangkokLuxuryHotelsPage() {
           ]}
         />
         <p className="text-sm text-muted">
-          Ranges checked 14 October 2026. They move with the date. Confirm on the spot. Thai Night
+          Ranges checked 14 October 2026. On 25 December 2026, Agoda’s lowest room for a February
+          2027 night was about ฿28,000 at Mandarin Oriental and about ฿23,700 at The Siam, above the
+          bands below; a June night was inside them. Capella showed one room left on both nights, at about ฿35,900 and about ฿33,000, above its band; that may not be its entry room. They move with the date. Confirm on the spot. Thai Night
           does not rank hotels and does not take payment for placement. Each hotel button opens Agoda with that hotel shown first. Aman Nai Lert is not listed on Agoda, so its section keeps a Bangkok-wide search.
         </p>
         <Bullets>
