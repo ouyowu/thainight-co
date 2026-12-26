@@ -3,6 +3,7 @@
 export const bangkokGuides = [
   { href: "/bangkok/first-timer/", label: "First-timer guide" },
   { href: "/bangkok/songkran/", label: "Songkran nightlife 2027" },
+  { href: "/bangkok/new-years-eve/", label: "New Year’s Eve countdown 2027" },
   { href: "/bangkok/one-night-plan/", label: "One-night plans" },
   { href: "/bangkok/rooftop-bars/", label: "Rooftop bars" },
   { href: "/bangkok/soi-11-rooftop-bars/", label: "Soi 11 rooftop bars" },

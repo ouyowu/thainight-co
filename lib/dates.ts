@@ -21,6 +21,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
   "/bangkok/night-markets/": "2026-10-15",
   "/bangkok/jodd-fairs-vs-asiatique/": "2026-10-15",
   "/bangkok/songkran/": "2026-10-15",
+  "/bangkok/new-years-eve/": "2026-12-26",
   "/bangkok/ladies-night/": "2026-10-10",
   "/bangkok/bar-types/": "2026-10-10",
   "/bangkok/where-to-stay/": "2026-10-15",

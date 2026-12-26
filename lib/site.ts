@@ -41,6 +41,7 @@ export const routes = [
   "/bangkok/night-markets/",
   "/bangkok/jodd-fairs-vs-asiatique/",
   "/bangkok/songkran/",
+  "/bangkok/new-years-eve/",
   "/bangkok/ladies-night/",
   "/bangkok/bar-types/",
   "/bangkok/where-to-stay/",

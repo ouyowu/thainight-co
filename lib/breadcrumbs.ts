@@ -16,6 +16,7 @@ const LABELS: Record<string, string> = {
   "baht-bus": "Baht bus",
   "jodd-fairs-vs-asiatique": "Jodd Fairs vs Asiatique",
   songkran: "Songkran",
+  "new-years-eve": "New Year’s Eve",
   "alcohol-ban-days-2026": "Alcohol ban days 2026",
   "esim-for-tourists": "Tourist eSIM",
   "bangla-road": "Bangla Road",

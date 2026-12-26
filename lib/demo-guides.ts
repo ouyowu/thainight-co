@@ -442,6 +442,15 @@ export const demoGuides: DemoGuide[] = [
     tone: "#1c2430",
   },
   {
+    href: "/bangkok/new-years-eve/",
+    title: "New Year’s Eve countdown 2027",
+    city: "Bangkok",
+    category: "City guides",
+    description:
+      "31 December 2026 in Bangkok: BTS and MRT last trains after 2am, ICONSIAM’s 2,800 free walk-in places, One Bangkok and centralwOrld times.",
+    tone: "#1c2430",
+  },
+  {
     href: "/koh-samui/where-to-stay/",
     title: "Koh Samui where to stay",
     city: "Koh Samui",
