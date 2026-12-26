@@ -3,13 +3,13 @@ import { FaqList } from "@/components/FaqList";
 import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Calypso Cabaret Bangkok – Prices, Show Times & Getting There",
-  "Calypso Cabaret at Asiatique in 2026: online vs walk-up ticket prices, dinner and cruise combos, show times, the free shuttle boat and the photo-tip trap.",
+  "Calypso Cabaret at Asiatique: the three seat prices on the operator’s site, the two nightly show times, dinner combos, the free shuttle boat and the free photos after the show.",
   "/bangkok/calypso-cabaret/",
 );
 
@@ -18,12 +18,12 @@ export default function CalypsoPage() {
     <PageShell
       path="/bangkok/calypso-cabaret/"
       title="Calypso Cabaret Bangkok Tickets"
-      lead="Booked online, a Calypso ticket is about 900 THB with a reserved seat; walk-up at the box office is about 1,200 THB with first-come seating. The show runs roughly an hour at Warehouse 3, Asiatique."
+      lead="On the operator’s own site a Calypso seat is 900 THB (Standard), 1,700 THB (Premium) or 2,200 THB (VIP). There are two shows a night, 19:15 and 21:00, about an hour each, at Warehouse 3, Asiatique."
     >
       <KnowBeforeYouGo
         items={[
-          { label: "Price", value: "About 900 THB online (reserved seat), about 1,200 THB at the door" },
-          { label: "Show times", value: "Early show about 19:15–19:45; later show about 21:00–21:45 most months" },
+          { label: "Price", value: "900, 1,700 or 2,200 THB by seat on the operator’s site" },
+          { label: "Show times", value: "19:15 and 21:00, every day" },
           { label: "Length", value: "About an hour, Warehouse 3, Asiatique" },
           { label: "Getting there", value: "BTS Saphan Taksin → Sathorn Pier → free shuttle boat" },
         ]}
@@ -34,19 +34,23 @@ export default function CalypsoPage() {
           caption="Calypso Cabaret ticket prices 2026"
           headers={["Option", "Price (THB)", "Includes"]}
           rows={[
-            ["Show only, booked ahead", "about 900", "Reserved seat + soft drink"],
-            ["Show only, walk-up", "about 1,200", "First-come seating"],
-            ["VIP seating", "a few hundred more", "Front rows, alcoholic drink, snack"],
-            ["Thai dinner + classical dance + cabaret", "from about 1,500", "Set dinner before the show"],
-            ["Dinner cruise + cabaret", "from about 1,650–1,850", "Chao Phraya cruise and show"],
-            ["Photos with performers after", "about 100–200 each", "Cash only — agree first"],
+            ["Standard", "900 (regular price 1,200)", "Shared table for up to five"],
+            ["Premium", "1,700 (regular price 2,000)", "Private table for two, 32 seats a show"],
+            ["VIP", "2,200 (regular price 2,500)", "Front and centre, 12 seats a show"],
+            ["Thai dinner + classical dance + cabaret", "Priced on the operator’s site", "Set dinner before the show"],
+            ["Dinner cruise + cabaret", "Sold by cruise and ticket sites", "Chao Phraya cruise and show"],
+            ["Photos with performers after", "Free", "The operator says photos with the cast are always free"],
           ]}
         />
-        <CheckedNote />
+        <p className="text-sm text-muted">
+          Prices read from the operator’s site on 26 December 2026. It shows 1,200, 2,000 and
+          2,500 THB as crossed-out regular prices; we found no separate door price there, and did
+          not read the dinner or cruise combo prices.
+        </p>
       </Section>
 
       <BookingBox
-        title="Book ahead (cheaper than the door)"
+        title="Book ahead"
         items={[
           { label: "Calypso Cabaret tickets", link: "cabaretBangkok" },
           { label: "Dinner cruise + cabaret combo", link: "dinnerCruise" },
@@ -55,9 +59,9 @@ export default function CalypsoPage() {
 
       <Section title="Show times">
         <p>
-          Evening shows, with an early show around 19:15–19:45 and, in most months, a later show
-          around 21:00–21:45. The schedule changes by season — go by the time on your confirmation.
-          Latecomers can enter but can’t switch shows.
+          Two shows every day, at 19:15 and 21:00. The operator asks you to arrive 30 minutes
+          early; a free Thai classical dance is on before each show. Go by the time on your
+          confirmation.
         </p>
       </Section>
 
@@ -77,11 +81,22 @@ export default function CalypsoPage() {
         </p>
       </Section>
 
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://calypsocabaret.com/", label: "Calypso Cabaret (operator’s site)", note: "Shows at 7:15 PM and 9:00 PM daily at Asiatique The Riverfront, Warehouse 3; Standard 900, Premium 1,700 and VIP 2,200 THB per seat; arrive 30 minutes early; photos with the cast after the show are free; the show lasts one hour." },
+        ]}
+      >
+        <p>
+          Not found on the operator’s site: what a seat includes to drink, and the shuttle-boat timetable from Sathorn Pier.
+        </p>
+      </Sources>
+
       <FaqList
         items={[
-          { q: "How much is Calypso Cabaret in 2026?", a: "About 900 THB booked online with a reserved seat, about 1,200 THB walk-up. Dinner and cruise combos start around 1,500–1,850 THB." },
+          { q: "How much is Calypso Cabaret in 2026?", a: "On the operator’s site: Standard 900 THB, Premium 1,700 THB, VIP 2,200 THB per seat. Dinner combos are priced there too." },
           { q: "Where is Calypso Cabaret?", a: "Warehouse 3 at Asiatique The Riverfront, reached by free shuttle boat from Sathorn Pier." },
-          { q: "Can I take photos during the show?", a: "Photos without flash are generally allowed; video and flash are not. Photos with performers afterwards cost a tip." },
+          { q: "Can I take photos during the show?", a: "Photos without flash are generally allowed; video and flash are not. Photos with the performers after the show are free, the operator says." },
         ]}
       />
 

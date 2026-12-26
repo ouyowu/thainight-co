@@ -3,7 +3,7 @@ import { FaqList } from "@/components/FaqList";
 import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, CheckedNote, Related, Section, Sources } from "@/components/Prose";
 import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
@@ -68,6 +68,17 @@ export default function AlcazarShowPage() {
           more polished production. Compare: <A href="/pattaya/cabaret-shows/">cabaret show tickets</A>.
         </p>
       </Section>
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://www.alcazarthailand.com/", label: "Alcazar Show (operator’s site)", note: "VVIP Experience 1,800 THB, with a snack and drink, meet and greet, and unlimited photos with performers. It is the only ticket listed there." },
+        ]}
+      >
+        <p>
+          Not found on the operator’s site: the VIP price, the show times, the length, and what photos cost with other tickets.
+        </p>
+      </Sources>
 
       <FaqList
         items={[

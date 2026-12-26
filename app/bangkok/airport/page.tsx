@@ -2,7 +2,7 @@ import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -92,6 +92,18 @@ export default function BangkokAirportPage() {
           { label: "Thailand eSIM (works on landing)", link: "esim" },
         ]}
       />
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/304", label: "Suvarnabhumi Airport: Public Taxi", note: "Taxi counter on Floor 1 between Gate 4 and Gate 7; an additional 50 THB charge; tolls paid by the passenger." },
+          { href: "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK", label: "Suvarnabhumi Airport: ways to transport to and from the airport", note: "Taxis run 24 hours; the Airport Rail Link station is on Level B1 and runs 05:30–24:00." },
+        ]}
+      >
+        <p>
+          The fares and totals on this page are checked on the two airport-to-Sukhumvit pages it links to.
+        </p>
+      </Sources>
 
       <FaqList
         items={[

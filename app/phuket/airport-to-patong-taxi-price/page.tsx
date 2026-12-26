@@ -3,7 +3,7 @@ import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { StayNearby } from "@/components/StayNearby";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -70,7 +70,7 @@ export default function PhuketAirportPatongPage() {
 
       <Section title="The Smart Bus">
         <Bullets>
-          <li>Flat 100 THB per person, paid to the driver on board. There is no ticket counter.</li>
+          <li>Flat 100 THB per person, paid on board: tap a contactless card, scan the QR code with a Thai banking app, or pay cash. There is no ticket counter. The operator also sells a day pass.</li>
           <li>The route runs down the west coast: airport, Thalang, Cherngtalay and Laguna, Surin, Kamala, Patong, Karon, Kata, Phromthep and Rawai.</li>
           <li>The operator lists the first bus from the airport at 08:15 and the last airport bus to Patong at 23:30. Timetables have changed over the years; check the Phuket Smart Bus site or Phuket OneMap, which shows live bus positions, on the day.</li>
           <li>About 90 minutes to Patong. It stops on the main road, so add a walk or a short ride to the hotel.</li>
@@ -110,6 +110,17 @@ export default function PhuketAirportPatongPage() {
           <A href="/phuket/bangla-road/">Bangla Road</A>.
         </p>
       </Section>
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://phuketsmartbus.com/payment/", label: "Phuket Smart Bus: payment", note: "Airport to Patong and Rawai 100 THB flat; contactless cards, QR and cash accepted on board; a day pass exists." },
+        ]}
+      >
+        <p>
+          No official source found for the 100 THB airport taxi surcharge or the taxi, Grab and transfer ranges on this page. The Smart Bus timetable is published as images, so first and last departures were not rechecked.
+        </p>
+      </Sources>
 
       <FaqList
         items={[

@@ -3,7 +3,7 @@ import { FaqList } from "@/components/FaqList";
 import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
@@ -18,14 +18,14 @@ export default function TiffanyShowPage() {
     <PageShell
       path="/pattaya/tiffany-show/"
       title="Tiffany’s Show Pattaya – Prices, Times & Seats"
-      lead="Pattaya’s best-known cabaret: a 75-minute production on Pattaya 2nd Road with three shows a night. Seats run from about 800 THB to over 2,000 THB."
+      lead="Pattaya’s best-known cabaret: a 75-minute production on Pattaya 2nd Road with three shows a night. A bank’s promotion page lists regular prices of 1,200 to 2,800 THB; online sellers often charge less."
     >
       <KnowBeforeYouGo
         items={[
           { label: "Show times", value: "Usually 18:00, 19:30 and 21:00" },
           { label: "Length", value: "About 75 minutes" },
           { label: "Dress code", value: "Smart casual; beachwear and flip-flops are frowned on" },
-          { label: "Best value", value: "Mezzanine, about 800–900 THB" },
+          { label: "Cheapest seat", value: "Mezzanine" },
         ]}
       />
 
@@ -34,18 +34,17 @@ export default function TiffanyShowPage() {
           caption="Tiffany’s Show ticket prices 2026"
           headers={["Seat", "Price (THB)", "Worth it?"]}
           rows={[
-            ["Mezzanine", "about 800–900", "Fine view from above; best value"],
-            ["VIP Silver", "about 1,000–1,100", "Main floor, further back"],
-            ["VIP Standard", "about 1,200–1,300", "Good middle seats"],
-            ["VIP Gold", "about 1,600–1,800", "Closer, better sightlines"],
-            ["VIP Diamond", "about 2,000–2,200", "Front rows"],
-            ["Ticket + hotel transfer", "about 1,300–2,500", "Handy outside Central Pattaya"],
+            ["Mezzanine", "1,200", "View from above; the cheapest seat"],
+            ["VIP Silver", "2,200", "Main floor, further back"],
+            ["VIP Gold", "2,400", "Closer, better sightlines"],
+            ["VIP Diamond", "2,800", "Front rows"],
           ]}
         />
-        <CheckedNote />
         <p className="text-sm text-muted">
-          On 25 December 2026 the cheapest ticket we found online was about 1,000 THB. Mezzanine seats at about 800–900 THB
-          were not listed that day; ask at the box office.
+          These are the “regular prices” on a KTC bank promotion page, read on 26 December 2026;
+          the promotion itself ended on 31 October 2026. The theatre’s own booking page shows
+          prices only after you pick a date and show, and we did not go that far. Online sellers
+          often charge less: on 25 December 2026 the cheapest ticket we found was about 1,000 THB.
         </p>
       </Section>
 
@@ -68,9 +67,21 @@ export default function TiffanyShowPage() {
         </p>
       </Section>
 
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://www.ktc.co.th/en/promotion/travel/attractions/tiffany-show-pattaya", label: "KTC: Tiffany’s Show Pattaya promotion (bank page, not the theatre)", note: "Regular prices: Mezzanine 1,200, VIP Silver 2,200, VIP Gold 2,400, VIP Diamond 2,800 THB. Showtimes 6:00 PM, 7:30 PM and 9:00 PM, daily. The promotion ran to 31 October 2026." },
+          { href: "https://www.tiffany-show.co.th/booking", label: "Tiffany’s Show: booking page", note: "Prices appear only after choosing a date and a show; not read." },
+        ]}
+      >
+        <p>
+          Not found on an official page: the show’s length and the dress code.
+        </p>
+      </Sources>
+
       <FaqList
         items={[
-          { q: "How much is Tiffany’s Show in 2026?", a: "From about 800–900 THB for mezzanine to about 2,000–2,200 THB for VIP Diamond." },
+          { q: "How much is Tiffany’s Show in 2026?", a: "A bank promotion page lists regular prices of 1,200 THB for Mezzanine up to 2,800 THB for VIP Diamond. Online sellers often charge less; about 1,000 THB was the cheapest we found on 25 December 2026." },
           { q: "What time is Tiffany’s Show?", a: "Usually 18:00, 19:30 and 21:00 daily. Confirm when booking." },
           { q: "Which seat is best value?", a: "Mezzanine or VIP Standard. Diamond is only worth it if you want the front rows." },
         ]}
