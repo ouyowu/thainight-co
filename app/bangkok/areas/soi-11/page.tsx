@@ -139,6 +139,7 @@ export default function Soi11Page() {
 
       <Related
         links={[
+          { href: "/bangkok/last-train-getting-back/", label: "Last train and getting back" },
           { href: "/bangkok/", label: "Bangkok" },
           { href: "/bangkok/areas/", label: "All Bangkok areas" },
           { href: "/bangkok/soi-11-rooftop-bars/", label: "Soi 11 rooftop bars" },

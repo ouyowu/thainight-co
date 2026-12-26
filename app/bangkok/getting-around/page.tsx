@@ -13,7 +13,8 @@ export default function BangkokGettingAroundPage() {
     <PageShell path="/bangkok/getting-around/" title="Getting Around Bangkok at Night">
       <p>
         Use the BTS and MRT while they run, walk short hops, and switch to Grab or Bolt late at
-        night. Trains stop around midnight — check the last train for your line.
+        night. Trains stop around midnight — last departures by station are on the{" "}
+        <A href="/bangkok/last-train-getting-back/">last-train page</A>.
       </p>
       <p>
         31 December 2026 is the exception: the BTS and four MRT lines run until about 2am. Last

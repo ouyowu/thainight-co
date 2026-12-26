@@ -69,6 +69,36 @@ export const photos = {
     credit: "Mustang Joe / Wikimedia Commons (CC0)",
     href: "https://commons.wikimedia.org/wiki/File:Carvings_at_the_Sanctuary_of_Truth,_Thailand.jpg",
   },
+  khaoSanSigns: {
+    src: "/images/khao-san-signs.webp",
+    alt: "Shop and bar signs lit up above Khao San Road, Bangkok, at night in 2009",
+    credit: "Kevin Poh / Wikimedia Commons (CC BY 2.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Khao_San_Road_at_night_by_kevinpoh.jpg",
+  },
+  thongLoStation: {
+    src: "/images/thong-lo-station.webp",
+    alt: "BTS Thong Lo station and Sukhumvit Road seen from above at dusk",
+    credit: "mohigan / Wikimedia Commons (CC BY-SA 3.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Khlong_Tan_Nuea,_Watthana,_Bangkok_10110,_Thailand_-_panoramio_(6).jpg",
+  },
+  silomRoad: {
+    src: "/images/silom-road.webp",
+    alt: "Silom Road, Bangkok, under the BTS line after rain in 2021",
+    credit: "Chainwit. / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Si_Lom_Road_(Thanon_Si_Lom).jpg",
+  },
+  lebuaDome: {
+    src: "/images/lebua-dome.webp",
+    alt: "The golden dome at the top of State Tower, Bangkok, at dusk in 2007",
+    credit: "César García Pont / Wikimedia Commons (CC BY 2.0)",
+    href: "https://commons.wikimedia.org/wiki/File:The_Dome_Bangkok.jpg",
+  },
+  asokDusk: {
+    src: "/images/asok-dusk.webp",
+    alt: "Evening traffic on Sukhumvit Road beside BTS Asok station, Bangkok, in 2019",
+    credit: "Chainwit. / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Sukhumwit_Road_with_BTS_Asok_and_Asok_Montri_Rd.jpg",
+  },
   taxiMeter: {
     src: "/images/taxi-meter.webp",
     alt: "Green-and-yellow and all-yellow metered taxis parked on a Bangkok street",

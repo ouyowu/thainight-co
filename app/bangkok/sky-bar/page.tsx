@@ -85,6 +85,7 @@ export default function SkyBarPage() {
 
       <Related
         links={[
+          { href: "/bangkok/silom-sathorn-hotels/", label: "Silom and Sathorn hotels" },
           { href: "/bangkok/rooftop-bars/", label: "All rooftop bars" },
           { href: "/bangkok/mahanakhon-skywalk/", label: "Mahanakhon SkyWalk tickets" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },

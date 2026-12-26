@@ -71,7 +71,8 @@ export default function KhaoSanPage() {
       <BookingBox items={[{ label: "Rajadamnern / Lumpinee tickets", link: "muayThaiBangkok" }, { label: "Hotels in Bangkok", link: "hotelBangkok" }]} />
       <p>
         The street sits by the old town. <A href="/bangkok/where-to-stay/">Old Town hotels</A> are
-        the base for a night that stays here. The hotel button searches the whole of Bangkok.
+        the base for a night that stays here; five of them, by how far each says it is from the
+        street, are on <A href="/bangkok/khao-san-hotels/">Khao San Road hotels</A>. The hotel button searches the whole of Bangkok.
       </p>
       <Section title="Practical notes">
         <Bullets>

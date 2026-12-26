@@ -195,6 +195,9 @@ export default function BangkokWhereToStayPage() {
 
       <Related
         links={[
+          { href: "/bangkok/thonglor-hotels/", label: "Thonglor hotels" },
+          { href: "/bangkok/silom-sathorn-hotels/", label: "Silom and Sathorn hotels" },
+          { href: "/bangkok/khao-san-hotels/", label: "Khao San Road hotels" },
           { href: "/bangkok/hotels-nana-asok/", label: "Sukhumvit hotels (Nana–Asok)" },
           { href: "/bangkok/luxury-hotels/", label: "Luxury hotels" },
           { href: "/bangkok/design-hotels/", label: "Sukhumvit design hotels" },

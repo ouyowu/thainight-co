@@ -92,6 +92,7 @@ export default function RooftopBarsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
           { href: "/bangkok/first-timer/", label: "First-timer guide" },
           { href: "/bangkok/areas/soi-11/", label: "Soi 11" },
           { href: "/bangkok/areas/rca-thonglor/", label: "Thonglor" },

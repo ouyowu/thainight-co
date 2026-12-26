@@ -107,6 +107,7 @@ export default function SafetyPage() {
 
       <Related
         links={[
+          { href: "/bangkok/last-train-getting-back/", label: "Last BTS train in Bangkok" },
           { href: "/scams/", label: "Common scams" },
           { href: "/prices/", label: "Prices" },
           { href: "/cash/", label: "Cash & payments" },
