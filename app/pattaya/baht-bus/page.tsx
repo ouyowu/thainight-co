@@ -1,12 +1,12 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Pattaya Baht Bus Price – Routes, Riding & Overpaying",
-  "Pattaya baht bus (songthaew) fares in 2026: 10–20 THB on fixed routes vs private charter, Beach Road and Second Road, and how not to pay charter prices.",
+  "Pattaya baht bus (songthaew) fares: 15 THB on fixed routes up to 10 km and 20 THB beyond since April 2026, vs private charter, and how not to pay charter prices.",
   "/pattaya/baht-bus/",
 );
 
@@ -15,20 +15,24 @@ export default function BahtBusPage() {
     <PageShell
       path="/pattaya/baht-bus/"
       title="Pattaya Baht Bus Price & Routes"
-      lead="On a fixed route a baht bus costs 10–20 THB per person. The moment you tell the driver where you want to go, it becomes a private charter at a much higher price."
+      lead="On a fixed route a baht bus costs 15 THB per person for up to 10 km and at most 20 THB for longer runs. The fare rose from 10 THB on 10 April 2026. The moment you tell the driver where you want to go, it becomes a private charter at a much higher price."
     >
       <Section title="2026 fares">
         <PriceTable
           caption="Pattaya baht bus fares 2026"
           headers={["Ride", "Price (THB)", "How"]}
           rows={[
-            ["Fixed route, Beach Road / Second Road", "10–20 per person", "Hop on the back, buzz to stop, pay the driver"],
-            ["Fixed route to Jomtien", "Slightly more on some routes", "Check what other passengers pay"],
+            ["Fixed route, up to 10 km", "15 per person", "Hop on the back, buzz to stop, pay the driver"],
+            ["Fixed route, longer runs", "20 per person at most", "Check what other passengers pay"],
             ["Charter (you name the destination)", "Negotiated, much higher", "Agree the price before you get in"],
             ["Motorbike taxi", "Negotiated", "Agree the price first"],
           ]}
         />
-        <CheckedNote what="Fares" />
+        <p className="text-sm text-muted">
+          Fares checked 26 December 2026 against the Pattaya Mail report linked under Sources.
+          It was 10 THB for more than 30 years, so older guides still say 10. Charter and
+          motorbike-taxi prices are negotiated and have no published rate.
+        </p>
       </Section>
 
       <Section title="The main loops">
@@ -52,9 +56,18 @@ export default function BahtBusPage() {
         </p>
       </Section>
 
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://www.pattayamail.com/?p=544173", label: "Pattaya Mail, 16 April 2026: Pattaya songthaew fare hike ends 30-year freeze", note: "15 THB for 1–10 km, a maximum of 20 THB for longer routes, in effect from 10 April 2026, announced by the chairman of the operators’ cooperative." },
+        ]}
+      >
+        <p>We found no official Pattaya City page with the fare. Which run counts as longer than 10 km is not listed in the report; ask what other passengers pay.</p>
+      </Sources>
+
       <FaqList
         items={[
-          { q: "How much is a baht bus in Pattaya in 2026?", a: "Usually 10–20 THB per person on the fixed Beach Road and Second Road routes." },
+          { q: "How much is a baht bus in Pattaya in 2026?", a: "15 THB per person on fixed routes up to 10 km and at most 20 THB for longer runs, since 10 April 2026. Before that it was 10 THB." },
           { q: "Do baht buses run all night?", a: "Main loops run late, but less often after midnight. Grab, Bolt or a negotiated ride fill the gap." },
           { q: "Can I take a baht bus to Walking Street?", a: "Yes — ride the Beach Road loop south and get off at the north end of Walking Street." },
         ]}

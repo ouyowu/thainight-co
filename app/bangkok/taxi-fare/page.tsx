@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -33,8 +33,10 @@ export default function TaxiFarePage() {
           ]}
         />
         <p className="text-sm text-muted">
-          These are the rates set in January 2023 (Government Public Relations Department,
-          Bangkok Post) and still in use in October 2026. Most taxis also show a rate card inside. They change. Confirm before you pay.
+          These are the rates that took effect in January 2023. On 31 October 2026 The Nation
+          reported a new fare proposal that still needed Cabinet approval, and we found no
+          announcement of a change by 26 December 2026. Most taxis also show a rate card inside.
+          Confirm before you pay.
         </p>
       </Section>
 
@@ -62,6 +64,10 @@ export default function TaxiFarePage() {
       </Section>
 
       <Section title="Typical night-out fares">
+        <p>
+          These three are our estimates from the meter rates and usual traffic. They are not
+          quoted prices and have no official source.
+        </p>
         <Bullets>
           <li>Nana ↔ Thonglor: usually under 150 THB by meter outside rush hour.</li>
           <li>Sukhumvit → RCA: roughly 100–200 THB.</li>
@@ -107,6 +113,20 @@ export default function TaxiFarePage() {
           phone is enough to start a report.
         </p>
       </Section>
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://www.nationthailand.com/thailand/general/40024046", label: "The Nation, 16 January 2023: Bangkok taxi fares to start rising from today", note: "Flag fall 35 THB for ordinary taxis and 40 THB for large cabs, the per-kilometre bands, 3 THB a minute under 6 km/h, 20 THB for a called taxi and 50 THB from either airport." },
+          { href: "https://www.nationthailand.com/news/general/40072955", label: "The Nation, 31 October 2026: Thai taxi fare proposal links prices to vehicle size", note: "A new fare structure was still a proposal that needed Transport Ministry and Cabinet approval." },
+          { href: "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/304", label: "Suvarnabhumi Airport: Public Taxi", note: "Taxi counter on Floor 1 between Gate 4 and Gate 7, the 50 THB additional charge, and tolls paid by the passenger." },
+        ]}
+      >
+        <p>
+          The distance table is arithmetic on those rates. We found no source for what Grab or
+          Bolt charge on a given night; the app shows it before you book.
+        </p>
+      </Sources>
 
       <FaqList
         items={[

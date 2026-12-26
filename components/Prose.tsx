@@ -64,6 +64,34 @@ export function LinkList({ links }: { links: readonly GuideLink[] }) {
   );
 }
 
+/** Where a page's prices and rules were read, with the date they were read. */
+export function Sources({
+  checked,
+  items,
+  children,
+}: {
+  checked: string;
+  items: { href: string; label: string; note: string }[];
+  children?: ReactNode;
+}) {
+  return (
+    <Section title="Sources">
+      <p>Each link was opened on {checked}. The note says what was read from it.</p>
+      <ul className="list-disc space-y-2 pl-5">
+        {items.map((item) => (
+          <li key={item.href}>
+            <a href={item.href} className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">
+              {item.label}
+            </a>
+            . {item.note}
+          </li>
+        ))}
+      </ul>
+      {children}
+    </Section>
+  );
+}
+
 /** Shown near price tables so readers know how fresh the numbers are. */
 export function CheckedNote({ what = "Prices" }: { what?: string }) {
   return (
