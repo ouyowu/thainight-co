@@ -1,3 +1,4 @@
+import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
@@ -67,6 +68,16 @@ export default function KhantokeDinnerPage() {
           charged, while its menu lists coffee, tea or a herbal drink.
         </p>
       </Section>
+
+      <BookingBox
+        title="See what tickets are on sale"
+        items={[{ label: "Khantoke dinner at Old Chiang Mai Cultural Center", link: "khantokeChiangMai" }]}
+      />
+      <p className="text-sm text-muted">
+        Two differences from booking with the venue, both stated on that ticket page: children
+        90 cm and taller pay the adult price there, and it does not take halal bookings. With
+        children, or for the halal dinner, book with the venue directly.
+      </p>
 
       <Section title="After 20:30">
         <p>

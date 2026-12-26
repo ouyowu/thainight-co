@@ -90,6 +90,10 @@ const KLOOK = {
   transferBangkokPattaya: klook("/activity/30353-private-city-transfers-bangkok-pattaya-ayutthaya-hua-hin/"),
   airportTransfers: klook("/airport-transfers/"),
   esim: klook("/activity/110438-thailand-esim-high-speed-internet-qr-code-in-the-voucher/"),
+  // Checked on klook.com, 26 December 2026. The Sanctuary of Truth page also sells day tickets and combos:
+  // the night session is one option on it. The khantoke page names Old Chiangmai Cultural Center as the venue.
+  sanctuaryOfTruth: klook("/activity/1109-the-sanctuary-of-truth-pattaya/"),
+  khantokeChiangMai: klook("/activity/155539-chiang-mai-khantoke-dinner-with-traditional-performance/"),
 };
 
 export const affiliates = {
@@ -114,6 +118,8 @@ export const affiliates = {
   rooftopBangkok: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_ROOFTOP_BANGKOK, KLOOK.rooftopBangkok),
   transferBangkokPattaya: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_TRANSFER_BKK_PATTAYA, KLOOK.transferBangkokPattaya),
   esim: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_ESIM, KLOOK.esim),
+  sanctuaryOfTruth: KLOOK.sanctuaryOfTruth,
+  khantokeChiangMai: KLOOK.khantokeChiangMai,
   gygChiangMaiNightTour: GYG.chiangMaiNightTour,
   // GetYourGuide alternatives, shown next to the Klook button so readers can compare.
   gygMuayThaiBangkok: GYG.muayThaiBangkok,

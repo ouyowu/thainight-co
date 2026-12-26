@@ -18,13 +18,13 @@ export default function CabaretWithKidsPage() {
     <PageShell
       path="/bangkok/cabaret-with-kids/"
       title="Bangkok Cabaret Shows with Kids"
-      opening="Both of Bangkok’s cabaret theatres say children are welcome. Calypso’s site says “all ages” and lets under-3s share a parent’s seat free. Golden Dome’s FAQ calls its show family-friendly and suitable for children with adult supervision. The practical question is bedtime: Golden Dome has a 17:00 show, Calypso’s first show is at 19:15, and each lasts about an hour."
+      opening="Two Bangkok cabaret theatres, Calypso and Golden Dome, both say children are welcome. Calypso’s site says “all ages” and lets under-3s share a parent’s seat free. Golden Dome’s FAQ calls its show family-friendly and suitable for children with adult supervision. The practical question is bedtime: Golden Dome has a 17:00 show, Calypso’s first show is at 19:15, and each lasts about an hour."
     >
       <GuidePhoto {...photos.calypsoShow} />
 
       <Section title="What each theatre says">
         <PriceTable
-          caption="Children at Bangkok’s two cabaret shows, from the theatres’ own sites"
+          caption="Children at Calypso and Golden Dome, from the theatres’ own sites"
           headers={["", "Calypso", "Golden Dome"]}
           rows={[
             ["Age policy in its words", "“All ages”", "“Family-friendly show and suitable for children with adult supervision”"],
@@ -44,7 +44,7 @@ export default function CabaretWithKidsPage() {
 
       <Section title="What the show is">
         <p>
-          Both are staged revues: costumes, dance numbers, lip-synced songs and comedy. Calypso
+          Both are staged revues with costumes, big numbers and comedy. Calypso
           describes its cast as Thailand’s transgender women and male performers. Golden Dome
           describes more than ten acts drawing on pop culture and on Thai, European and
           South-East Asian themes. Neither theatre publishes an age rating, so whether the humour

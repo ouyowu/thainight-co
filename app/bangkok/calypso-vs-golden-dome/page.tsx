@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Calypso vs Golden Dome: Which Bangkok Cabaret Show to Book",
-  "Bangkok’s two cabaret shows side by side from their own websites: show times, where they are, photos after the show, and which one fits your evening.",
+  "Two Bangkok cabaret shows side by side from their own websites: show times, where they are, photos after the show, and which one fits your evening.",
   "/bangkok/calypso-vs-golden-dome/",
 );
 

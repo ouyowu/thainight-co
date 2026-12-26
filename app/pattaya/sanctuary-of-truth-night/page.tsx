@@ -1,3 +1,4 @@
+import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
 import { GuidePhoto } from "@/components/GuidePhoto";
 import { PageShell } from "@/components/PageShell";
@@ -58,6 +59,15 @@ export default function SanctuaryOfTruthNightPage() {
         </p>
       </Section>
 
+      <BookingBox
+        title="See what tickets are on sale"
+        items={[{ label: "Sanctuary of Truth tickets (choose “Night Session”)", link: "sanctuaryOfTruth" }]}
+      />
+      <p className="text-sm text-muted">
+        That page sells day tickets and combination tickets as well. For the evening, pick the
+        option marked Night Session, 18:20–20:30.
+      </p>
+
       <Section title="Rules to know before you go">
         <Bullets>
           <li><strong>Hard hat:</strong> you must wear a safety helmet inside.</li>
@@ -106,8 +116,7 @@ export default function SanctuaryOfTruthNightPage() {
         ]}
       >
         <p>
-          The evening schedule is published as an image, so recheck it before you go. We have no
-          ticket link for the Sanctuary of Truth, so none is shown. The photo above shows carvings
+          The evening schedule is published as an image, so recheck it before you go. The photo above shows carvings
           in the grounds by day, in 2024, not the evening session.
         </p>
       </Sources>
