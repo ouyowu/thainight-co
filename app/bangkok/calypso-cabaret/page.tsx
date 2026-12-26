@@ -102,6 +102,7 @@ export default function CalypsoPage() {
 
       <Related
         links={[
+          { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique: show or cruise" },
           { href: "/bangkok/calypso-vs-golden-dome/", label: "Calypso vs Golden Dome" },
           { href: "/thailand/cabaret-seats/", label: "Is the VIP seat worth it?" },
           { href: "/pattaya/cabaret-shows/", label: "Pattaya cabaret shows" },

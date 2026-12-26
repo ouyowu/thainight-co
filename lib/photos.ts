@@ -45,6 +45,18 @@ export const photos = {
     credit: "DiverDave / Wikimedia Commons (CC BY-SA 4.0)",
     href: "https://commons.wikimedia.org/wiki/File:Rajadamnern_Stadium.jpg",
   },
+  mahanakhonRooftop: {
+    src: "/images/mahanakhon-rooftop.webp",
+    alt: "Bangkok at night seen through the glass at the King Power Mahanakhon rooftop, with the 314 m sign, in 2024",
+    credit: "Shivashanky / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:King_Power_Mahanakhon_Rooftop_View_of_Bangkok.jpg",
+  },
+  asiatiqueWheel: {
+    src: "/images/asiatique-wheel.webp",
+    alt: "The Ferris wheel at Asiatique The Riverfront beside the Chao Phraya River, Bangkok, in 2025",
+    credit: "Don Ramey Logan / Wikimedia Commons (CC BY 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Asiatique_the_river_front_2025_by_Don_Ramey_Logan.jpg",
+  },
   taxiMeter: {
     src: "/images/taxi-meter.webp",
     alt: "Green-and-yellow and all-yellow metered taxis parked on a Bangkok street",

@@ -84,6 +84,10 @@ export default function RooftopBarsPage() {
           Going out on 31 December 2026? The three big public countdowns and the late trains home
           are on the <A href="/bangkok/new-years-eve/">New Year’s Eve countdown</A> page.
         </p>
+        <p>
+          Want the height without the bar bill? The observation deck in the same part of town
+          has its prices by time of day on the <A href="/bangkok/mahanakhon-skywalk/">Mahanakhon SkyWalk</A> page.
+        </p>
       </Section>
 
       <Related

@@ -40,7 +40,7 @@ export default function RajadamnernSeatsPage() {
             ["Ringside", "Closest to the ring and the live band; a chance to fist-bump fighters", "Wanting to be as near as possible"],
             ["Club Class", "Unobstructed view of the whole ring; easy access to the food and drink kiosk", "First-timers and families, in the stadium’s own words"],
             ["2nd Class", "View of the entire ring, next to the local betting crowd", "Watching the crowd as much as the fight"],
-            ["3rd Class", "Sit anywhere at the highest point; 360-degree view", "The cheapest way in"],
+            ["3rd Class", "Sit anywhere at the highest point; 360-degree view", "Open seating and the view from the top"],
           ]}
         />
         <p className="text-sm text-muted">
@@ -53,11 +53,11 @@ export default function RajadamnernSeatsPage() {
 
       <Section title="How to choose">
         <Bullets>
-          <li><strong>First time, want to follow the fight:</strong> Club Class. You see the whole ring without paying ringside money.</li>
+          <li><strong>First time, want to follow the fight:</strong> Club Class. You see the whole ring, and it is the tier the stadium names for first-timers.</li>
           <li><strong>You came for the atmosphere:</strong> 2nd Class. The stadium describes it as the place to watch the public betting during traditional cards.</li>
           <li><strong>You want photos of the fighters up close:</strong> Ringside.</li>
           <li><strong>A group that wants a table and drinks:</strong> the VIP Lounge, or on a Saturday the Superior Panoramic Balcony.</li>
-          <li><strong>On a budget:</strong> 3rd Class. Seating is open, so arrive when the gates open to pick your spot.</li>
+          <li><strong>You want to choose your own spot:</strong> 3rd Class. Seating is open, so arrive when the gates open.</li>
         </Bullets>
         <p>
           The kind of night matters as much as the seat. The stadium’s calendar shows 3-round
