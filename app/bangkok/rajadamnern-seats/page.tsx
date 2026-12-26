@@ -147,6 +147,7 @@ export default function RajadamnernSeatsPage() {
       <Related
         links={[
           { href: "/bangkok/muay-thai/", label: "Muay Thai tickets in Bangkok" },
+          { href: "/bangkok/muay-thai-first-night/", label: "Your first Muay Thai night" },
           { href: "/bangkok/areas/khao-san/", label: "Khao San Road, a short ride away" },
           { href: "/bangkok/getting-around/", label: "Getting around at night" },
           { href: "/bangkok/first-timer/", label: "First-timer guide" },

@@ -46,7 +46,7 @@ export default function AsiatiqueEveningPage() {
         <Bullets>
           <li><strong>Early show, then eat:</strong> arrive by 18:45, see Calypso at 19:15, and be out at about 20:15, then eat on site.</li>
           <li><strong>Eat first, late show:</strong> walk the market and have dinner, then the 21:00 show. You come out at about 22:00, so settle how you are getting back before you sit down.</li>
-          <li><strong>The boat:</strong> check in between 17:30 and 18:45, sail at 19:15 with a Thai and international buffet and live music, and step off at 21:15 with time for a walk round the site.</li>
+          <li><strong>The boat:</strong> check in between 17:30 and 18:45, sail at 19:15 with a Thai and international buffet and live music, and step off at 21:15. Asiatique’s own site gives its hours as 11:00 to midnight every day, so there is time for a walk round afterwards.</li>
         </Bullets>
         <p>
           Seat prices for the show are on our <A href="/bangkok/calypso-cabaret/">Calypso Cabaret</A>{" "}
@@ -102,7 +102,7 @@ export default function AsiatiqueEveningPage() {
           {
             href: "https://www.asiatiquethailand.com/",
             label: "Asiatique The Riverfront (official site)",
-            note: "Asiatique Sky, a 60-metre Ferris wheel; the merry-go-round; Mystery Mansion; Calypso.",
+            note: "Open every day from 11:00 to 00:00; Asiatique Sky, a 60-metre Ferris wheel; the merry-go-round; Mystery Mansion; Calypso.",
           },
         ]}
       >

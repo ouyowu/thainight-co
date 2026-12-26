@@ -11,6 +11,7 @@ export const bangkokGuides = [
   { href: "/bangkok/mahanakhon-skywalk/", label: "Mahanakhon SkyWalk tickets" },
   { href: "/bangkok/muay-thai/", label: "Muay Thai tickets & prices" },
   { href: "/bangkok/rajadamnern-seats/", label: "Rajadamnern seats: which tier" },
+  { href: "/bangkok/muay-thai-first-night/", label: "Your first Muay Thai night" },
   { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },
   { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
   { href: "/bangkok/calypso-vs-golden-dome/", label: "Calypso vs Golden Dome" },

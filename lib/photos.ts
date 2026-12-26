@@ -57,6 +57,12 @@ export const photos = {
     credit: "Don Ramey Logan / Wikimedia Commons (CC BY 4.0)",
     href: "https://commons.wikimedia.org/wiki/File:Asiatique_the_river_front_2025_by_Don_Ramey_Logan.jpg",
   },
+  rajadamnernRing: {
+    src: "/images/rajadamnern-ring.webp",
+    alt: "Two fighters in a clinch on the ropes at Rajadamnern Stadium, Bangkok, photographed in 2007",
+    credit: "BrokenSphere / Wikimedia Commons (CC BY 3.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Muay_Thai_match_at_Rajadamnern_Stadium_2007-05-20_1.JPG",
+  },
   taxiMeter: {
     src: "/images/taxi-meter.webp",
     alt: "Green-and-yellow and all-yellow metered taxis parked on a Bangkok street",

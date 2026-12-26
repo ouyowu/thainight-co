@@ -27,6 +27,7 @@ const LABELS: Record<string, string> = {
   "old-city-nightlife": "Old City & riverside",
   "calypso-cabaret": "Calypso Cabaret",
   "rajadamnern-seats": "Rajadamnern seats",
+  "muay-thai-first-night": "First Muay Thai night",
   "mahanakhon-skywalk": "Mahanakhon SkyWalk",
   "asiatique-evening": "An evening at Asiatique",
   "calypso-vs-golden-dome": "Calypso vs Golden Dome",

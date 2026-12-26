@@ -7,6 +7,7 @@
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
+  "/bangkok/muay-thai-first-night/": "2026-12-26",
   "/bangkok/asiatique-evening/": "2026-12-26",
   "/bangkok/mahanakhon-skywalk/": "2026-12-26",
   "/thailand/carry-passport-night-out/": "2026-12-26",
@@ -117,6 +118,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
 
 /** Date each page file was first committed (YYYY-MM-DD), read from git history. Add a line with a new page. */
 export const PAGE_PUBLISHED: Record<string, string> = {
+  "/bangkok/muay-thai-first-night/": "2026-12-26",
   "/bangkok/asiatique-evening/": "2026-12-26",
   "/bangkok/mahanakhon-skywalk/": "2026-12-26",
   "/thailand/carry-passport-night-out/": "2026-12-26",
