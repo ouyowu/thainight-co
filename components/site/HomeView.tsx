@@ -38,7 +38,7 @@ export function HomeView() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background" />
         <div className="relative z-10 mx-auto grid max-w-5xl grid-cols-[3.5rem_1fr] gap-3 px-4 pb-24 pt-8 sm:grid-cols-[5rem_1fr] sm:gap-5 sm:px-6 sm:pb-32 sm:pt-14">
-          <p className="sign sign-red row-span-3 flex justify-center gap-2 px-2 py-4 [writing-mode:vertical-rl]">
+          <p className="sign sign-red row-span-4 flex justify-center gap-2 px-2 py-4 [writing-mode:vertical-rl]">
             <span className="font-sign text-xl sm:text-3xl">After dark</span>
             <span lang="th" className="font-thai border-r-2 border-white/50 pr-1 text-sm sm:text-base">
               เที่ยวกลางคืน
@@ -61,6 +61,17 @@ export function HomeView() {
             <span className="font-sign text-lg leading-tight sm:text-2xl">{firstNight.title}</span>
             <span lang="th" className="font-thai text-sm">
               ประตูท่าแพ → ตลาด → แม่น้ำปิง
+            </span>
+          </a>
+          {/* Seasonal: remove after 1 January 2027, when the New Year's Eve page is out of date, and set the
+              strip above back to row-span-3. */}
+          <a
+            href="/bangkok/new-years-eve/"
+            className="sign sign-red ml-0 grid grid-cols-[auto_1fr] items-center gap-x-4 px-4 py-3 sm:ml-8"
+          >
+            <span className="font-sign text-4xl tabular-nums leading-none sm:text-5xl">31 Dec</span>
+            <span className="font-sign text-lg leading-tight sm:text-2xl">
+              Bangkok New Year’s Eve: last trains and free entry
             </span>
           </a>
           <ul className="grid gap-3 sm:grid-cols-2">

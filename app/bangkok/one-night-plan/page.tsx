@@ -58,6 +58,11 @@ export default function OneNightPlanPage() {
         </ol>
       </Section>
 
+      <p>
+        If your one night is 31 December 2026, use the <A href="/bangkok/new-years-eve/">New Year’s Eve countdown</A> page
+        instead: where the public countdowns are and when the last trains leave.
+      </p>
+
       <BookingBox
         items={[
           { label: "Muay Thai tickets", link: "muayThaiBangkok" },

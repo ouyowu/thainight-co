@@ -56,6 +56,7 @@ export default function DinnerCruisePage() {
           <li><strong>Couples, special occasion:</strong> a small set-menu boat (Saffron, Manohra, Apsara).</li>
           <li><strong>Want drinks included?</strong> Check the package — many include only soft drinks.</li>
           <li>Prices rise on Loy Krathong, Christmas, New Year and Valentine’s Day; boats pause for annual dry-dock.</li>
+          <li>On 31 December 2026 the river is also where ICONSIAM holds its countdown. How its free places work: <A href="/bangkok/new-years-eve/">New Year’s Eve countdown</A>.</li>
         </Bullets>
       </Section>
 

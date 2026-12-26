@@ -125,6 +125,14 @@ export default function AlcoholBanDaysPage() {
           </a>{" "}
           page. Those three days are not sales-ban days in the sources on this page.
         </p>
+        <p>
+          New Year’s Eve, 31 December 2026, is not a sales-ban day in the sources on this page
+          either. The night itself is on the{" "}
+          <a href="/bangkok/new-years-eve/" className="text-accent hover:underline">
+            New Year’s Eve countdown
+          </a>{" "}
+          page.
+        </p>
       </Section>
 
       <Section title="Sources">
