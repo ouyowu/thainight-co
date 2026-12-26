@@ -94,6 +94,7 @@ export default function CabaretShowsPage() {
 
       <Related
         links={[
+          { href: "/thailand/cabaret-seats/", label: "Is the VIP seat worth it?" },
           { href: "/pattaya/night-activities/", label: "Night activities" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret (Bangkok)" },
           { href: "/pattaya/one-night-plan/", label: "One-night plans" },

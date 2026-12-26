@@ -33,6 +33,18 @@ export const photos = {
     credit: "Andyindia / Wikimedia Commons (CC BY-SA 3.0)",
     href: "https://commons.wikimedia.org/wiki/File:Alkazar_show1.jpg",
   },
+  calypsoShow: {
+    src: "/images/calypso-show.webp",
+    alt: "Performers in red sequinned gowns on stage at Calypso Cabaret, Asiatique, Bangkok, in 2018",
+    credit: "Wakorinda / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Asiatique_The_Riverfront_-_Calypso_Show01.jpg",
+  },
+  rajadamnernStadium: {
+    src: "/images/rajadamnern-stadium.webp",
+    alt: "The yellow front of Rajadamnern Stadium on Ratchadamnoen Nok Road, Bangkok, in 2022",
+    credit: "DiverDave / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Rajadamnern_Stadium.jpg",
+  },
   taxiMeter: {
     src: "/images/taxi-meter.webp",
     alt: "Green-and-yellow and all-yellow metered taxis parked on a Bangkok street",

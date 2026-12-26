@@ -42,6 +42,9 @@ export default function MuayThaiBangkokPage() {
           ]}
         />
         <p>Schedules change with promotions and holidays. Confirm the card and start time on the day.</p>
+        <p>
+          Which seat to book at Rajadamnern, tier by tier: <A href="/bangkok/rajadamnern-seats/">Rajadamnern seats</A>.
+        </p>
       </Section>
 
       <Section title="2026 ticket prices">
