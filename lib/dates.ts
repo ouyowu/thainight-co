@@ -2,7 +2,8 @@
  * Per-route date of the last content change or recheck (YYYY-MM-DD).
  * Single source for the "Last updated" line, Article JSON-LD and the sitemap.
  * Update a page's entry in the same commit that changes or rechecks its facts.
- * Title, layout and link-only edits do not count. A route with no entry shows no date.
+ * Title, layout and link-only edits do not count, and neither does one corrected figure on a page
+ * that was not otherwise rechecked. A route with no entry shows no date.
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {

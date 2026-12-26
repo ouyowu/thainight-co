@@ -29,7 +29,7 @@ export default function BahtBusPage() {
           ]}
         />
         <p className="text-sm text-muted">
-          Fares checked 26 December 2026 against the Pattaya Mail report linked under Sources.
+          Fares checked 26 December 2026 against the three reports linked under Sources.
           It was 10 THB for more than 30 years, so older guides still say 10. Charter and
           motorbike-taxi prices are negotiated and have no published rate.
         </p>
@@ -60,6 +60,8 @@ export default function BahtBusPage() {
         checked="26 December 2026"
         items={[
           { href: "https://www.pattayamail.com/?p=544173", label: "Pattaya Mail, 16 April 2026: Pattaya songthaew fare hike ends 30-year freeze", note: "15 THB for 1–10 km, a maximum of 20 THB for longer routes, in effect from 10 April 2026, announced by the chairman of the operators’ cooperative." },
+          { href: "https://siamrath.co.th/regional/news/141646", label: "Siam Rath, 15 April 2026 (in Thai)", note: "The same fares and date: 15 THB for 1–10 km, 20 THB at most to the end of a route, from 10 April 2026." },
+          { href: "https://thepattayanews.co.th/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B9%88%E0%B8%B2/", label: "The Pattaya News, 10 April 2026 (in Thai)", note: "The notice to passengers: new fare 15–20 THB from 10 April 2026." },
         ]}
       >
         <p>We found no official Pattaya City page with the fare. Which run counts as longer than 10 km is not listed in the report; ask what other passengers pay.</p>

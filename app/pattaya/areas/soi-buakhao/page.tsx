@@ -90,7 +90,7 @@ export default function SoiBuakhaoPage() {
       <Section title="Getting there">
         <Bullets>
           <li>Soi Buakhao runs between Second and Third Road, a few blocks inland from Beach Road.</li>
-          <li>Baht buses on the Second Road loop drop you at the top of the soi for 10–20 THB, paid when you get off.</li>
+          <li>Baht buses on the Second Road loop drop you at the top of the soi for 15–20 THB, paid when you get off.</li>
           <li>
             From central hotels it is a ten to fifteen minute walk, and about ten minutes on foot
             to <A href="/pattaya/areas/walking-street/">Walking Street</A>.
