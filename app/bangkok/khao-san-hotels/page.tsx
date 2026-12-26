@@ -30,7 +30,7 @@ export default function KhaoSanHotelsPage() {
           rows={[
             ["Buddy Lodge", "“265 Khaosan Road”; “in the absolute heart of Bangkok’s Khao San Road area”", "“small but refreshing rooftop swimming pool with a bar”", "“mid-range tourist hotel”; “Manage your expectations for luxury; it’s comfortable and functional”", "Anything about noise"],
             ["Rambuttri Village Inn", "“a few minutes walk from the world famous Khao San Road”", "Swimming pool", "“resort style guesthouse at budget price”", "Street address on the page we read; which way the rooms face"],
-            ["Villa De Khaosan", "“only five minutes from Khao San Road”; “a peaceful retreat just moments from the energy of Khao San Road”", "“Roof top pool and bar with Grand Palace view”", "“timeless boutique hotel”", "Street address on the page we read"],
+            ["Villa De Khaosan", "“at the corner of Khao San Road and Ratchadamnoen Road, about a five-minute walk”; “a peaceful retreat just moments from the energy of Khao San Road”", "“Roof top pool and bar with Grand Palace view”", "“timeless boutique hotel”", "A street number; anything about noise"],
             ["Casa Nithra Bangkok", "“176 Samsen Road”; “just 10 minutes from Khaosan Road”", "“a serene roof-top swimming pool”", "“a home of good sleep”; “away from the busy crowds”", "Whether the 10 minutes is on foot"],
             ["Riva Surya Bangkok", "“along the banks of the Chao Phraya River”", "Riverside swimming pool and a riverside bar", "“boutique hotel”, 68 rooms, river-view balconies", "Distance to Khao San Road"],
           ]}
@@ -72,7 +72,7 @@ export default function KhaoSanHotelsPage() {
         items={[
           { href: "https://buddylodge.com/", label: "Buddy Lodge (hotel’s own site)", note: "“265 Khaosan Road, Taladyod, Pranakorn Bangkok 10200”; “a well-established, mid-range tourist hotel located in the absolute heart of Bangkok's Khao San Road area”; “small but refreshing rooftop swimming pool with a bar”; “Manage your expectations for luxury; it's comfortable and functional.”" },
           { href: "https://www.rambuttrivillage.com/", label: "Rambuttri Village Inn (hotel’s own site)", note: "“Ideally located a few minutes walk from the world famous Khao San Road”; “resort style guesthouse at budget price”; “swimming pool”" },
-          { href: "https://www.villadekhaosan.com/", label: "Villa De Khaosan (hotel’s own site)", note: "“only five minutes from Khao San Road”; “ROOF TOP POOL AND BAR WITH GRAND PALACE VIEW”; “a peaceful retreat just moments from the energy of Khao San Road”" },
+          { href: "https://www.villadekhaosan.com/", label: "Villa De Khaosan (hotel’s own site)", note: "“only five minutes from Khao San Road”; “at the corner of Khao San Road and Ratchadamnoen Road, about a five-minute walk”; “ROOF TOP POOL AND BAR WITH GRAND PALACE VIEW”; “a peaceful retreat just moments from the energy of Khao San Road”" },
           { href: "https://www.casanithra.com/main/", label: "Casa Nithra (hotel’s own site)", note: "“Located just 10 minutes from Khaosan Road.”; “176 SAMSEN ROAD”; “a serene roof-top swimming pool and shuttle services to the nearby tourist attractions”; “away from the busy crowds”" },
           { href: "https://www.rivasuryabangkok.com/en/", label: "Riva Surya (hotel’s own site)", note: "“along the banks of the Chao Phraya River”; “68 beautifully designed rooms… a riverside swimming pool”; “a beautiful riverside bar”; “well connected via Chao Phraya Express boats, MRT and Skytrain”" },
         ]}

@@ -77,7 +77,7 @@ export const photos = {
   },
   thongLoStation: {
     src: "/images/thong-lo-station.webp",
-    alt: "BTS Thong Lo station and Sukhumvit Road seen from above at dusk",
+    alt: "An elevated BTS station and a main road in Bangkok seen from above at dusk",
     credit: "mohigan / Wikimedia Commons (CC BY-SA 3.0), cropped",
     href: "https://commons.wikimedia.org/wiki/File:Khlong_Tan_Nuea,_Watthana,_Bangkok_10110,_Thailand_-_panoramio_(6).jpg",
   },

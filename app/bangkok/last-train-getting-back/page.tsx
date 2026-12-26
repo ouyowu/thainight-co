@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Last BTS Train in Bangkok, and How to Get Back After It",
-  "Last BTS train times from Nana, Asok, Thong Lo, Ekkamai and Mo Chit, as published by BTS, and what to do when you have missed it.",
+  "Last BTS train times from Nana, Asok, Thong Lo, Ekkamai, Mo Chit, Sala Daeng and Saphan Taksin, as published by BTS, and what to do when you have missed it.",
   "/bangkok/last-train-getting-back/",
 );
 
@@ -32,10 +32,27 @@ export default function LastTrainPage() {
             ["Nana (E3)", "00:07", "23:55", "00:20", "00:10"],
             ["Asok (E4)", "00:09", "23:53", "00:21", "00:08"],
             ["Thong Lo (E6)", "00:13", "23:49", "00:25", "00:04"],
-            ["Ekkamai (E7)", "00:14", "23:48", "00:27", "not read"],
+            ["Ekkamai (E7)", "00:14", "23:48", "00:27", "00:02"],
             ["Mo Chit (N8)", "23:46", "00:16", "00:00", "00:29"],
           ]}
         />
+        <PriceTable
+          caption="Silom Line: last trains from Sala Daeng and Saphan Taksin"
+          headers={["Station", "Last train to Bang Wa", "Later train towards Bang Wa", "Last train to National Stadium", "Later train towards National Stadium"]}
+          rows={[
+            ["Sala Daeng (Patpong, Silom)", "00:07", "00:20", "23:54", "00:09"],
+            ["Saphan Taksin (river piers)", "00:14", "00:27", "23:46", "00:01"],
+          ]}
+        />
+        <p>
+          BTS lists the later Silom Line trains separately from the last full-line train; we did not
+          note how far they run, so check the platform board before relying on one.
+        </p>
+        <p>
+          From ICONSIAM, the Gold Line’s last train from Charoen Nakhon to Krung Thon Buri is at
+          00:17, but to change there for any station on the Sukhumvit or Silom Line you need the
+          23:33, which arrives at 23:37.
+        </p>
       </Section>
 
       <Section title="Changing at Siam">
