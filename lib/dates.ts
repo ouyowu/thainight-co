@@ -20,7 +20,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
   "/bangkok/sky-bar/": "2026-12-14",
   "/bangkok/dinner-cruise/": "2026-12-14",
   "/bangkok/taxi-fare/": "2026-12-26",
-  "/bangkok/calypso-cabaret/": "2026-12-14",
+  "/bangkok/calypso-cabaret/": "2026-12-26",
   "/bangkok/airport-to-sukhumvit-taxi-price/": "2026-12-26",
   "/bangkok/don-mueang-to-sukhumvit-taxi-price/": "2026-12-26",
   "/bangkok/night-markets/": "2026-10-15",

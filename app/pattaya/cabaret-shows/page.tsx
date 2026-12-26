@@ -16,7 +16,7 @@ export default function CabaretShowsPage() {
     <PageShell
       path="/pattaya/cabaret-shows/"
       title="Pattaya Cabaret Show Tickets – Tiffany’s vs Alcazar"
-      lead="Alcazar is the cheaper ticket (VIP about 900 THB); Tiffany’s is the more polished production (from about 800–900 THB mezzanine up to 2,000+ THB Diamond). Both are on Pattaya 2nd Road and run several shows a night."
+      lead="Alcazar is the cheaper ticket (VIP about 900 THB); Tiffany’s is the more polished production (regular prices of 1,200 THB mezzanine to 2,800 THB Diamond on a bank’s promotion page; online sellers often charge less). Both are on Pattaya 2nd Road and run several shows a night."
     >
       <Section title="2026 ticket prices">
         <PriceTable
@@ -25,10 +25,10 @@ export default function CabaretShowsPage() {
           rows={[
             ["Alcazar", "VIP", "about 900"],
             ["Alcazar", "VVIP", "about 1,800"],
-            ["Tiffany’s", "Mezzanine", "about 800–900"],
-            ["Tiffany’s", "VIP Silver / Standard", "about 1,000–1,300"],
-            ["Tiffany’s", "VIP Gold", "about 1,600–1,800"],
-            ["Tiffany’s", "VIP Diamond", "about 2,000–2,200"],
+            ["Tiffany’s", "Mezzanine", "1,200 regular price"],
+            ["Tiffany’s", "VIP Silver", "2,200 regular price"],
+            ["Tiffany’s", "VIP Gold", "2,400 regular price"],
+            ["Tiffany’s", "VIP Diamond", "2,800 regular price"],
           ]}
         />
         <CheckedNote />
@@ -85,7 +85,7 @@ export default function CabaretShowsPage() {
 
       <FaqList
         items={[
-          { q: "How much are Pattaya cabaret show tickets in 2026?", a: "Alcazar VIP is about 900 THB and VVIP about 1,800 THB. Tiffany’s runs from about 800–900 THB (mezzanine) to 2,000–2,200 THB (VIP Diamond)." },
+          { q: "How much are Pattaya cabaret show tickets in 2026?", a: "Alcazar VIP is about 900 THB and VVIP about 1,800 THB. Tiffany’s regular prices on a bank’s promotion page run from 1,200 THB (mezzanine) to 2,800 THB (VIP Diamond); online sellers often charge less. Sources are on the Tiffany’s page." },
           { q: "Should I book in advance?", a: "Yes from November to February and on holidays. In low season walk-in tickets are usually available." },
           { q: "Are the shows family-friendly?", a: "Yes — they are stage revues with music, dance and comedy." },
           { q: "Can I take photos during the show?", a: "Alcazar prohibits photos and video during the show; rules at Tiffany’s are similar. Photos with performers outside cost a tip." },

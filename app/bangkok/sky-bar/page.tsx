@@ -2,7 +2,7 @@ import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
 import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -63,6 +63,17 @@ export default function SkyBarPage() {
           <li><strong>Soi 11 rooftops</strong> — see <A href="/bangkok/soi-11-rooftop-bars/">Soi 11 rooftop bars</A>.</li>
         </Bullets>
       </Section>
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://lebua.com/restaurants/sky/", label: "lebua: Sky Bar (operator’s site)", note: "247 metres above the city on the 64th floor; the dress code; the deposit and 72-hour change rule; children aged 7 and above with an adult." },
+        ]}
+      >
+        <p>
+          Not on the operator’s page: drink prices and the best time to arrive.
+        </p>
+      </Sources>
 
       <FaqList
         items={[

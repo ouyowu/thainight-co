@@ -12,7 +12,7 @@ export const metadata = pageMeta(
 );
 
 const famous = [
-  ["Sky Bar / Sirocco (lebua at State Tower)", "Silom · BTS Saphan Taksin", "The famous one; 63rd floor, river view, strict dress code"],
+  ["Sky Bar / Sirocco (lebua at State Tower)", "Silom · BTS Saphan Taksin", "The famous one; 64th floor, river view, strict dress code"],
   ["Vertigo & Moon Bar (Banyan Tree)", "Sathorn · MRT Lumphini", "Open-air 61st floor; Vertigo is dining, Moon Bar is drinks"],
   ["Sky Beach (The Standard, Mahanakhon)", "Silom · BTS Chong Nonsi", "78th floor; entry fee includes one drink"],
 ];

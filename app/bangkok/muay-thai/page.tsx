@@ -3,7 +3,7 @@ import { FaqList } from "@/components/FaqList";
 import { KnowBeforeYouGo } from "@/components/KnowBeforeYouGo";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, CheckedNote, Related, Section, Sources } from "@/components/Prose";
 import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
@@ -23,7 +23,7 @@ export default function MuayThaiBangkokPage() {
       <KnowBeforeYouGo
         items={[
           { label: "Fight nights", value: "Rajadamnern most nights; Lumpinee strongest Fri–Sat" },
-          { label: "Start", value: "Usually 18:00–19:00. Confirm the card on the day" },
+          { label: "Gates open", value: "17:00 or 18:00 at Rajadamnern, by night. Check its calendar" },
           { label: "Door prices", value: "1,000–2,500 THB; online is often lower" },
           { label: "Third class", value: "Door only, not sold in advance" },
         ]}
@@ -37,7 +37,7 @@ export default function MuayThaiBangkokPage() {
             ["Where", "Ratchadamnoen Nok Rd, old town", "Ram Inthra Rd, north Bangkok"],
             ["Getting there", "Short Grab from Khao San / old town", "MRT Pink Line (Ram Inthra 3) or ~30 min by car"],
             ["Fight nights", "Most nights of the week", "Strongest on Fri and Sat"],
-            ["Start", "Usually 18:00–19:00", "Usually evening; check the card"],
+            ["Gates open", "17:00 or 18:00, by night", "Evening; check the card"],
             ["Best for", "First-timers, easy combo with Khao San", "Big weekend cards"],
           ]}
         />
@@ -71,15 +71,18 @@ export default function MuayThaiBangkokPage() {
       <Section title="Rajadamnern weekly schedule">
         <PriceTable
           caption="Rajadamnern weekly schedule"
-          headers={["Day", "Event", "Start"]}
+          headers={["Day", "Gates open"]}
           rows={[
-            ["Mon, Tue, Fri", "Rajadamnern Knockout", "about 19:00"],
-            ["Wed", "Suek Muay Thai Palangmai", "about 18:00"],
-            ["Thu", "Suek Petchyindee", "about 18:00"],
-            ["Sat", "Rajadamnern World Series", "about 18:15–19:00"],
-            ["Sun", "Suek Kiatpetch", "about 18:00"],
+            ["Mon, Tue, Fri", "18:00"],
+            ["Wed, Thu, Sun", "17:00"],
+            ["Sat (Rajadamnern World Series)", "18:00"],
           ]}
         />
+        <p className="text-sm text-muted">
+          Gate times from the stadium’s own calendar for 26 December 2026 to 4 January 2027. It
+          gives when the gates open, not when the first bout starts, and one banner on the same
+          site says 17:00 for Monday, Tuesday and Friday. Check the calendar for your night.
+        </p>
       </Section>
 
       <Section title="Seat classes">
@@ -111,6 +114,18 @@ export default function MuayThaiBangkokPage() {
           <A href="/bangkok/one-night-plan/">one-night plans</A>.
         </p>
       </Section>
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://rajadamnern.com/", label: "Rajadamnern Stadium (official site)", note: "Fights seven nights a week; the calendar gives the gate time for each night." },
+          { href: "https://rajadamnern.com/tickets/", label: "Rajadamnern Stadium: tickets", note: "Seats can be reserved online or bought at the stadium; prices vary by seating tier." },
+        ]}
+      >
+        <p>
+          Not found on the official sites: the ticket prices on this page (the stadium shows them only inside each event’s booking page) and that third-class tickets are sold at the door only. Lumpinee’s site showed no current prices.
+        </p>
+      </Sources>
 
       <FaqList
         items={[
