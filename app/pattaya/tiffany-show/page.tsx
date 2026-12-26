@@ -90,6 +90,7 @@ export default function TiffanyShowPage() {
       <Related
         links={[
           { href: "/pattaya/cabaret-shows/", label: "Cabaret show tickets compared" },
+          { href: "/thailand/cabaret-seats/", label: "Is the VIP seat worth it?" },
           { href: "/pattaya/one-night-plan/", label: "One-night plans" },
           { href: "/pattaya/baht-bus/", label: "Baht bus" },
         ]}

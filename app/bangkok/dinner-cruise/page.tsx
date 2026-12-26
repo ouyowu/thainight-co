@@ -86,6 +86,8 @@ export default function DinnerCruisePage() {
 
       <Related
         links={[
+          { href: "/bangkok/dinner-cruise-princess-vs-chaophraya/", label: "Chao Phraya Princess vs Chaophraya Cruise" },
+          { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique: show or cruise" },
           { href: "/bangkok/night-activities/", label: "Night activities" },
           { href: "/bangkok/one-night-plan/", label: "One-night plans" },
           { href: "/bangkok/night-markets/", label: "Night markets" },

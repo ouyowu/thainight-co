@@ -18,7 +18,7 @@ const faqItems: FaqItem[] = [
   },
   {
     q: "What is the legal drinking age, and do clubs check ID?",
-    a: "The legal drinking age in Thailand is 20. Clubs check ID, often strictly. Bring your passport or a clear copy plus another photo ID.",
+    a: "The legal drinking age in Thailand is 20. Clubs check ID, often strictly. Bring your passport or a clear copy plus another photo ID. What two governments advise is on our page about carrying a passport on a night out.",
   },
   {
     q: "What time should I go out?",
@@ -60,6 +60,7 @@ export default function BangkokFaqPage() {
         links={[
           { href: "/bangkok/first-timer/", label: "First-timer guide" },
           { href: "/bangkok/rooftop-bars/", label: "Rooftop bars" },
+          { href: "/thailand/carry-passport-night-out/", label: "Passport on a night out" },
           { href: "/scams/", label: "Scams" },
           { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days 2026" },
           { href: "/safety/", label: "Safety" },

@@ -7,6 +7,14 @@
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
+  "/bangkok/dinner-cruise-princess-vs-chaophraya/": "2026-12-26",
+  "/bangkok/muay-thai-first-night/": "2026-12-26",
+  "/bangkok/asiatique-evening/": "2026-12-26",
+  "/bangkok/mahanakhon-skywalk/": "2026-12-26",
+  "/thailand/carry-passport-night-out/": "2026-12-26",
+  "/thailand/cabaret-seats/": "2026-12-26",
+  "/bangkok/calypso-vs-golden-dome/": "2026-12-26",
+  "/bangkok/rajadamnern-seats/": "2026-12-26",
   "/": "2026-10-10",
   "/bangkok/": "2026-10-15",
   "/bangkok/first-timer/": "2026-10-15",
@@ -111,6 +119,14 @@ export const PAGE_MODIFIED: Record<string, string> = {
 
 /** Date each page file was first committed (YYYY-MM-DD), read from git history. Add a line with a new page. */
 export const PAGE_PUBLISHED: Record<string, string> = {
+  "/bangkok/dinner-cruise-princess-vs-chaophraya/": "2026-12-26",
+  "/bangkok/muay-thai-first-night/": "2026-12-26",
+  "/bangkok/asiatique-evening/": "2026-12-26",
+  "/bangkok/mahanakhon-skywalk/": "2026-12-26",
+  "/thailand/carry-passport-night-out/": "2026-12-26",
+  "/thailand/cabaret-seats/": "2026-12-26",
+  "/bangkok/calypso-vs-golden-dome/": "2026-12-26",
+  "/bangkok/rajadamnern-seats/": "2026-12-26",
   "/": "2026-10-10",
   "/bangkok/": "2026-10-10",
   "/bangkok/first-timer/": "2026-10-10",

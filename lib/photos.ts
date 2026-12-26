@@ -33,6 +33,36 @@ export const photos = {
     credit: "Andyindia / Wikimedia Commons (CC BY-SA 3.0)",
     href: "https://commons.wikimedia.org/wiki/File:Alkazar_show1.jpg",
   },
+  calypsoShow: {
+    src: "/images/calypso-show.webp",
+    alt: "Performers in red sequinned gowns on stage at Calypso Cabaret, Asiatique, Bangkok, in 2018",
+    credit: "Wakorinda / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Asiatique_The_Riverfront_-_Calypso_Show01.jpg",
+  },
+  rajadamnernStadium: {
+    src: "/images/rajadamnern-stadium.webp",
+    alt: "The yellow front of Rajadamnern Stadium on Ratchadamnoen Nok Road, Bangkok, in 2022",
+    credit: "DiverDave / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Rajadamnern_Stadium.jpg",
+  },
+  mahanakhonRooftop: {
+    src: "/images/mahanakhon-rooftop.webp",
+    alt: "Bangkok at night seen through the glass at the King Power Mahanakhon rooftop, with the 314 m sign, in 2024",
+    credit: "Shivashanky / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:King_Power_Mahanakhon_Rooftop_View_of_Bangkok.jpg",
+  },
+  asiatiqueWheel: {
+    src: "/images/asiatique-wheel.webp",
+    alt: "The Ferris wheel at Asiatique The Riverfront beside the Chao Phraya River, Bangkok, in 2025",
+    credit: "Don Ramey Logan / Wikimedia Commons (CC BY 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Asiatique_the_river_front_2025_by_Don_Ramey_Logan.jpg",
+  },
+  rajadamnernRing: {
+    src: "/images/rajadamnern-ring.webp",
+    alt: "Two fighters in a clinch on the ropes at Rajadamnern Stadium, Bangkok, photographed in 2007",
+    credit: "BrokenSphere / Wikimedia Commons (CC BY 3.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Muay_Thai_match_at_Rajadamnern_Stadium_2007-05-20_1.JPG",
+  },
   taxiMeter: {
     src: "/images/taxi-meter.webp",
     alt: "Green-and-yellow and all-yellow metered taxis parked on a Bangkok street",

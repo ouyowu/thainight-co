@@ -26,6 +26,10 @@ export default function BangkokFirstTimerPage() {
           <A href="/bangkok/areas/rca-thonglor/">RCA and Thonglor</A> are those two nights.
         </p>
         <p>
+          Thinking of a fight night instead of bars? What happens from the gate to the last bout:{" "}
+          <A href="/bangkok/muay-thai-first-night/">your first Muay Thai night</A>.
+        </p>
+        <p>
           In Bangkok for 31 December 2026? Read the <A href="/bangkok/new-years-eve/">New Year’s Eve countdown</A> page first: the
           public countdowns and the last trains change the plan.
         </p>
