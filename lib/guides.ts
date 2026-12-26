@@ -13,6 +13,7 @@ export const bangkokGuides = [
   { href: "/bangkok/rajadamnern-seats/", label: "Rajadamnern seats: which tier" },
   { href: "/bangkok/muay-thai-first-night/", label: "Your first Muay Thai night" },
   { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },
+  { href: "/bangkok/dinner-cruise-princess-vs-chaophraya/", label: "Chao Phraya Princess vs Chaophraya Cruise" },
   { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
   { href: "/bangkok/calypso-vs-golden-dome/", label: "Calypso vs Golden Dome" },
   { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },

@@ -59,6 +59,7 @@ export const routes = [
   "/bangkok/muay-thai-first-night/",
   "/bangkok/mahanakhon-skywalk/",
   "/bangkok/asiatique-evening/",
+  "/bangkok/dinner-cruise-princess-vs-chaophraya/",
   "/bangkok/calypso-vs-golden-dome/",
   "/pattaya/",
   "/pattaya/first-timer/",

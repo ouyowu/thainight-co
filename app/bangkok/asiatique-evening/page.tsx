@@ -138,6 +138,7 @@ export default function AsiatiqueEveningPage() {
         links={[
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },
+          { href: "/bangkok/dinner-cruise-princess-vs-chaophraya/", label: "Two dinner boats compared" },
           { href: "/bangkok/jodd-fairs-vs-asiatique/", label: "Jodd Fairs vs Asiatique" },
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },
         ]}
