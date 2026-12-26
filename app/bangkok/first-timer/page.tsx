@@ -25,6 +25,10 @@ export default function BangkokFirstTimerPage() {
           big club night → RCA after midnight.{" "}
           <A href="/bangkok/areas/rca-thonglor/">RCA and Thonglor</A> are those two nights.
         </p>
+        <p>
+          In Bangkok for 31 December 2026? Read the <A href="/bangkok/new-years-eve/">New Year’s Eve countdown</A> page first: the
+          public countdowns and the last trains change the plan.
+        </p>
       </Section>
 
       <Section title="The main areas">

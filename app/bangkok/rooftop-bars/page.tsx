@@ -80,6 +80,10 @@ export default function RooftopBarsPage() {
           <li>Rain and wind close outdoor decks at short notice, especially May–October.</li>
           <li>Hours change — check the venue’s page on the day.</li>
         </Bullets>
+        <p>
+          Going out on 31 December 2026? The three big public countdowns and the late trains home
+          are on the <A href="/bangkok/new-years-eve/">New Year’s Eve countdown</A> page.
+        </p>
       </Section>
 
       <Related
