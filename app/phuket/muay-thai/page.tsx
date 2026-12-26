@@ -8,7 +8,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Muay Thai Phuket 2026 – Bangla Boxing & Patong Stadium Tickets",
+  "Muay Thai Phuket – Bangla Boxing & Patong Stadium Tickets",
   "Muay Thai in Patong in 2026: Bangla Boxing Stadium vs Patong Boxing Stadium, fight nights, start times, tickets about 1,500–1,900 THB, and how to book.",
   "/phuket/muay-thai/",
 );
@@ -17,7 +17,7 @@ export default function PhuketMuayThaiPage() {
   return (
     <PageShell
       path="/phuket/muay-thai/"
-      title="Muay Thai in Phuket (2026) – Bangla & Patong Stadiums"
+      title="Muay Thai in Phuket – Bangla & Patong Stadiums"
       lead="Two stadiums in Patong run tourist-friendly fight nights with the first bout around 21:00 — late enough to fit after dinner or a cabaret show. Stadium seats are about 1,500 THB, ringside about 1,800–1,900 THB."
     >
       <KnowBeforeYouGo

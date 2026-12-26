@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Patpong Bangkok 2026 – Market, Bars & What to Skip",
+  "Patpong Bangkok – Market, Bars & What to Skip",
   "Patpong in 2026: the Silom night market, casual bars, haggling, the sky bars nearby, how to get there, and the upstairs show scam to avoid.",
   "/bangkok/areas/patpong/",
 );
@@ -17,7 +17,7 @@ export default function PatpongPage() {
   return (
     <PageShell
       path="/bangkok/areas/patpong/"
-      title="Patpong Bangkok 2026"
+      title="Patpong Bangkok"
       lead="Patpong is two short lanes off Silom, near Sala Daeng BTS and Silom MRT, best known today for its night market. Treat it as market, history and a casual drink, paired with a Silom dinner or a nearby sky bar."
     >
       <GuidePhoto {...photos.patpong} />

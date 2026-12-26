@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok to Pattaya Transfer 2026: Bus, Private Car, Grab, Coach",
+  "Bangkok to Pattaya Transfer: Bus, Private Car, Grab, Coach",
   "Compare Bangkok to Pattaya options: airport coach from BKK, Ekkamai bus, private car and Grab. Typical time and how to avoid fake baht quotes.",
   "/pattaya/bangkok-to-pattaya/",
 );
@@ -15,7 +15,7 @@ export default function BangkokToPattayaPage() {
   return (
     <PageShell
       path="/pattaya/bangkok-to-pattaya/"
-      title="Bangkok to Pattaya (2026) - Bus vs Private Car vs Grab vs Coach"
+      title="Bangkok to Pattaya - Bus vs Private Car vs Grab vs Coach"
       lead="The road trip is usually about two hours, longer on Friday evenings. Pick the option that matches your bags, landing time and drop point."
     >
       <Section title="The options">

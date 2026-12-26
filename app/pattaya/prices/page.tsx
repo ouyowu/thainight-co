@@ -8,14 +8,14 @@ const lead =
   "Typical 2026 ranges for a night out in Pattaya, from open beer bars to Walking Street clubs. Confirm before you order.";
 
 export const metadata = pageMeta(
-  "Pattaya Nightlife Prices 2026 – Drinks, Clubs & a Night's Budget",
+  "Pattaya Nightlife Prices – Drinks, Clubs & a Night's Budget",
   "What a Pattaya night costs in 2026: beer and cocktails, Walking Street versus Soi Buakhao, three night budgets, baht bus fares, lady drinks and bar fines.",
   "/pattaya/prices/",
 );
 
 export default function PattayaPricesPage() {
   return (
-    <PageShell path="/pattaya/prices/" title="Pattaya Nightlife Prices (2026)" lead={lead}>
+    <PageShell path="/pattaya/prices/" title="Pattaya Nightlife Prices" lead={lead}>
       <Section title="What drinks cost">
         <PriceTable
           caption="Pattaya 2026 nightlife prices"

@@ -3,14 +3,14 @@ import { PageShell } from "@/components/PageShell";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Ladies Night 2026 – Promo Nights for Visitors",
+  "Bangkok Ladies Night – Promo Nights for Visitors",
   "What “ladies night” and club promo nights mean on Soi 11 and club strips. No fake venue calendar — verify on the day.",
   "/bangkok/ladies-night/",
 );
 
 export default function BangkokLadiesNightPage() {
   return (
-    <PageShell path="/bangkok/ladies-night/" title="Bangkok Ladies Night 2026">
+    <PageShell path="/bangkok/ladies-night/" title="Bangkok Ladies Night">
       <p>
         “Ladies night” here means a <strong>club or rooftop promo</strong> — free or cheaper entry
         or drinks for women on a named night. It shows up

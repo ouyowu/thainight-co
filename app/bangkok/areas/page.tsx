@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 const lead = "Four zones cover almost every Bangkok night out. Pick by the kind of night you want, then stay close to it.";
 
 export const metadata = pageMeta(
-  "Bangkok Nightlife Areas 2026 – Which One to Pick",
+  "Bangkok Nightlife Areas – Which One to Pick",
   "Sukhumvit Soi 11, Thonglor, RCA, Silom and Khao San compared for 2026: what each area is for, what it costs, how late the BTS and MRT run, and a first night.",
   "/bangkok/areas/",
 );

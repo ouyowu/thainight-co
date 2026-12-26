@@ -6,7 +6,7 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Nimman Nightlife Chiang Mai 2026 – Bars, Clubs, Rooftops & Prices",
+  "Nimman Nightlife Chiang Mai – Bars, Clubs, Rooftops & Prices",
   "Nimmanhaemin (Nimman) nightlife in Chiang Mai for 2026: Warm Up Cafe, Mojo, rooftop cocktails, cover charges, dress codes, closing times and prices.",
   "/chiang-mai/nimman-nightlife/",
 );
@@ -15,7 +15,7 @@ export default function NimmanPage() {
   return (
     <PageShell
       path="/chiang-mai/nimman-nightlife/"
-      title="Nimman Nightlife, Chiang Mai (2026)"
+      title="Nimman Nightlife, Chiang Mai"
       lead="Nimman is Chiang Mai’s trendy strip: cocktail bars in the sois, rooftops facing Doi Suthep and the city’s biggest clubs. Expect Bangkok-style cocktail prices, Chiang Mai-style closing times."
     >
       <Section title="Where to go">

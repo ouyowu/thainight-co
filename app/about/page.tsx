@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "About Thai Night",
-  "Thai Night is a free practical guide to nightlife in Bangkok and Pattaya, focused on current prices and real area differences.",
+  "Thai Night is a free practical guide to nightlife in Bangkok, Pattaya, Phuket and Chiang Mai, focused on current prices and real area differences.",
   "/about/",
 );
 
@@ -12,8 +12,8 @@ export default function AboutPage() {
   return (
     <PageShell path="/about/" title="About Thai Night">
       <p>
-        Thai Night is a free practical guide to nightlife in Bangkok and Pattaya: bars, rooftops,
-        clubs, live music, shows, night markets and getting around safely.
+        Thai Night is a free practical guide to nightlife in Bangkok, Pattaya, Phuket and
+        Chiang Mai: bars, rooftops, clubs, live music, shows, night markets and getting around safely.
       </p>
       <p>
         We focus on current prices, real differences between areas, and common pitfalls so visitors

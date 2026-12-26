@@ -7,7 +7,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Airport to Pattaya Taxi Price 2026 – Real Fares & Scams",
+  "Bangkok Airport to Pattaya Taxi Price – Real Fares & Scams",
   "Suvarnabhumi (BKK) to Pattaya taxi price in 2026: official taxi counter, Grab and Bolt, private transfers, the airport bus, Motorway 7 tolls and common scams.",
   "/pattaya/bangkok-airport-to-pattaya-taxi-price/",
 );
@@ -16,7 +16,7 @@ export default function AirportTaxiPricePage() {
   return (
     <PageShell
       path="/pattaya/bangkok-airport-to-pattaya-taxi-price/"
-      title="Bangkok Airport to Pattaya Taxi Price (2026)"
+      title="Bangkok Airport to Pattaya Taxi Price"
       lead="Short answer: expect about 1,200–1,700 THB for a car from Suvarnabhumi (BKK) to Pattaya, plus motorway tolls. The airport bus costs about 140–160 THB but runs only a few times a day."
     >
       <Section title="2026 prices compared">

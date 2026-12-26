@@ -8,7 +8,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Alcazar Show Pattaya 2026 – Ticket Prices, Show Times & Tips",
+  "Alcazar Show Pattaya – Ticket Prices, Show Times & Tips",
   "Alcazar Cabaret Pattaya in 2026: VIP vs VVIP ticket prices, four daily show times, where to book without markup, and the photo-tip trap after the show.",
   "/pattaya/alcazar-show/",
 );
@@ -17,7 +17,7 @@ export default function AlcazarShowPage() {
   return (
     <PageShell
       path="/pattaya/alcazar-show/"
-      title="Alcazar Show Pattaya (2026) – Prices, Times & Tips"
+      title="Alcazar Show Pattaya – Prices, Times & Tips"
       lead="Alcazar is Pattaya’s better-value cabaret: about 70 minutes, four shows a day, VIP seats around 900 THB."
     >
       <KnowBeforeYouGo

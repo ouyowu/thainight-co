@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Stay 2026: Walking Street, Beach Road, Jomtien, Pratumnak",
+  "Where to Stay in Pattaya: Walking Street, Jomtien, Pratumnak",
   "Which Pattaya area to sleep in: Walking Street and Central, Beach Road, Jomtien, or Pratumnak. Nightly ranges to confirm, plus a city-wide hotel search.",
   "/pattaya/where-to-stay/",
 );
@@ -15,7 +15,7 @@ export default function PattayaWhereToStayPage() {
   return (
     <PageShell
       path="/pattaya/where-to-stay/"
-      title="Where to Stay in Pattaya (2026)"
+      title="Where to Stay in Pattaya"
       opening="For nightlife, stay in Central Pattaya near Walking Street for the strip and a cabaret, on Beach Road to keep the sand on the same walk, in Jomtien for a calmer beach evening, or on Pratumnak for the hill between both beaches. There is no ranked winner; rates were checked 13 October 2026."
       lead="Stay in Central Pattaya, near Walking Street, if the night is the strip and a cabaret. Stay on Beach Road if you want the sand on the same walk. Stay in Jomtien for a beach evening. Stay on Pratumnak if you want the hill between those two beaches. There is no ranked winner."
     >

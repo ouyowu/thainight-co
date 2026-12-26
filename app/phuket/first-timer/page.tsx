@@ -5,14 +5,14 @@ import { A, Bullets, LinkList, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Nightlife First-Timer Guide 2026",
+  "Phuket Nightlife First-Timer Guide",
   "First night in Phuket: Simon Cabaret or Muay Thai, then Bangla Road in Patong. Beach clubs and Old Town if you want a quieter evening.",
   "/phuket/first-timer/",
 );
 
 export default function PhuketFirstTimerPage() {
   return (
-    <PageShell path="/phuket/first-timer/" title="Phuket Nightlife First-Timer Guide (2026)">
+    <PageShell path="/phuket/first-timer/" title="Phuket Nightlife First-Timer Guide">
       <Section title="Quick answer">
         <p>
           Easiest first night: stay in Patong, see{" "}

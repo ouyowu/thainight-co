@@ -5,7 +5,6 @@ export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://thainight-co.vercel.app"
 ).replace(/\/$/, "");
 export const SITE_NAME = "Thai Night";
-export const LAST_UPDATED = "October 2026";
 
 export const navLinks = [
   { href: "/bangkok/", label: "Bangkok" },

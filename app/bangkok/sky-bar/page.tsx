@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Sky Bar Bangkok 2026 – Dress Code, Prices, Booking & Value",
+  "Sky Bar Bangkok – Dress Code, Prices, Booking & Value",
   "Sky Bar at lebua (State Tower) in 2026: dress code, reservation deposits, price expectations, best time to go and cheaper rooftops with similar views.",
   "/bangkok/sky-bar/",
 );
@@ -15,7 +15,7 @@ export default function SkyBarPage() {
   return (
     <PageShell
       path="/bangkok/sky-bar/"
-      title="Sky Bar Bangkok (2026) – Dress Code, Prices & Booking"
+      title="Sky Bar Bangkok – Dress Code, Prices & Booking"
       lead="Sky Bar at lebua, State Tower, is Bangkok’s most famous rooftop: river views from about 247 m up, made famous by The Hangover Part II. It’s also one of the most expensive drinks in the city."
     >
       <KnowBeforeYouGo

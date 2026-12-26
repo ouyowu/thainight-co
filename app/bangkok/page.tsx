@@ -6,7 +6,7 @@ import { bangkokAreas, bangkokGuides } from "@/lib/guides";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Nightlife Guide 2026 – Areas, Rooftops & Prices",
+  "Bangkok Nightlife Guide – Areas, Rooftops & Prices",
   "Bangkok nightlife overview: rooftop bars, Soi 11, RCA and Thonglor clubs, Muay Thai, cabaret and night markets. 2026 prices and first-timer advice.",
   "/bangkok/",
 );
@@ -15,7 +15,7 @@ export default function BangkokPage() {
   return (
     <PageShell
       path="/bangkok/"
-      title="Bangkok Nightlife Guide 2026 – Areas, Prices & First-Timer Advice"
+      title="Bangkok Nightlife Guide – Areas, Prices & First-Timer Advice"
       opening="Bangkok nightlife depends on the area: Sukhumvit Soi 11 for bars and clubs, Thonglor for upscale cocktail bars, and RCA for big club nights. Add a rooftop, Muay Thai at Rajadamnern most nights or Lumpinee on weekends, or a Chao Phraya dinner cruise."
       belowTitle={
         <p className="mt-3 text-base leading-7 text-foreground">

@@ -39,14 +39,14 @@ const faqItems: FaqItem[] = [
 ];
 
 export const metadata = pageMeta(
-  "Pattaya Nightlife FAQ 2026",
+  "Pattaya Nightlife FAQ",
   "Common questions about Pattaya nightlife: Walking Street vs Tree Town, cabaret shows, getting around, budgets, dress codes and safety.",
   "/pattaya/faq/",
 );
 
 export default function PattayaFaqPage() {
   return (
-    <PageShell path="/pattaya/faq/" title="Pattaya Nightlife FAQ 2026">
+    <PageShell path="/pattaya/faq/" title="Pattaya Nightlife FAQ">
       <FaqList items={faqItems} />
       <Related
         links={[

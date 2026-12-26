@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Sukhumvit Soi 11 Nightlife 2026 – Bars, Rooftops & Clubs",
+  "Sukhumvit Soi 11 Nightlife – Bars, Rooftops & Clubs",
   "Sukhumvit Soi 11 nightlife in 2026: the street end to end, drink prices, when it fills, the dress code, getting home after the BTS stops, and where to stay.",
   "/bangkok/areas/soi-11/",
 );
@@ -15,7 +15,7 @@ export default function Soi11Page() {
   return (
     <PageShell
       path="/bangkok/areas/soi-11/"
-      title="Sukhumvit Soi 11 Nightlife 2026"
+      title="Sukhumvit Soi 11 Nightlife"
       lead="Soi 11 is the easiest all-round nightlife strip in Bangkok, right by BTS Nana. Rooftops, cocktail bars, live music and clubs in one walk, with mixed tourist and local crowds. The best first-night base for most visitors."
     >
       <Section title="Walking the street">

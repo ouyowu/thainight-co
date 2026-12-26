@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Luxury Hotels 2026 – River Rates to Confirm",
+  "Bangkok Luxury Hotels – River Rates to Confirm",
   "What a famous Bangkok luxury hotel costs in 2026: riverside entry rates and the Aman ceiling. Ranges to confirm, plus Agoda links for each river hotel.",
   "/bangkok/luxury-hotels/",
 );
@@ -15,7 +15,7 @@ export default function BangkokLuxuryHotelsPage() {
   return (
     <PageShell
       path="/bangkok/luxury-hotels/"
-      title="Bangkok Luxury Hotels (2026)"
+      title="Bangkok Luxury Hotels"
       lead="The famous Bangkok luxury hotels sit on the Chao Phraya or, at the top of the price list, over a private garden on Wireless Road. Thai Night does not rank them. The useful split is the river row against one much higher garden hotel, and both move with the month."
     >
       <Section title="What a night costs">

@@ -8,7 +8,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chao Phraya Dinner Cruise Price 2026 – Bangkok Cruises Compared",
+  "Chao Phraya Dinner Cruise Price – Bangkok Cruises Compared",
   "Bangkok dinner cruise prices in 2026: buffet cruises from about 1,200 THB to luxury set menus over 3,000 THB, piers at Asiatique, ICONSIAM and River City.",
   "/bangkok/dinner-cruise/",
 );
@@ -17,7 +17,7 @@ export default function DinnerCruisePage() {
   return (
     <PageShell
       path="/bangkok/dinner-cruise/"
-      title="Chao Phraya Dinner Cruise Prices (2026)"
+      title="Chao Phraya Dinner Cruise Prices"
       lead="Buffet cruises cost about 1,200–2,000 THB per person at walk-in prices; luxury set-menu cruises run 2,800–3,800 THB. Online prices are often lower."
     >
       <KnowBeforeYouGo

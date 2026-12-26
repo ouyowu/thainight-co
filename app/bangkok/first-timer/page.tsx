@@ -6,7 +6,7 @@ import { A, Bullets, LinkList, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Nightlife First-Timer Guide 2026",
+  "Bangkok Nightlife First-Timer Guide",
   "Step-by-step first night in Bangkok: rooftop sunset, Soi 11 bars or Thonglor, clubs, current prices and practical tips for 2026.",
   "/bangkok/first-timer/",
 );
@@ -15,7 +15,7 @@ export default function BangkokFirstTimerPage() {
   return (
     <PageShell
       path="/bangkok/first-timer/"
-      title="Bangkok Nightlife First-Timer Guide (2026)"
+      title="Bangkok Nightlife First-Timer Guide"
       lead="For a first night in Bangkok, start at a rooftop for sunset, have dinner, then go to Sukhumvit Soi 11 for bars and a club. Pick Thonglor for something more polished, or RCA after midnight for a big club night. Prefer a show? Slot in Muay Thai or Calypso Cabaret early."
     >
       <Section title="Quick answer">

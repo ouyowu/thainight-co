@@ -9,7 +9,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Max Muay Thai Stadium Pattaya 2026 – Ticket Price, Times & Seats",
+  "Max Muay Thai Stadium Pattaya – Ticket Price, Times & Seats",
   "Max Muay Thai Stadium Pattaya tickets in 2026: the published VIP seat is 1,500 THB, fights most nights, and how to avoid gate sellers.",
   "/pattaya/max-muay-thai-stadium/",
 );
@@ -18,7 +18,7 @@ export default function MaxMuayThaiPage() {
   return (
     <PageShell
       path="/pattaya/max-muay-thai-stadium/"
-      title="Max Muay Thai Stadium Pattaya (2026) – Ticket Price"
+      title="Max Muay Thai Stadium Pattaya – Ticket Price"
       lead="A visitor ticket at Max Muay Thai Stadium is 1,500 THB for a VIP seat. That is the only published price. Front-row seats exist but are limited — ask which seat you are actually getting before you pay."
     >
       <KnowBeforeYouGo

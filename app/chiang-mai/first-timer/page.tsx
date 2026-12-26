@@ -6,7 +6,7 @@ import { A, Bullets, LinkList, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Nightlife First-Timer Guide 2026",
+  "Chiang Mai Nightlife First-Timer Guide",
   "First night in Chiang Mai: Nimman cocktails and clubs, Old City live music, or a night market. Where to stay and how the evening usually ends.",
   "/chiang-mai/first-timer/",
 );
@@ -15,7 +15,7 @@ export default function ChiangMaiFirstTimerPage() {
   return (
     <PageShell
       path="/chiang-mai/first-timer/"
-      title="Chiang Mai Nightlife First-Timer Guide (2026)"
+      title="Chiang Mai Nightlife First-Timer Guide"
       lead="For a first night in Chiang Mai, pick one area: Nimman for cocktails and clubs, or the Old City for live music you can walk to. Add a night market when the day matches. Most bars close around 01:00–02:00."
     >
       <Section title="Quick answer">

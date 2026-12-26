@@ -4,14 +4,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Nights 2026: Muay Thai, Cabaret, Cruises and Markets",
+  "Bangkok at Night: Muay Thai, Cabaret, Cruises and Markets",
   "Things to do in Bangkok at night: Muay Thai stadiums, Calypso Cabaret, Chao Phraya dinner cruises, rooftops and night markets — and how to sequence them.",
   "/bangkok/night-activities/",
 );
 
 export default function BangkokNightActivitiesPage() {
   return (
-    <PageShell path="/bangkok/night-activities/" title="Bangkok Night Activities 2026">
+    <PageShell path="/bangkok/night-activities/" title="Bangkok Night Activities">
       <p>
         One anchor activity plus drinks makes a better night than four rushed ones. Pick one from
         below, then finish on <A href="/bangkok/areas/soi-11/">Soi 11</A> or near your hotel.

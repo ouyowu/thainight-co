@@ -5,14 +5,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Nightlife Bar Types 2026",
+  "Pattaya Nightlife Bar Types",
   "Beer bar vs live music vs club vs open courtyard vs beach bar in Pattaya: what each format costs, when it fills, how the bill works, and where to find it.",
   "/pattaya/bar-types/",
 );
 
 export default function PattayaBarTypesPage() {
   return (
-    <PageShell path="/pattaya/bar-types/" title="Pattaya Nightlife Bar Types 2026">
+    <PageShell path="/pattaya/bar-types/" title="Pattaya Nightlife Bar Types">
       <p>Type matters more than memorising every name. Pick the format, then the street.</p>
 
       <Section title="The formats">

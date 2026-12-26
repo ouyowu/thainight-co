@@ -6,7 +6,7 @@ import { HotelBand } from "@/components/demo/HotelBand";
 import { useGuideFilter } from "@/components/demo/useGuideFilter";
 import { GuideCard } from "@/components/site/GuideCard";
 import { demoCategories, demoCities, demoGuides, guidesIn, type DemoCity, type DemoGuide } from "@/lib/demo-guides";
-import { LAST_UPDATED } from "@/lib/site";
+import { lastUpdatedLabel } from "@/lib/dates";
 
 
 const iconCategories = ["Rooftops", "Shows", "Night markets", "Taxis", "First-timer", "Safety", "Areas"] as const;
@@ -213,9 +213,11 @@ function HomeFilter({ query, city, category }: { query: string; city: string; ca
               <a href={guide.href} className="block">
                 <div className="relative">
                   <GuideMedia guide={guide} className="h-52" sizes="(max-width: 768px) 100vw, 33vw" />
-                  <span className="absolute left-3 top-3 bg-accent px-2 py-1 text-center text-xs font-bold leading-tight text-accent-ink">
-                    {LAST_UPDATED}
-                  </span>
+                  {lastUpdatedLabel(guide.href) ? (
+                    <span className="absolute left-3 top-3 bg-accent px-2 py-1 text-center text-xs font-bold leading-tight text-accent-ink">
+                      {lastUpdatedLabel(guide.href)}
+                    </span>
+                  ) : null}
                 </div>
                 <p className="mt-3 text-sm text-muted">
                   {guide.city} · {guide.category}

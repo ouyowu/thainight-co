@@ -47,14 +47,14 @@ const faqItems: FaqItem[] = [
 ];
 
 export const metadata = pageMeta(
-  "Bangkok Nightlife FAQ 2026",
+  "Bangkok Nightlife FAQ",
   "Common questions about Bangkok nightlife: where to go first, rooftops, dress codes, ID checks, closing times, alcohol ban days and safety.",
   "/bangkok/faq/",
 );
 
 export default function BangkokFaqPage() {
   return (
-    <PageShell path="/bangkok/faq/" title="Bangkok Nightlife FAQ 2026">
+    <PageShell path="/bangkok/faq/" title="Bangkok Nightlife FAQ">
       <FaqList items={faqItems} />
       <Related
         links={[

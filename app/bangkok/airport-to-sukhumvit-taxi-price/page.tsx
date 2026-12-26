@@ -7,7 +7,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Suvarnabhumi–Sukhumvit Taxi Price 2026: Nana, Asok, Rail Link",
+  "Suvarnabhumi–Sukhumvit Taxi Price: Nana, Asok, Rail Link",
   "Suvarnabhumi (BKK) to Sukhumvit (Nana, Asok) in 2026: metered taxi, 50 THB surcharge and tolls, Grab, and the 45 THB Airport Rail Link plus BTS.",
   "/bangkok/airport-to-sukhumvit-taxi-price/",
 );
@@ -16,7 +16,7 @@ export default function AirportSukhumvitPage() {
   return (
     <PageShell
       path="/bangkok/airport-to-sukhumvit-taxi-price/"
-      title="Suvarnabhumi Airport to Sukhumvit: Taxi Price (2026)"
+      title="Suvarnabhumi Airport to Sukhumvit: Taxi Price"
       lead="A metered taxi from Suvarnabhumi to Nana or Asok usually totals about 400–700 THB including the 50 THB airport surcharge and tolls. The Airport Rail Link plus BTS costs about 100 THB but stops around midnight."
     >
       <Section title="2026 prices compared">

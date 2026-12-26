@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Pool Villas 2026 – Nightly Rates to Confirm",
+  "Phuket Pool Villas – Nightly Rates to Confirm",
   "Phuket pool-villa rates in 2026, using Trisara as the resort two guides both price. Private pool and a sea view. Confirm on the spot.",
   "/phuket/pool-villas/",
 );
@@ -15,7 +15,7 @@ export default function PhuketPoolVillasPage() {
   return (
     <PageShell
       path="/phuket/pool-villas/"
-      title="Phuket Pool Villas (2026)"
+      title="Phuket Pool Villas"
       lead="A Phuket pool villa is a room with its own pool, usually facing the Andaman, on a resort rather than in a tower. Trisara in the north is the property two 2026 guides both price. Thai Night does not rank villas."
     >
       <Section title="What a night costs">

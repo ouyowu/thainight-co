@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Khao San Road Nightlife 2026 – Prices, Cheap Bars, Live Music",
+  "Khao San Road Nightlife – Prices, Cheap Bars, Live Music",
   "Khao San Road at night: beer and bucket prices, live-music rooms off the strip, hostel prices, and how to pair it with Rajadamnern. Checked October 2026.",
   "/bangkok/areas/khao-san/",
 );
@@ -17,7 +17,7 @@ export default function KhaoSanPage() {
   return (
     <PageShell
       path="/bangkok/areas/khao-san/"
-      title="Khao San Road Nightlife (2026)"
+      title="Khao San Road Nightlife"
       lead="Khao San Road is Bangkok's loud, cheap backpacker street near the old town. Local beer costs about 80–150 THB, a bucket about 250–350 THB, and a full night about 800–1,200 THB per person. Hostel dorm beds are about 250–400 THB. It peaks after 22:00, with live music around Soi Rambuttri, a short Grab from Rajadamnern Stadium."
     >
       <p>

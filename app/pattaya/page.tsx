@@ -6,7 +6,7 @@ import { pattayaAreas, pattayaGuides } from "@/lib/guides";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Nightlife Guide 2026 – Areas, Shows & Prices",
+  "Pattaya Nightlife Guide – Areas, Shows & Prices",
   "Pattaya nightlife overview: Walking Street, Soi Buakhao and Tree Town, cabaret shows, Muay Thai and night markets. 2026 prices and first-timer advice.",
   "/pattaya/",
 );
@@ -15,7 +15,7 @@ export default function PattayaPage() {
   return (
     <PageShell
       path="/pattaya/"
-      title="Pattaya Nightlife Guide 2026 – Areas, Shows & Prices"
+      title="Pattaya Nightlife Guide – Areas, Shows & Prices"
       opening="Pattaya nightlife centres on Walking Street, with Tree Town and Soi Buakhao as alternatives. Many first nights start with a cabaret show, Tiffany's or Alcazar, before the strip."
       belowTitle={
         <p className="mt-3 text-base leading-7 text-foreground">

@@ -25,7 +25,7 @@ const sources = [
 ];
 
 export const metadata = pageMeta(
-  "Jodd Fairs vs Asiatique (2026)",
+  "Jodd Fairs vs Asiatique",
   "Choose one Bangkok night: Jodd Fairs Ratchada for street food until 01:00, or Asiatique for the river until midnight. Hours and how to get there.",
   "/bangkok/jodd-fairs-vs-asiatique/",
 );
@@ -34,7 +34,7 @@ export default function JoddFairsVsAsiatiquePage() {
   return (
     <PageShell
       path="/bangkok/jodd-fairs-vs-asiatique/"
-      title="Jodd Fairs vs Asiatique (2026)"
+      title="Jodd Fairs vs Asiatique"
       lead="For one food-first night, go to Jodd Fairs Ratchada. It runs daily from 17:00 to 01:00 beside MRT Thailand Cultural Centre. For a river walk that ends at midnight, go to Asiatique The Riverfront. The wider night-market list is on the Bangkok night markets page."
     >
       <Section title="The choice">

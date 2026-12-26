@@ -8,7 +8,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Muay Thai Tickets Bangkok 2026 – Rajadamnern & Lumpinee Prices",
+  "Muay Thai Tickets Bangkok – Rajadamnern & Lumpinee Prices",
   "Muay Thai tickets in Bangkok for 2026: Rajadamnern from 1,000 THB and Lumpinee from 1,000 THB, seat classes, weekly schedule, how to buy and ticket scams.",
   "/bangkok/muay-thai/",
 );
@@ -17,7 +17,7 @@ export default function MuayThaiBangkokPage() {
   return (
     <PageShell
       path="/bangkok/muay-thai/"
-      title="Muay Thai Tickets in Bangkok (2026) – Rajadamnern vs Lumpinee"
+      title="Muay Thai Tickets in Bangkok – Rajadamnern vs Lumpinee"
       lead="A live fight card is one of the best nights out in Bangkok. Pick the stadium by night and location, pick the seat by how close you want to be."
     >
       <KnowBeforeYouGo

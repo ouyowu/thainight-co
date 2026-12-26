@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Taxi Fare 2026 – Meter Rates, Airport Surcharge & Scams",
+  "Bangkok Taxi Fare – Meter Rates, Airport Surcharge & Scams",
   "Bangkok taxi meter rates in 2026: 35 THB flag fall, per-km bands, 3 THB a minute in traffic, airport and app fees, worked fares, and taxi and tuk-tuk scams.",
   "/bangkok/taxi-fare/",
 );
@@ -14,7 +14,7 @@ export default function TaxiFarePage() {
   return (
     <PageShell
       path="/bangkok/taxi-fare/"
-      title="Bangkok Taxi Fares (2026) – Meter Rates & Scams"
+      title="Bangkok Taxi Fares – Meter Rates & Scams"
       lead="Metered taxis start at 35 THB. A 5 km ride is roughly 60 THB and 10 km about 95 THB in good traffic. Late at night, drivers who refuse the meter are the main problem."
     >
       <Section title="2026 meter rates">

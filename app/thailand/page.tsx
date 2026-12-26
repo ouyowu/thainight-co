@@ -3,7 +3,7 @@ import { LinkList, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Thailand Visitor Guides 2026",
+  "Thailand Visitor Guides",
   "Thailand notes for a night out: alcohol-ban dates, a tourist eSIM, Songkran 2027, and where to stay on Koh Samui.",
   "/thailand/",
 );

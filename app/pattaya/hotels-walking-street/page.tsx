@@ -5,14 +5,14 @@ import { PageShell } from "@/components/PageShell";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Where to Stay Near Walking Street Pattaya 2026",
+  "Where to Stay Near Walking Street Pattaya",
   "Central Pattaya, Beach Road or Second Road for Walking Street, shows and Tree Town. Pick the block, not a hotel list.",
   "/pattaya/hotels-walking-street/",
 );
 
 export default function HotelsWalkingStreetPage() {
   return (
-    <PageShell path="/pattaya/hotels-walking-street/" title="Where to Stay Near Walking Street Pattaya 2026">
+    <PageShell path="/pattaya/hotels-walking-street/" title="Where to Stay Near Walking Street Pattaya">
       <p>
         Walking Street is the south end of Pattaya Beach Road. It turns pedestrian at night. The
         hotel decision is Central vs Beach Road vs Second Road — not which neon tower a blog ranked

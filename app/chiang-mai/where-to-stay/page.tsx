@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Where to Stay in Chiang Mai 2026 – Nimman, Old City, Night Bazaar",
+  "Where to Stay in Chiang Mai – Nimman, Old City, Night Bazaar",
   "Which Chiang Mai area to sleep in: Nimman, the Old City, or the Night Bazaar. Nightly ranges to confirm on the spot, plus a city-wide hotel search.",
   "/chiang-mai/where-to-stay/",
 );
@@ -15,7 +15,7 @@ export default function ChiangMaiWhereToStayPage() {
   return (
     <PageShell
       path="/chiang-mai/where-to-stay/"
-      title="Where to Stay in Chiang Mai (2026)"
+      title="Where to Stay in Chiang Mai"
       lead="Stay in Nimman if the night is cocktails and clubs. Stay inside the Old City if you want to walk to live music and the Sunday market. Stay by the Night Bazaar if you want the market every evening and a short ride to the river. There is no ranked winner."
     >
       <Section title="Which area?">

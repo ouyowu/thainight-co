@@ -5,14 +5,14 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "One Night in Bangkok Nightlife – 2026 Sample Plans",
+  "One Night in Bangkok Nightlife – Sample Plans",
   "Sample one-night plans for Bangkok: rooftop and Soi 11, Muay Thai then bars, Thonglor cocktails, RCA club night and a riverside evening.",
   "/bangkok/one-night-plan/",
 );
 
 export default function OneNightPlanPage() {
   return (
-    <PageShell path="/bangkok/one-night-plan/" title="One Night in Bangkok – Sample Plans (2026)">
+    <PageShell path="/bangkok/one-night-plan/" title="One Night in Bangkok – Sample Plans">
       <p>Pick one plan. Trying to do a stadium, two rooftops and a club in one night is how people end up tired and over budget.</p>
 
       <Section title="Plan A — Rooftop + Soi 11 (recommended first night)">

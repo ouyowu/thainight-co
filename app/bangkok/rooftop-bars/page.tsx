@@ -6,7 +6,7 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Best Rooftop Bars in Bangkok 2026 – By Area, Budget & Dress Code",
+  "Best Rooftop Bars in Bangkok – By Area, Budget & Dress Code",
   "Bangkok rooftop bars: Sky Bar, Vertigo, Sky Beach, Octave, Spectrum and value picks near Asok and Nana. Nearest BTS, dress codes, hours and what a drink costs.",
   "/bangkok/rooftop-bars/",
 );
@@ -29,7 +29,7 @@ export default function RooftopBarsPage() {
   return (
     <PageShell
       path="/bangkok/rooftop-bars/"
-      title="Best Rooftop Bars in Bangkok (2026)"
+      title="Best Rooftop Bars in Bangkok"
       lead="Pick the rooftop by where you’ll be that night, not by the most famous name. Go for sunset, dress smart casual, and expect hotel pricing."
     >
       <Section title="The famous views (Silom / Sathorn)">

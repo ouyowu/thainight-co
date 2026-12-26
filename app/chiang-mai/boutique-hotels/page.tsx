@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Boutique Hotels 2026 – Nimman and the Old City",
+  "Chiang Mai Boutique Hotels – Nimman and the Old City",
   "Chiang Mai boutique hotel rates in 2026 for Nimman and the Old City. Published ranges to confirm on the spot, plus an Agoda link for Nimman Mai.",
   "/chiang-mai/boutique-hotels/",
 );
@@ -15,7 +15,7 @@ export default function ChiangMaiBoutiqueHotelsPage() {
   return (
     <PageShell
       path="/chiang-mai/boutique-hotels/"
-      title="Chiang Mai Boutique Hotels (2026)"
+      title="Chiang Mai Boutique Hotels"
       lead="Chiang Mai’s boutique hotels are small design stays in Nimman or inside the moat, a step up from a guesthouse and below the valley resorts. The bands below each have two current sources. Thai Night does not rank them."
     >
       <Section title="What a night costs">

@@ -6,7 +6,7 @@ import { phuketGuides } from "@/lib/guides";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Nightlife 2026: Bangla Road, Beach Clubs, Shows & Prices",
+  "Phuket Nightlife: Bangla Road, Beach Clubs, Shows & Prices",
   "Phuket nightlife: Bangla Road clubs in Patong, beach clubs, Simon Cabaret, Muay Thai, Old Town bars and night markets, with 2026 prices and transport.",
   "/phuket/",
 );
@@ -15,7 +15,7 @@ export default function PhuketPage() {
   return (
     <PageShell
       path="/phuket/"
-      title="Phuket Nightlife Guide 2026"
+      title="Phuket Nightlife Guide"
       lead="Patong’s Bangla Road is the loud centre of Phuket nightlife. Beach clubs run from late morning to sunset, Simon Cabaret and Muay Thai fill the early evening, and Phuket Old Town is the quieter cocktail option."
     >
       <Section title="Main areas at a glance">

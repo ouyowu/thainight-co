@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Tree Town Pattaya 2026 – Open-Air Bars, Food & Live Music",
+  "Tree Town Pattaya – Open-Air Bars, Food & Live Music",
   "Tree Town on Soi Buakhao in 2026: open-air bars, street food and live bands, no entry fee. What it costs, when it fills, and how it compares to Walking Street.",
   "/pattaya/areas/tree-town/",
 );
@@ -17,7 +17,7 @@ export default function TreeTownPage() {
   return (
     <PageShell
       path="/pattaya/areas/tree-town/"
-      title="Tree Town Pattaya 2026"
+      title="Tree Town Pattaya"
       lead="Tree Town is an open-air bar and food complex on Soi Buakhao: dozens of small bars, street food and live music overlapping in one compound. More festival courtyard than bar street, and there is no charge to walk in."
     >
       <GuidePhoto {...photos.centralPattaya} />

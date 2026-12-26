@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Luxury Hotels 2026 – Five-Star Nightly Rates",
+  "Pattaya Luxury Hotels – Five-Star Nightly Rates",
   "What large Pattaya five-star hotels cost in 2026. Nightly samples for Hilton Pattaya and Royal Cliff, to confirm on the spot, plus Agoda links for both.",
   "/pattaya/luxury-hotels/",
 );
@@ -15,7 +15,7 @@ export default function PattayaLuxuryHotelsPage() {
   return (
     <PageShell
       path="/pattaya/luxury-hotels/"
-      title="Pattaya Luxury Hotels (2026)"
+      title="Pattaya Luxury Hotels"
       lead="Pattaya’s large five-star hotels are beach towers and a cliff resort with its own beach, not a ranked list. Two of them have current published rates from more than one site. Confirm the night you actually want."
     >
       <Section title="What a night costs">

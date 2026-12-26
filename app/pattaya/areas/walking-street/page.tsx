@@ -8,14 +8,14 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Walking Street Pattaya Guide 2026 – Prices, Clubs & Live Music",
+  "Walking Street Pattaya Guide – Prices, Clubs & Live Music",
   "Walking Street guide: 2026 drink prices, clubs and live music, best arrival time, seafood, and how to avoid common bill and tout issues.",
   "/pattaya/areas/walking-street/",
 );
 
 export default function WalkingStreetPage() {
   return (
-    <PageShell path="/pattaya/areas/walking-street/" title="Walking Street Pattaya Guide 2026 – Prices, Clubs & What to Expect">
+    <PageShell path="/pattaya/areas/walking-street/" title="Walking Street Pattaya Guide – Prices, Clubs & What to Expect">
       <GuidePhoto {...photos.walkingStreet} />
       <Section title="Quick overview">
         <p>

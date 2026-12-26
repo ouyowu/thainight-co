@@ -5,7 +5,7 @@ import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Baht Bus Price 2026 – Routes, Riding & Overpaying",
+  "Pattaya Baht Bus Price – Routes, Riding & Overpaying",
   "Pattaya baht bus (songthaew) fares in 2026: 10–20 THB on fixed routes vs private charter, Beach Road and Second Road, and how not to pay charter prices.",
   "/pattaya/baht-bus/",
 );
@@ -14,7 +14,7 @@ export default function BahtBusPage() {
   return (
     <PageShell
       path="/pattaya/baht-bus/"
-      title="Pattaya Baht Bus Price & Routes (2026)"
+      title="Pattaya Baht Bus Price & Routes"
       lead="On a fixed route a baht bus costs 10–20 THB per person. The moment you tell the driver where you want to go, it becomes a private charter at a much higher price."
     >
       <Section title="2026 fares">
