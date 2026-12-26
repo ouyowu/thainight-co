@@ -64,6 +64,7 @@ export default function ChiangMaiNightMarketsPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
           { href: "/chiang-mai/old-city-nightlife/", label: "Old City bars" },
           { href: "/cash/", label: "Cash & ATMs" },

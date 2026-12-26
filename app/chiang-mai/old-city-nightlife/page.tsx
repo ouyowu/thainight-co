@@ -54,6 +54,7 @@ export default function OldCityPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
           { href: "/chiang-mai/nimman-nightlife/", label: "Nimman" },
           { href: "/chiang-mai/night-markets/", label: "Night markets" },

@@ -79,6 +79,7 @@ export default function PattayaNightActivitiesPage() {
 
       <Related
         links={[
+          { href: "/pattaya/sanctuary-of-truth-night/", label: "Sanctuary of Truth at night" },
           { href: "/pattaya/first-timer/", label: "First-timer" },
           { href: "/pattaya/bar-types/", label: "Bar types" },
           { href: "/pattaya/one-night-plan/", label: "One-night plans" },

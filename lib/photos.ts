@@ -63,6 +63,12 @@ export const photos = {
     credit: "BrokenSphere / Wikimedia Commons (CC BY 3.0)",
     href: "https://commons.wikimedia.org/wiki/File:Muay_Thai_match_at_Rajadamnern_Stadium_2007-05-20_1.JPG",
   },
+  sanctuaryOfTruth: {
+    src: "/images/sanctuary-of-truth-carvings.webp",
+    alt: "Carved wooden figures stored in the grounds of the Sanctuary of Truth, Pattaya, in 2024",
+    credit: "Mustang Joe / Wikimedia Commons (CC0)",
+    href: "https://commons.wikimedia.org/wiki/File:Carvings_at_the_Sanctuary_of_Truth,_Thailand.jpg",
+  },
   taxiMeter: {
     src: "/images/taxi-meter.webp",
     alt: "Green-and-yellow and all-yellow metered taxis parked on a Bangkok street",

@@ -50,6 +50,7 @@ export const pattayaGuides = [
   { href: "/pattaya/night-activities/", label: "Night activities: Muay Thai, markets" },
   { href: "/pattaya/max-muay-thai-stadium/", label: "Max Muay Thai ticket price" },
   { href: "/pattaya/night-markets/", label: "Thepprasit night market" },
+  { href: "/pattaya/sanctuary-of-truth-night/", label: "Sanctuary of Truth at night" },
   { href: "/pattaya/bar-types/", label: "Bar & club types" },
   { href: "/pattaya/where-to-stay/", label: "Where to stay for nightlife" },
   { href: "/pattaya/luxury-hotels/", label: "Luxury hotels" },
@@ -78,6 +79,7 @@ export const chiangMaiGuides = [
   { href: "/chiang-mai/boutique-hotels/", label: "Boutique hotels" },
   { href: "/chiang-mai/couples-hotels/", label: "Hotels for couples" },
   { href: "/chiang-mai/night-markets/", label: "Night markets" },
+  { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },
   { href: "/chiang-mai/nimman-nightlife/", label: "Nimman bars & clubs" },
   { href: "/chiang-mai/old-city-nightlife/", label: "Old City & riverside live music" },
 ] as const;
@@ -93,6 +95,7 @@ export const phuketGuides = [
   { href: "/phuket/bangla-road/", label: "Bangla Road clubs & prices" },
   { href: "/phuket/beach-clubs/", label: "Beach clubs: minimum spend" },
   { href: "/phuket/simon-cabaret/", label: "Simon Cabaret tickets" },
+  { href: "/phuket/carnival-magic/", label: "Carnival Magic tickets" },
   { href: "/phuket/muay-thai/", label: "Muay Thai: Bangla & Patong stadiums" },
   { href: "/phuket/night-markets/", label: "Night markets" },
   { href: "/phuket/airport-to-patong-taxi-price/", label: "Airport → Patong taxi price" },

@@ -73,6 +73,7 @@ export default function SimonCabaretPage() {
 
       <Related
         links={[
+          { href: "/phuket/carnival-magic/", label: "Carnival Magic tickets" },
           { href: "/pattaya/cabaret-shows/", label: "Pattaya cabaret shows" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret (Bangkok)" },
           { href: "/phuket/", label: "Phuket nightlife" },
