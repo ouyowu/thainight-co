@@ -16,7 +16,7 @@ export default function KhantokeDinnerPage() {
     <PageShell
       path="/chiang-mai/khantoke-dinner/"
       title="Khantoke Dinner Show in Chiang Mai"
-      opening="A khantoke dinner is a northern Thai meal served on a low round tray, eaten while dancers perform. At Old Chiang Mai Cultural Center it runs every evening from 18:30 to 20:30 and costs 690 to 1,290 THB for an adult with dinner, or 490 THB to watch the show without eating. It is an early night: you are out by 20:30, with the night markets still ahead of you."
+      opening="A khantoke dinner is a northern Thai meal served on a low round tray, with a dance performance the same evening. At Old Chiang Mai Cultural Center it runs every evening from 18:30 to 20:30 and costs 690 to 1,290 THB for an adult with dinner, or 490 THB to watch the show without eating. It is an early night: you are out by 20:30, with the night markets still ahead of you."
     >
       <Section title="Prices">
         <PriceTable
@@ -49,8 +49,9 @@ export default function KhantokeDinnerPage() {
           ]}
         />
         <p>
-          Dinner comes before the show, not during all of it, so being on time matters more than
-          at a restaurant.
+          Dinner is served at 18:35 and the performance starts at 19:10, so being on time
+          matters more than at a restaurant. The venue’s pages do not say whether food is still
+          served once the show has started.
         </p>
       </Section>
 

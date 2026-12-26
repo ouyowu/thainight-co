@@ -137,6 +137,7 @@ export default function CalypsoVsGoldenDomePage() {
 
       <Related
         links={[
+          { href: "/bangkok/cabaret-with-kids/", label: "Cabaret shows with kids" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
           { href: "/thailand/cabaret-seats/", label: "Cabaret seats: is VIP worth it?" },
           { href: "/pattaya/cabaret-shows/", label: "Pattaya cabaret shows" },

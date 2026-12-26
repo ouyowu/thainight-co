@@ -16,6 +16,7 @@ export const bangkokGuides = [
   { href: "/bangkok/dinner-cruise-princess-vs-chaophraya/", label: "Chao Phraya Princess vs Chaophraya Cruise" },
   { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
   { href: "/bangkok/calypso-vs-golden-dome/", label: "Calypso vs Golden Dome" },
+  { href: "/bangkok/cabaret-with-kids/", label: "Cabaret shows with kids" },
   { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },
   { href: "/bangkok/night-markets/", label: "Night markets" },
   { href: "/bangkok/jodd-fairs-vs-asiatique/", label: "Jodd Fairs vs Asiatique" },

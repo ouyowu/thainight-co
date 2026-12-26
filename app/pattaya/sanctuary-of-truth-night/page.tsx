@@ -73,7 +73,9 @@ export default function SanctuaryOfTruthNightPage() {
 
       <Section title="Fitting it into a Pattaya evening">
         <p>
-          You are finished by 20:30, in time for a 21:00 cabaret show. Show times and seats:{" "}
+          You are not out until 20:30 and Naklua is a ride from the centre, so a 21:00 cabaret
+          show the same night is very tight. Keep the show for another evening, or make this the
+          one ticketed thing that night. Show times and seats:{" "}
           <A href="/pattaya/cabaret-shows/">Pattaya cabaret shows</A>. Naklua is a ride from the
           centre; fares and how the baht bus works are on{" "}
           <A href="/pattaya/getting-around/">getting around Pattaya at night</A> and{" "}

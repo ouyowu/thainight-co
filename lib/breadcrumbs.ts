@@ -27,6 +27,7 @@ const LABELS: Record<string, string> = {
   "old-city-nightlife": "Old City & riverside",
   "calypso-cabaret": "Calypso Cabaret",
   "rajadamnern-seats": "Rajadamnern seats",
+  "cabaret-with-kids": "Cabaret shows with kids",
   "sanctuary-of-truth-night": "Sanctuary of Truth at night",
   "carnival-magic": "Carnival Magic",
   "khantoke-dinner": "Khantoke dinner show",

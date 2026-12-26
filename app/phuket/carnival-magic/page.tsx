@@ -124,8 +124,7 @@ export default function CarnivalMagicPage() {
         ]}
       >
         <p>
-          FantaSea’s open days and the size of its cast were read from its site by a second
-          reader, not by the writer of this page. This page has no photo because we found none of
+          This page has no photo because we found none of
           the park with a licence we can use, and no ticket link because we have none for it.
         </p>
       </Sources>
