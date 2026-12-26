@@ -2,6 +2,48 @@ import { Suspense } from "react";
 import { GuideMedia } from "@/components/demo/GuideMedia";
 import { HomeInteractive } from "@/components/site/HomeInteractive";
 import { demoGuides } from "@/lib/demo-guides";
+import {
+  bangkokAreas,
+  bangkokGuides,
+  chiangMaiGuides,
+  generalGuides,
+  pattayaAreas,
+  pattayaGuides,
+  phuketGuides,
+} from "@/lib/guides";
+
+/**
+ * Every published guide as a plain link in the page's own HTML. The cards further up are drawn in the browser, so
+ * without this list the home page links to the city hubs and little else.
+ */
+const allGuides: { city: string; href: string; links: readonly { href: string; label: string }[] }[] = [
+  {
+    city: "Bangkok",
+    href: "/bangkok/",
+    links: [
+      ...bangkokGuides,
+      { href: "/bangkok/prices/", label: "Nightlife prices" },
+      { href: "/bangkok/hotels-nana-asok/", label: "Sukhumvit hotels for nightlife" },
+      { href: "/bangkok/areas/", label: "Nightlife areas compared" },
+      ...bangkokAreas,
+    ],
+  },
+  {
+    city: "Pattaya",
+    href: "/pattaya/",
+    links: [
+      ...pattayaGuides,
+      { href: "/pattaya/prices/", label: "Nightlife prices" },
+      { href: "/pattaya/hotels-walking-street/", label: "Hotels near Walking Street" },
+      { href: "/pattaya/areas/", label: "Nightlife areas compared" },
+      ...pattayaAreas,
+    ],
+  },
+  { city: "Phuket", href: "/phuket/", links: phuketGuides },
+  { city: "Chiang Mai", href: "/chiang-mai/", links: chiangMaiGuides },
+  { city: "Thailand", href: "/thailand/", links: generalGuides },
+];
+
 
 const cityIntros = [
   {
@@ -89,6 +131,29 @@ export function HomeView() {
       <Suspense fallback={null}>
         <HomeInteractive />
       </Suspense>
+      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+        <h2 className="font-sign text-center text-4xl sm:text-5xl">All guides</h2>
+        <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+          {allGuides.map((group) => (
+            <div key={group.city}>
+              <h3 className="font-sign text-2xl">
+                <a href={group.href} className="hover:underline">
+                  {group.city}
+                </a>
+              </h3>
+              <ul className="mt-3 space-y-2 text-sm leading-5">
+                {group.links.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href} className="text-muted hover:text-foreground hover:underline">
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
