@@ -5,7 +5,7 @@ import { Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Old City & Riverside Nightlife 2026 – Chiang Mai Bars & Prices",
+  "Old City & Riverside Nightlife – Chiang Mai Bars & Prices",
   "Old City and riverside nightlife in Chiang Mai for 2026: North Gate Jazz Co-Op, bars near Tha Phae Gate, riverside live music, prices and bill tips.",
   "/chiang-mai/old-city-nightlife/",
 );
@@ -14,7 +14,7 @@ export default function OldCityPage() {
   return (
     <PageShell
       path="/chiang-mai/old-city-nightlife/"
-      title="Chiang Mai Old City & Riverside Nightlife (2026)"
+      title="Chiang Mai Old City & Riverside Nightlife"
       lead="The Old City is the cheapest, most walkable night out in Chiang Mai: live jazz at the North Gate, backpacker bars near Tha Phae Gate, and riverside restaurants with bands a short ride east."
     >
       <Section title="Where to go">

@@ -4,14 +4,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Getting Around Phuket at Night 2026",
+  "Getting Around Phuket at Night",
   "Getting around Phuket at night: walk Bangla Road, use Grab or Bolt, and the songthaew and Smart Bus fares confirmed from two sources.",
   "/phuket/getting-around/",
 );
 
 export default function PhuketGettingAroundPage() {
   return (
-    <PageShell path="/phuket/getting-around/" title="Getting Around Phuket at Night (2026)">
+    <PageShell path="/phuket/getting-around/" title="Getting Around Phuket at Night">
       <p>
         Phuket has no train and no metro. Walk inside Patong, and use Grab or Bolt once the trip
         leaves the beach you are standing on. Shared songthaews are a daytime ride. They are not

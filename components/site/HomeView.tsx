@@ -46,7 +46,7 @@ export function HomeView() {
           </p>
           <div className="sign sign-cream -rotate-1 px-4 py-4 sm:px-6">
             <h1 className="font-sign text-3xl leading-none sm:text-5xl">
-              Thailand Nightlife Guides 2026: Bangkok, Pattaya, Chiang Mai and Phuket
+              Thailand Nightlife Guides: Bangkok, Pattaya, Chiang Mai and Phuket
             </h1>
             <p className="mt-3 text-sm leading-6 sm:text-base">
               Practical nightlife guides for Bangkok, Pattaya, Chiang Mai and Phuket: rooftop bars, clubs, Muay Thai,

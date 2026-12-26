@@ -5,7 +5,7 @@ import { A, Bullets, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Nightlife Scams in Bangkok & Pattaya 2026",
+  "Nightlife Scams in Bangkok & Pattaya",
   "Common nightlife scams and how to avoid them: tout shows, padded bills, taxi and tuk-tuk overcharges, fake tickets, jet-ski damage claims and more.",
   "/scams/",
 );
@@ -78,7 +78,7 @@ export default function ScamsPage() {
   return (
     <PageShell
       path="/scams/"
-      title="Common Nightlife Scams in Bangkok & Pattaya (2026)"
+      title="Common Nightlife Scams in Bangkok & Pattaya"
       lead="The common nightlife scams in Bangkok and Pattaya are 'cheap show' tout traps, padded bar bills, taxi and tuk-tuk overcharges, fake tickets, Pattaya jet-ski damage claims, drink spiking and phone snatching. Never follow touts upstairs, pay round by round, use Grab or Bolt, and call Tourist Police on 1155."
     >
       <ol className="list-decimal space-y-5 pl-5">

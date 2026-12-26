@@ -5,7 +5,7 @@ import { Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Night Markets 2026: Old Town Sunday, Naka, Chillva, Patong",
+  "Phuket Night Markets: Old Town Sunday, Naka, Chillva, Patong",
   "Phuket night markets in 2026: Old Town Sunday Walking Street, Naka Weekend Market, Chillva, Banzaan and Malin Plaza in Patong, Kata and Karon — days and hours.",
   "/phuket/night-markets/",
 );
@@ -14,7 +14,7 @@ export default function PhuketNightMarketsPage() {
   return (
     <PageShell
       path="/phuket/night-markets/"
-      title="Phuket Night Markets (2026)"
+      title="Phuket Night Markets"
       lead="Plan around the day: Sunday is Phuket Old Town’s walking street, Saturday–Sunday is Naka, Monday–Saturday is Chillva. In Patong, Banzaan and Malin Plaza run every day."
     >
       <Section title="Markets, days and hours">

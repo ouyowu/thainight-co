@@ -7,7 +7,7 @@ import { chiangMaiGuides } from "@/lib/guides";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Nightlife 2026: Nimman, Old City & Night Markets",
+  "Chiang Mai Nightlife: Nimman, Old City & Night Markets",
   "Chiang Mai nightlife: Nimman bars and clubs, Old City live music, riverside bars and night markets, with 2026 drink prices and closing times.",
   "/chiang-mai/",
 );
@@ -16,7 +16,7 @@ export default function ChiangMaiPage() {
   return (
     <PageShell
       path="/chiang-mai/"
-      title="Chiang Mai Nightlife Guide 2026"
+      title="Chiang Mai Nightlife Guide"
       lead="Chiang Mai nights are slower and cheaper than Bangkok: night markets from late afternoon, live music in the Old City, cocktails and clubs on Nimman. Most bars close around 01:00–02:00."
     >
       <Section title="Main areas at a glance">

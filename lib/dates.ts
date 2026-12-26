@@ -1,71 +1,73 @@
-import { execFileSync } from "node:child_process";
-
 /**
- * Per-route last-modified dates (YYYY-MM-DD). Used by sitemap and PageShell JSON-LD.
- * When this build has a full git history, lastmod is that page file's last commit
- * date. A missing git binary or a shallow clone keeps the map below so the sitemap
- * still builds and does not publish a truncated history as if it were complete.
+ * Per-route date of the last content change or recheck (YYYY-MM-DD).
+ * Single source for the "Last updated" line, Article JSON-LD and the sitemap.
+ * Update a page's entry in the same commit that changes or rechecks its facts.
+ * Title, layout and link-only edits do not count. A route with no entry shows no date.
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
   "/": "2026-10-10",
   "/bangkok/": "2026-10-15",
   "/bangkok/first-timer/": "2026-10-15",
-  "/bangkok/faq/": "2026-10-10",
-  "/bangkok/getting-around/": "2026-10-09",
-  "/bangkok/airport/": "2026-10-13",
+  "/bangkok/faq/": "2026-10-14",
+  "/bangkok/getting-around/": "2026-10-10",
+  "/bangkok/airport/": "2026-10-14",
   "/bangkok/night-activities/": "2026-10-10",
   "/bangkok/rooftop-bars/": "2026-10-10",
-  "/bangkok/muay-thai/": "2026-10-10",
-  "/bangkok/dinner-cruise/": "2026-10-10",
+  "/bangkok/muay-thai/": "2026-12-14",
+  "/bangkok/soi-11-rooftop-bars/": "2026-10-10",
+  "/bangkok/sky-bar/": "2026-12-14",
+  "/bangkok/dinner-cruise/": "2026-12-14",
+  "/bangkok/taxi-fare/": "2026-10-14",
+  "/bangkok/calypso-cabaret/": "2026-12-14",
+  "/bangkok/airport-to-sukhumvit-taxi-price/": "2026-10-14",
+  "/bangkok/don-mueang-to-sukhumvit-taxi-price/": "2026-10-14",
   "/bangkok/night-markets/": "2026-10-15",
   "/bangkok/jodd-fairs-vs-asiatique/": "2026-10-15",
   "/bangkok/songkran/": "2026-10-15",
   "/bangkok/new-years-eve/": "2026-12-26",
   "/bangkok/ladies-night/": "2026-10-10",
-  "/bangkok/bar-types/": "2026-10-10",
+  "/bangkok/bar-types/": "2026-10-14",
   "/bangkok/where-to-stay/": "2026-10-15",
   "/bangkok/luxury-hotels/": "2026-12-25",
   "/bangkok/design-hotels/": "2026-10-14",
   "/bangkok/couples-hotels/": "2026-12-25",
-  "/bangkok/hotels-nana-asok/": "2026-10-13",
+  "/bangkok/hotels-nana-asok/": "2026-10-14",
   "/bangkok/areas/": "2026-10-15",
   "/bangkok/areas/soi-11/": "2026-10-15",
   "/bangkok/areas/khao-san/": "2026-10-16",
   "/bangkok/areas/patpong/": "2026-10-15",
   "/bangkok/areas/rca-thonglor/": "2026-10-15",
-  "/bangkok/rca-clubs/": "2026-10-16",
   "/bangkok/one-night-plan/": "2026-10-10",
   "/bangkok/prices/": "2026-10-16",
-  "/bangkok/tonight/": "2026-10-10",
   "/pattaya/": "2026-10-15",
   "/pattaya/first-timer/": "2026-10-10",
   "/pattaya/faq/": "2026-10-10",
-  "/pattaya/getting-around/": "2026-10-09",
+  "/pattaya/getting-around/": "2026-10-14",
   "/pattaya/airport/": "2026-10-10",
   "/pattaya/bangkok-to-pattaya/": "2026-10-10",
-  "/pattaya/night-activities/": "2026-10-13",
-  "/pattaya/night-markets/": "2026-10-13",
-  "/pattaya/max-muay-thai-stadium/": "2026-10-13",
-  "/pattaya/cabaret-shows/": "2026-10-10",
-  "/pattaya/bar-types/": "2026-10-10",
+  "/pattaya/night-activities/": "2026-10-14",
+  "/pattaya/night-markets/": "2026-10-14",
+  "/pattaya/max-muay-thai-stadium/": "2026-12-14",
+  "/pattaya/cabaret-shows/": "2026-10-14",
+  "/pattaya/tiffany-show/": "2026-12-25",
+  "/pattaya/alcazar-show/": "2026-12-14",
+  "/pattaya/bangkok-airport-to-pattaya-taxi-price/": "2026-12-25",
+  "/pattaya/baht-bus/": "2026-10-10",
+  "/pattaya/bar-types/": "2026-10-14",
   "/pattaya/where-to-stay/": "2026-10-15",
   "/pattaya/luxury-hotels/": "2026-10-14",
   "/pattaya/beachfront-resorts/": "2026-10-14",
   "/pattaya/couples-hotels/": "2026-10-14",
-  "/pattaya/hotels-walking-street/": "2026-10-13",
+  "/pattaya/hotels-walking-street/": "2026-10-14",
   "/pattaya/areas/": "2026-10-15",
   "/pattaya/areas/walking-street/": "2026-10-15",
   "/pattaya/areas/jomtien-beach-road/": "2026-10-16",
   "/pattaya/areas/soi-buakhao/": "2026-10-15",
   "/pattaya/areas/tree-town/": "2026-10-15",
-  "/pattaya/one-night-plan/": "2026-10-10",
+  "/pattaya/one-night-plan/": "2026-10-14",
   "/pattaya/prices/": "2026-10-15",
-  "/pattaya/tonight/": "2026-10-10",
-  "/bangkok/calypso-cabaret/": "2026-10-10",
-  "/bangkok/airport-to-sukhumvit-taxi-price/": "2026-10-10",
-  "/bangkok/don-mueang-to-sukhumvit-taxi-price/": "2026-10-13",
-  "/chiang-mai/": "2026-10-13",
+  "/chiang-mai/": "2026-10-14",
   "/chiang-mai/first-timer/": "2026-10-15",
   "/chiang-mai/where-to-stay/": "2026-10-14",
   "/chiang-mai/luxury-hotels/": "2026-12-25",
@@ -75,7 +77,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
   "/chiang-mai/first-night/": "2026-12-25",
   "/chiang-mai/nimman-nightlife/": "2026-10-10",
   "/chiang-mai/old-city-nightlife/": "2026-10-10",
-  "/phuket/": "2026-10-13",
+  "/phuket/": "2026-12-25",
   "/phuket/first-timer/": "2026-10-14",
   "/phuket/prices/": "2026-10-15",
   "/phuket/getting-around/": "2026-10-14",
@@ -85,68 +87,45 @@ export const PAGE_MODIFIED: Record<string, string> = {
   "/phuket/couples-hotels/": "2026-10-14",
   "/phuket/bangla-road/": "2026-12-25",
   "/phuket/beach-clubs/": "2026-12-25",
-  "/phuket/simon-cabaret/": "2026-10-10",
-  "/phuket/muay-thai/": "2026-10-10",
+  "/phuket/simon-cabaret/": "2026-12-14",
+  "/phuket/muay-thai/": "2026-12-14",
   "/phuket/night-markets/": "2026-10-10",
-  "/phuket/airport-to-patong-taxi-price/": "2026-10-10",
+  "/phuket/airport-to-patong-taxi-price/": "2026-10-14",
   "/thailand/": "2026-10-15",
   "/thailand/alcohol-ban-days-2026/": "2026-10-15",
-  "/koh-samui/where-to-stay/": "2026-10-15",
   "/thailand/esim-for-tourists/": "2026-12-25",
+  "/koh-samui/where-to-stay/": "2026-10-15",
   "/scams/": "2026-10-15",
   "/budgets/": "2026-10-15",
-  "/cash/": "2026-10-09",
+  "/cash/": "2026-10-14",
   "/prices/": "2026-10-15",
-  "/safety/": "2026-10-10",
+  "/safety/": "2026-10-14",
   "/about/": "2026-10-10",
   "/disclaimer/": "2026-10-10",
   "/affiliate-disclosure/": "2026-10-10",
+  "/bangkok/rca-clubs/": "2026-10-16",
+  "/bangkok/tonight/": "2026-10-10",
+  "/pattaya/tonight/": "2026-10-10",
 };
 
-const FALLBACK_DATE = "2026-10-10";
-const cache = new Map<string, string>();
-let gitMode: "full" | "off" | null = null;
-
-function git(args: string[]): string | null {
-  try {
-    return execFileSync("git", args, {
-      cwd: process.cwd(),
-      encoding: "utf8",
-      stdio: ["ignore", "pipe", "ignore"],
-    }).trim();
-  } catch {
-    return null;
-  }
+export function lastModifiedIso(path: string): string | undefined {
+  return PAGE_MODIFIED[path];
 }
 
-function gitDatesAvailable(): boolean {
-  if (gitMode) return gitMode === "full";
-  const inside = git(["rev-parse", "--is-inside-work-tree"]);
-  const shallow = git(["rev-parse", "--is-shallow-repository"]);
-  const sample = git(["log", "-1", "--format=%cs", "--", "app/page.tsx"]);
-  gitMode = inside === "true" && shallow === "false" && /^\d{4}-\d{2}-\d{2}$/.test(sample ?? "") ? "full" : "off";
-  return gitMode === "full";
+export function lastModifiedDate(path: string): Date | undefined {
+  const iso = lastModifiedIso(path);
+  return iso ? new Date(`${iso}T00:00:00Z`) : undefined;
 }
 
-function routeFile(path: string): string {
-  if (path === "/") return "app/page.tsx";
-  const clean = path.endsWith("/") ? path : `${path}/`;
-  return `app${clean}page.tsx`;
-}
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
 
-export function lastModifiedIso(path: string): string {
-  const cached = cache.get(path);
-  if (cached) return cached;
-  let date: string | null = null;
-  if (gitDatesAvailable()) {
-    const out = git(["log", "-1", "--format=%cs", "--", routeFile(path)]);
-    if (out && /^\d{4}-\d{2}-\d{2}$/.test(out)) date = out;
-  }
-  const value = date ?? PAGE_MODIFIED[path] ?? FALLBACK_DATE;
-  cache.set(path, value);
-  return value;
-}
-
-export function lastModifiedDate(path: string): Date {
-  return new Date(`${lastModifiedIso(path)}T00:00:00Z`);
+/** "2026-12-14" -> "14 December 2026". */
+export function lastUpdatedLabel(path: string): string | undefined {
+  const iso = lastModifiedIso(path);
+  if (!iso) return undefined;
+  const [year, month, day] = iso.split("-").map(Number);
+  return `${day} ${MONTHS[month - 1]} ${year}`;
 }

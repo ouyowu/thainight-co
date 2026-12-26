@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Design Hotels 2026 – Sukhumvit Suites",
+  "Bangkok Design Hotels – Sukhumvit Suites",
   "Design and boutique suites on Sukhumvit in 2026, with a published nightly band for 137 Pillars Suites. Confirm on the spot. Agoda link for 137 Pillars Suites.",
   "/bangkok/design-hotels/",
 );
@@ -15,7 +15,7 @@ export default function BangkokDesignHotelsPage() {
   return (
     <PageShell
       path="/bangkok/design-hotels/"
-      title="Bangkok Design Hotels on Sukhumvit (2026)"
+      title="Bangkok Design Hotels on Sukhumvit"
       lead="Sukhumvit’s design stays are suite hotels and small residences around Thong Lo and the sois near Phrom Phong, not the famous river palaces. One property has two current published rates. Thai Night does not rank the rest."
     >
       <Section title="A verified nightly band">

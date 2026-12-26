@@ -5,7 +5,7 @@ import { A, LinkList, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Nightlife Prices 2026 – Drinks, Clubs & Airport Transfers",
+  "Phuket Nightlife Prices – Drinks, Clubs & Airport Transfers",
   "Phuket nightlife prices for 2026 where two public sources agree: Bangla Road beer, cocktails and club entry, plus the airport limousine and Smart Bus to Patong.",
   "/phuket/prices/",
 );
@@ -14,7 +14,7 @@ export default function PhuketPricesPage() {
   return (
     <PageShell
       path="/phuket/prices/"
-      title="Phuket Nightlife Prices (2026)"
+      title="Phuket Nightlife Prices"
       lead="A published Phuket range appears here only when two current public sources state it the same way. Beach-club minimums and pool-villa rates stay on their own pages."
     >
       <Section title="Bangla Road">

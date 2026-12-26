@@ -8,14 +8,14 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Soi Buakhao Pattaya 2026 – Budget Nightlife & Food Guide",
+  "Soi Buakhao Pattaya – Budget Nightlife & Food Guide",
   "Soi Buakhao in 2026: cheap beer bars, sports pubs, street food and live music, a night's cost against Walking Street, how the bar bill works, and getting there.",
   "/pattaya/areas/soi-buakhao/",
 );
 
 export default function SoiBuakhaoPage() {
   return (
-    <PageShell path="/pattaya/areas/soi-buakhao/" title="Soi Buakhao Pattaya 2026">
+    <PageShell path="/pattaya/areas/soi-buakhao/" title="Soi Buakhao Pattaya">
       <GuidePhoto {...photos.centralPattaya} />
       <p className="text-sm text-muted">Licensed street photos of Soi Buakhao itself are scarce. The photo is CentralFestival on Beach Road — Soi Buakhao sits a few blocks inland, between Second and Third Road.</p>
       <p>

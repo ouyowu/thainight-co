@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Luxury Hotels 2026 – Nightly Rates",
+  "Chiang Mai Luxury Hotels – Nightly Rates",
   "What a Chiang Mai luxury hotel costs in 2026: Four Seasons in Mae Rim and 137 Pillars House. Ranges to confirm on the spot, plus Agoda links for both hotels.",
   "/chiang-mai/luxury-hotels/",
 );
@@ -15,7 +15,7 @@ export default function ChiangMaiLuxuryHotelsPage() {
   return (
     <PageShell
       path="/chiang-mai/luxury-hotels/"
-      title="Chiang Mai Luxury Hotels (2026)"
+      title="Chiang Mai Luxury Hotels"
       lead="Chiang Mai luxury is a valley resort north of town, or a small suite hotel on the Ping River. Two properties have a nightly figure from more than one current source. Thai Night does not rank them."
     >
       <Section title="What a night costs">

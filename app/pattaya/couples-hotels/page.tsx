@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Hotels for Couples 2026 – Suites, Pools and a Beach View",
+  "Pattaya Hotels for Couples – Suites, Pools and a Beach View",
   "Pattaya hotels that suit a couple: a cliff resort with a private beach, and a north-beach resort with pool suites. 2026 ranges to confirm on the spot.",
   "/pattaya/couples-hotels/",
 );
@@ -15,7 +15,7 @@ export default function PattayaCouplesHotelsPage() {
   return (
     <PageShell
       path="/pattaya/couples-hotels/"
-      title="Pattaya Hotels for Couples (2026)"
+      title="Pattaya Hotels for Couples"
       lead="A Pattaya hotel that suits a couple is a full night in a quiet room: a suite, a pool, or a view of the sea, away from the loudest stretch of Beach Road. Two resorts have published rates from more than one listing. This is not a ranking."
     >
       <Section title="What a night costs">

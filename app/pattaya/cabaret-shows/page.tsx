@@ -6,7 +6,7 @@ import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Cabaret Show Tickets 2026 – Tiffany’s vs Alcazar Prices",
+  "Pattaya Cabaret Show Tickets – Tiffany’s vs Alcazar Prices",
   "Pattaya cabaret show tickets in 2026: Tiffany’s and Alcazar seat prices, show times, which to choose, where to book and the photo-tip and street-ticket traps.",
   "/pattaya/cabaret-shows/",
 );
@@ -15,7 +15,7 @@ export default function CabaretShowsPage() {
   return (
     <PageShell
       path="/pattaya/cabaret-shows/"
-      title="Pattaya Cabaret Show Tickets (2026) – Tiffany’s vs Alcazar"
+      title="Pattaya Cabaret Show Tickets – Tiffany’s vs Alcazar"
       lead="Alcazar is the cheaper ticket (VIP about 900 THB); Tiffany’s is the more polished production (from about 800–900 THB mezzanine up to 2,000+ THB Diamond). Both are on Pattaya 2nd Road and run several shows a night."
     >
       <Section title="2026 ticket prices">

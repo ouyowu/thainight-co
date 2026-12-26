@@ -8,7 +8,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Tiffany’s Show Pattaya 2026 – Ticket Prices, Show Times & Seats",
+  "Tiffany’s Show Pattaya – Ticket Prices, Show Times & Seats",
   "Tiffany’s Show Pattaya in 2026: ticket prices from mezzanine to VIP Diamond, show times, which seat to book, dress code and how to get there.",
   "/pattaya/tiffany-show/",
 );
@@ -17,7 +17,7 @@ export default function TiffanyShowPage() {
   return (
     <PageShell
       path="/pattaya/tiffany-show/"
-      title="Tiffany’s Show Pattaya (2026) – Prices, Times & Seats"
+      title="Tiffany’s Show Pattaya – Prices, Times & Seats"
       lead="Pattaya’s best-known cabaret: a 75-minute production on Pattaya 2nd Road with three shows a night. Seats run from about 800 THB to over 2,000 THB."
     >
       <KnowBeforeYouGo

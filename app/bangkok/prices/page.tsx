@@ -8,14 +8,14 @@ const lead =
   "A night out in Bangkok costs about 600–900 THB for street beers, 1,800–2,800 THB for a Sukhumvit bar plus a club, and 3,500–5,000 THB if you start at a rooftop. Street beer runs 80–150 THB, club entry 300–500 THB, and rooftops often add ++ (10% service plus 7% VAT).";
 
 export const metadata = pageMeta(
-  "Bangkok Nightlife Prices 2026 – Drinks, Clubs & a Night's Budget",
+  "Bangkok Nightlife Prices – Drinks, Clubs & a Night's Budget",
   "What a Bangkok night costs in 2026: beer and cocktail prices by venue, club entry, what ++ adds, three night budgets, tipping, and how to spend less.",
   "/bangkok/prices/",
 );
 
 export default function BangkokPricesPage() {
   return (
-    <PageShell path="/bangkok/prices/" title="Bangkok Nightlife Prices (2026)" lead={lead}>
+    <PageShell path="/bangkok/prices/" title="Bangkok Nightlife Prices" lead={lead}>
       <p>
         Typical 2026 ranges for a night out in Bangkok, from street bars to hotel rooftops. Individual venues sit inside the band. Confirm before you order.
       </p>

@@ -5,14 +5,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Nightlife Bar Types 2026",
+  "Bangkok Nightlife Bar Types",
   "Street bar vs cocktail bar vs rooftop vs club vs live music in Bangkok: what each format costs, when it fills, the dress code, and where to find it.",
   "/bangkok/bar-types/",
 );
 
 export default function BangkokBarTypesPage() {
   return (
-    <PageShell path="/bangkok/bar-types/" title="Bangkok Nightlife Bar Types 2026">
+    <PageShell path="/bangkok/bar-types/" title="Bangkok Nightlife Bar Types">
       <p>
         Pick the format first, then the street. Mixing everything on night one is how people get
         tired and overspend.

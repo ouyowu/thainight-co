@@ -6,7 +6,7 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangla Road Phuket 2026 – Clubs, Cover Charges & Scams",
+  "Bangla Road Phuket – Clubs, Cover Charges & Scams",
   "Bangla Road in Patong for 2026: Illuzion and the main clubs, cover charges, drink prices, hours, best nights, and how to avoid tab and taxi overcharges.",
   "/phuket/bangla-road/",
 );
@@ -15,7 +15,7 @@ export default function BanglaRoadPage() {
   return (
     <PageShell
       path="/phuket/bangla-road/"
-      title="Bangla Road, Patong (2026) – Clubs, Prices & Tips"
+      title="Bangla Road, Patong – Clubs, Prices & Tips"
       lead="Bangla Road turns pedestrian around 18:00 and peaks from 23:00 to 01:00. The big clubs run until about 04:00. Expect a cover from about 500 THB at Illuzion, more on headline DJ nights; most others are free to enter."
     >
       <Section title="The main clubs">

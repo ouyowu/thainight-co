@@ -5,14 +5,14 @@ import { A, Bullets, LinkList, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Nightlife First-Timer Guide 2026",
+  "Pattaya Nightlife First-Timer Guide",
   "First night in Pattaya: cabaret show, Walking Street, Tree Town and Soi Buakhao compared, with current prices and practical rules for 2026.",
   "/pattaya/first-timer/",
 );
 
 export default function PattayaFirstTimerPage() {
   return (
-    <PageShell path="/pattaya/first-timer/" title="Pattaya Nightlife First-Timer Guide (2026)">
+    <PageShell path="/pattaya/first-timer/" title="Pattaya Nightlife First-Timer Guide">
       <Section title="Quick answer">
         <p>
           Classic first night: a cabaret show around 19:00–20:00, dinner, then Walking Street from

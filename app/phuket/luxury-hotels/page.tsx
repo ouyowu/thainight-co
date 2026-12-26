@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Luxury Hotels 2026 – Keemala Nightly Rates",
+  "Phuket Luxury Hotels – Keemala Nightly Rates",
   "What a Phuket luxury hotel costs in 2026, using Keemala in Kamala as the hotel two sources both price. Confirm on the spot. Agoda link for Keemala.",
   "/phuket/luxury-hotels/",
 );
@@ -15,7 +15,7 @@ export default function PhuketLuxuryHotelsPage() {
   return (
     <PageShell
       path="/phuket/luxury-hotels/"
-      title="Phuket Luxury Hotels (2026)"
+      title="Phuket Luxury Hotels"
       lead="Phuket luxury is a hillside or a beach estate, and the rate almost doubles between the rainy months and December. One Kamala hotel has a nightly band from more than one 2026 source. Thai Night does not rank the others."
     >
       <Section title="What a night costs">

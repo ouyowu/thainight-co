@@ -13,7 +13,7 @@ const PATH = "/chiang-mai/first-night/";
 const CHECKED = "Prices checked 14 December 2026";
 
 export const metadata = pageMeta(
-  "Chiang Mai First Night 2026: Tha Phae Gate, Night Market, River",
+  "Chiang Mai First Night: Tha Phae Gate, Night Market, River",
   "Your first night in Chiang Mai: 17:30 at Tha Phae Gate, then the night market, then dinner by the Ping River. About ฿400–800 on foot; guided from about US$21.",
   PATH,
 );

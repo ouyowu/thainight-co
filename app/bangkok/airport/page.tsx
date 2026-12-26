@@ -6,14 +6,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Airport to City 2026 – BKK & DMK to Sukhumvit",
+  "Bangkok Airport to City – BKK & DMK to Sukhumvit",
   "Suvarnabhumi (BKK) and Don Mueang (DMK) to Sukhumvit, Silom and the riverside in 2026: Rail Link, Red Line, BTS, MRT, taxi and Grab, with prices.",
   "/bangkok/airport/",
 );
 
 export default function BangkokAirportPage() {
   return (
-    <PageShell path="/bangkok/airport/" title="Bangkok Airport to City (2026) – BKK & DMK">
+    <PageShell path="/bangkok/airport/" title="Bangkok Airport to City – BKK & DMK">
       <p>
         Two airports: Suvarnabhumi (BKK) and Don Mueang (DMK). Most nightlife visitors stay on
         Sukhumvit — see <A href="/bangkok/hotels-nana-asok/">where to stay</A>.

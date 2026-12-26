@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Hotels for Couples 2026 – Privacy, Suites and River Views",
+  "Bangkok Hotels for Couples – Privacy, Suites and River Views",
   "Bangkok hotels that suit a couple: a private riverside estate, rooms that face the river, and suites with a pool. 2026 ranges to confirm on the spot.",
   "/bangkok/couples-hotels/",
 );
@@ -15,7 +15,7 @@ export default function BangkokCouplesHotelsPage() {
   return (
     <PageShell
       path="/bangkok/couples-hotels/"
-      title="Bangkok Hotels for Couples (2026)"
+      title="Bangkok Hotels for Couples"
       lead="A hotel that suits a couple in Bangkok is a private room, a suite or a villa, and either a pool or a river view. The priced examples below are full-stay riverside hotels. This page is not a ranking."
     >
       <Section title="What a night costs">

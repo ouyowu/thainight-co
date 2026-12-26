@@ -5,14 +5,14 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Where to Stay in Bangkok for Nightlife 2026 – Sukhumvit Guide",
+  "Where to Stay in Bangkok for Nightlife – Sukhumvit Guide",
   "Nana, Asok, Phrom Phong or Thonglor? Which Sukhumvit BTS stop to stay near for rooftops, Soi 11 and clubs. Pick the area and stay type, not a branded list.",
   "/bangkok/hotels-nana-asok/",
 );
 
 export function WhereToStayGuide({ path }: { path: string }) {
   return (
-    <PageShell path={path} title="Where to Stay in Bangkok for Nightlife (2026)">
+    <PageShell path={path} title="Where to Stay in Bangkok for Nightlife">
       <p>
         For nightlife, the useful decision is the <strong>BTS stop</strong>, not a “best hotel”
         list. The Sukhumvit line from Nana to Thonglor puts Soi 11, most rooftops and the club

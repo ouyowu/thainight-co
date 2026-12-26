@@ -6,7 +6,7 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Beach Clubs 2026 – Minimum Spend, Prices & Which to Choose",
+  "Phuket Beach Clubs – Minimum Spend, Prices & Which to Choose",
   "Phuket beach clubs compared for 2026: Catch, Café del Mar, XANA and Bimi — minimum spend, cocktail prices, hours and how to book a daybed.",
   "/phuket/beach-clubs/",
 );
@@ -15,7 +15,7 @@ export default function PhuketBeachClubsPage() {
   return (
     <PageShell
       path="/phuket/beach-clubs/"
-      title="Phuket Beach Clubs (2026) – Minimum Spend & Prices"
+      title="Phuket Beach Clubs – Minimum Spend & Prices"
       lead="Most Phuket beach clubs charge no entry but set a minimum spend for daybeds and sunbeds, credited to food and drinks. Cocktails run about 300–500 THB."
     >
       <Section title="Clubs compared">

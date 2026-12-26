@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 // Three clubs are checked. A fourth is still needed before this route can be indexed or added to the sitemap.
 export const metadata = {
   ...pageMeta(
-    "RCA Clubs Bangkok (2026): Onyx, Route 66, Spaceplus",
+    "RCA Clubs Bangkok: Onyx, Route 66, Spaceplus",
     "RCA clubs compared: music, crowd, entry and hours for Onyx, Route 66 and Spaceplus on Royal City Avenue, Bangkok. Checked October 2026.",
     "/bangkok/rca-clubs/",
   ),
@@ -21,7 +21,7 @@ export default function RcaClubsPage() {
   return (
     <PageShell
       path="/bangkok/rca-clubs/"
-      title="RCA Clubs Bangkok (2026)"
+      title="RCA Clubs Bangkok"
       lead="Three clubs on Royal City Avenue have checked door details: Onyx, Route 66, and Spaceplus. Ordinary entry is about 500 THB at Onyx, about 300 THB at Route 66, and usually free at Spaceplus."
     >
       <GuidePhoto {...photos.rca} />

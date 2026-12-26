@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Thailand eSIM for Tourists 2026",
+  "Thailand eSIM for Tourists",
   "Tourist eSIM options for Thailand: Airalo and Nomad ranges checked in December 2026, plus the Klook Thailand eSIM. Confirm the price on the seller page.",
   "/thailand/esim-for-tourists/",
 );
@@ -15,7 +15,7 @@ export default function TouristEsimPage() {
   return (
     <PageShell
       path="/thailand/esim-for-tourists/"
-      title="Thailand eSIM for Tourists (2026)"
+      title="Thailand eSIM for Tourists"
       lead="Buy a travel eSIM before you fly, install it on Wi-Fi, and turn it on when you land. You need data for Grab, maps and hotel messages. Prices below are the sellers’ own USD lists on 25 December 2026."
     >
       <Section title="What to buy">

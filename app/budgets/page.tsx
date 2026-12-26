@@ -5,14 +5,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Nightlife Budgets 2026 – Bangkok, Pattaya, Phuket & Chiang Mai",
+  "Nightlife Budgets – Bangkok, Pattaya, Phuket & Chiang Mai",
   "Nightlife budget bands per person for 2026: casual bar nights, rooftop evenings, club nights and show nights, a three-night trip, and the rules that save money.",
   "/budgets/",
 );
 
 export default function BudgetsPage() {
   return (
-    <PageShell path="/budgets/" title="Nightlife Budgets 2026">
+    <PageShell path="/budgets/" title="Nightlife Budgets">
       <p>
         These are <strong>planning bands per person</strong>, not promises. They exclude your
         hotel. High season (roughly Nov–Apr) leans higher.

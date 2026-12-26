@@ -8,7 +8,7 @@ import { StickyBookBar } from "@/components/StickyBookBar";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Simon Cabaret Phuket Tickets 2026 – Prices, Show Times & Seats",
+  "Simon Cabaret Phuket Tickets – Prices, Show Times & Seats",
   "Simon Cabaret in Patong for 2026: ticket prices from about 800 THB, VIP vs regular seats, three nightly show times, transfers and the post-show photo tip.",
   "/phuket/simon-cabaret/",
 );
@@ -17,7 +17,7 @@ export default function SimonCabaretPage() {
   return (
     <PageShell
       path="/phuket/simon-cabaret/"
-      title="Simon Cabaret Phuket Tickets (2026)"
+      title="Simon Cabaret Phuket Tickets"
       lead="Phuket’s best-known cabaret: about 70 minutes on Sirirat Road in Patong, with shows at 18:00, 19:30 and 21:00. Online tickets start from about 800 THB."
     >
       <KnowBeforeYouGo

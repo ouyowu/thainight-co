@@ -7,7 +7,7 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "One Night in Pattaya Nightlife – 2026 Sample Plans",
+  "One Night in Pattaya Nightlife – Sample Plans",
   "Four one-night Pattaya plans with timings and costs: cabaret and Walking Street, a Muay Thai night, budget Tree Town and Soi Buakhao, and a beachfront evening.",
   "/pattaya/one-night-plan/",
 );
@@ -16,7 +16,7 @@ export default function PattayaOneNightPlanPage() {
   return (
     <PageShell
       path="/pattaya/one-night-plan/"
-      title="One Night in Pattaya – Sample Plans (2026)"
+      title="One Night in Pattaya – Sample Plans"
       lead="Four shapes for an evening, each costed per person. Pattaya is compact enough that all of them are walkable from a central hotel, so the choice is about what kind of night you want, not logistics."
     >
       <Section title="Which plan">

@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Hotels for Couples 2026 – Suites, Pools and the River",
+  "Chiang Mai Hotels for Couples – Suites, Pools and the River",
   "Chiang Mai hotels that suit a couple: a Mae Rim resort with pool villas, and riverside suites in Wat Gate. 2026 ranges to confirm on the spot.",
   "/chiang-mai/couples-hotels/",
 );
@@ -15,7 +15,7 @@ export default function ChiangMaiCouplesHotelsPage() {
   return (
     <PageShell
       path="/chiang-mai/couples-hotels/"
-      title="Chiang Mai Hotels for Couples (2026)"
+      title="Chiang Mai Hotels for Couples"
       lead="A Chiang Mai hotel that suits a couple is a private pavilion or a suite, with a pool or the river outside. Two full-stay hotels have published rates from more than one source. This is not a ranking, and it is a full night, not a short booking."
     >
       <Section title="What a night costs">

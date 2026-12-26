@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "RCA & Thonglor Nightlife 2026 – Clubs and Cocktails Compared",
+  "RCA & Thonglor Nightlife – Clubs and Cocktails Compared",
   "RCA and Thonglor clubs and cocktails in Bangkok 2026: costs, cover charges, ID checks, dress code, when they fill, and getting home after the trains stop.",
   "/bangkok/areas/rca-thonglor/",
 );
@@ -17,7 +17,7 @@ export default function RcaThonglorPage() {
   return (
     <PageShell
       path="/bangkok/areas/rca-thonglor/"
-      title="RCA & Thonglor Nightlife 2026"
+      title="RCA & Thonglor Nightlife"
       lead="RCA (Royal City Avenue) is Bangkok's purpose-built club strip: big rooms, EDM and hip-hop, a young Thai crowd and cover often 300–500 THB. Thonglor (Sukhumvit 55) is the upscale cocktail-bar night with higher drink prices. Bring ID for RCA and reach it via MRT Phra Ram 9 plus a short Grab."
     >
       <p>

@@ -9,7 +9,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Jomtien Beach Bars & Nightlife 2026 – Sunset Rooftops, Where to Stay",
+  "Jomtien Beach Bars & Nightlife – Sunset Rooftops & Stays",
   "Jomtien Beach Road at night: beach bars, ZAMA and Torien rooftops, sports bars, and where to stay for sunset evenings. Checked October 2026.",
   "/pattaya/areas/jomtien-beach-road/",
 );
@@ -18,7 +18,7 @@ export default function JomtienBeachRoadPage() {
   return (
     <PageShell
       path="/pattaya/areas/jomtien-beach-road/"
-      title="Jomtien Beach Road Nightlife (2026)"
+      title="Jomtien Beach Road Nightlife"
       lead="Jomtien, south of Central Pattaya, is a sunset-and-sea-breeze night: beach bars, hotel rooftops and live-music cafes, not a club crawl. Golden hour is around 18:00–18:30, most beach bars wind down around midnight to 01:00, and ZAMA Skybar, on the 38th floor of D Varee, is open daily 16:00–03:00."
     >
       <p>

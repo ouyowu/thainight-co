@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Hotels for Couples 2026 – Private Pool Villas",
+  "Phuket Hotels for Couples – Private Pool Villas",
   "Phuket hotels that suit a couple: a private pool and a sea view. Trisara nightly bands from two 2026 guides, to confirm on the spot.",
   "/phuket/couples-hotels/",
 );
@@ -15,7 +15,7 @@ export default function PhuketCouplesHotelsPage() {
   return (
     <PageShell
       path="/phuket/couples-hotels/"
-      title="Phuket Hotels for Couples (2026)"
+      title="Phuket Hotels for Couples"
       lead="On Phuket, a hotel that suits a couple is usually a villa with its own pool and a view, not a room above a club street. Trisara is the resort two current guides both describe that way, and both price. This page does not rank it."
     >
       <Section title="What a night costs">

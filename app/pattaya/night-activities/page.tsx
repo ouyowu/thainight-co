@@ -4,14 +4,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Night Activities 2026 – Cabaret, Muay Thai, Markets, Bars",
+  "Pattaya Night Activities – Cabaret, Muay Thai, Markets, Bars",
   "Things to do in Pattaya at night: cabaret shows, Muay Thai at Max Muay Thai Stadium, night markets, Walking Street and Tree Town — and how to sequence them.",
   "/pattaya/night-activities/",
 );
 
 export default function PattayaNightActivitiesPage() {
   return (
-    <PageShell path="/pattaya/night-activities/" title="Pattaya Night Activities 2026">
+    <PageShell path="/pattaya/night-activities/" title="Pattaya Night Activities">
       <p>
         Pick one anchor for the evening, then a bar area. Shows and fights start early, so they fit
         neatly before Walking Street.

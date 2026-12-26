@@ -6,7 +6,7 @@ import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Night Markets 2026 – Thepprasit Prices, Days & Hours",
+  "Pattaya Night Markets – Thepprasit Prices, Days & Hours",
   "Thepprasit Night Market in Pattaya in 2026: free entry, Friday–Sunday is the full market, dishes mostly 40–150 THB, and how not to mix it up with Jomtien.",
   "/pattaya/night-markets/",
 );
@@ -15,7 +15,7 @@ export default function PattayaNightMarketsPage() {
   return (
     <PageShell
       path="/pattaya/night-markets/"
-      title="Pattaya Night Markets (2026) – Thepprasit Prices & Days"
+      title="Pattaya Night Markets – Thepprasit Prices & Days"
       lead="Thepprasit Night Market is free to enter. Most dishes run about 40–150 THB, and a few plates plus a drink is often 150–300 THB per person. Friday to Sunday is the night every current guide agrees is fully open."
     >
       <Section title="What it costs in 2026">

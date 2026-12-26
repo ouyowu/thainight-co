@@ -6,7 +6,7 @@ import { SisterTour } from "@/components/SisterTour";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai 2026: Sunday & Saturday Streets, Night Bazaar",
+  "Chiang Mai Night Markets: Sunday & Saturday Streets, Bazaar",
   "Chiang Mai night markets in 2026: Sunday Walking Street, Wualai Saturday, Night Bazaar, Chang Phueak and Chiang Mai Gate — days, hours and bargaining.",
   "/chiang-mai/night-markets/",
 );
@@ -15,7 +15,7 @@ export default function ChiangMaiNightMarketsPage() {
   return (
     <PageShell
       path="/chiang-mai/night-markets/"
-      title="Chiang Mai Night Markets (2026)"
+      title="Chiang Mai Night Markets"
       lead="Do the Sunday Walking Street if your dates allow — it’s the biggest. Saturday is Wualai for silver and crafts. Every night, the Night Bazaar covers souvenirs and Chang Phueak covers food."
     >
       <Section title="Markets, days and hours">

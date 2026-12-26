@@ -4,14 +4,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Cash & Payments for Bangkok & Pattaya Nightlife 2026",
+  "Cash & Payments for Bangkok & Pattaya Nightlife",
   "ATM fees, cards vs cash, QR payments and how much to carry for a night out in Bangkok and Pattaya in 2026.",
   "/cash/",
 );
 
 export default function CashPage() {
   return (
-    <PageShell path="/cash/" title="Cash & Payments for a Night Out (2026)">
+    <PageShell path="/cash/" title="Cash & Payments for a Night Out">
       <p>
         Carry enough for the night you planned, plus a buffer. Leave the rest in the hotel safe.
         Hotel bars and rooftops take cards; street bars, markets and small bars are mostly cash.

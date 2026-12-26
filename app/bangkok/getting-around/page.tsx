@@ -3,14 +3,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Getting Around Bangkok at Night 2026",
+  "Getting Around Bangkok at Night",
   "BTS and MRT for nightlife areas, walk vs Grab/Bolt late at night, last trains, and why random taxis and tuk-tuks are a bad default.",
   "/bangkok/getting-around/",
 );
 
 export default function BangkokGettingAroundPage() {
   return (
-    <PageShell path="/bangkok/getting-around/" title="Getting Around Bangkok at Night (2026)">
+    <PageShell path="/bangkok/getting-around/" title="Getting Around Bangkok at Night">
       <p>
         Use the BTS and MRT while they run, walk short hops, and switch to Grab or Bolt late at
         night. Trains stop around midnight — check the last train for your line.

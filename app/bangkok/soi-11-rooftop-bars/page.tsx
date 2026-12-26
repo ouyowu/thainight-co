@@ -7,7 +7,7 @@ import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Soi 11 Rooftops Bangkok 2026: Above Eleven, Pastel & Spectrum",
+  "Soi 11 Rooftops Bangkok: Above Eleven, Pastel & Spectrum",
   "Rooftop bars on Sukhumvit Soi 11 near BTS Nana: Above Eleven, Pastel, Spectrum, RedSquare and Belga. Floors, hours, dress codes and 2026 drink prices.",
   "/bangkok/soi-11-rooftop-bars/",
 );
@@ -16,7 +16,7 @@ export default function Soi11RooftopsPage() {
   return (
     <PageShell
       path="/bangkok/soi-11-rooftop-bars/"
-      title="Soi 11 Rooftop Bars, Bangkok (2026)"
+      title="Soi 11 Rooftop Bars, Bangkok"
       lead="Five rooftops sit within a 10-minute walk of BTS Nana. Do one at sunset, then walk down Soi 11 for bars and clubs."
     >
       <Section title="The rooftops">

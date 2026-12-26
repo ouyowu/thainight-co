@@ -4,14 +4,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok to Pattaya Transfer 2026 – BKK, Bangkok City & U-Tapao",
+  "Bangkok to Pattaya Transfer – BKK, Bangkok City & U-Tapao",
   "Getting to Pattaya from Suvarnabhumi (BKK), central Bangkok and U-Tapao (UTP): airport coach, bus from Ekkamai, private transfer and Grab — no fake baht quotes.",
   "/pattaya/airport/",
 );
 
 export default function PattayaAirportPage() {
   return (
-    <PageShell path="/pattaya/airport/" title="Bangkok to Pattaya Transfer (2026) – BKK, City & U-Tapao">
+    <PageShell path="/pattaya/airport/" title="Bangkok to Pattaya Transfer – BKK, City & U-Tapao">
       <p>
         Most visitors reach Pattaya by road from Bangkok Suvarnabhumi (BKK) or from the city. The
         drive is usually around two hours, longer at rush hour and on Friday evenings. Exact fares:{" "}

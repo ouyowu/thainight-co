@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Pattaya Beachfront Resorts 2026 – Nightly Rates",
+  "Pattaya Beachfront Resorts – Nightly Rates",
   "Pattaya beachfront hotel rates in 2026: Cape Dara and Hilton Pattaya, from published listings. Confirm on the spot. Agoda links for both hotels.",
   "/pattaya/beachfront-resorts/",
 );
@@ -15,7 +15,7 @@ export default function PattayaBeachfrontResortsPage() {
   return (
     <PageShell
       path="/pattaya/beachfront-resorts/"
-      title="Pattaya Beachfront Resorts (2026)"
+      title="Pattaya Beachfront Resorts"
       lead="A beachfront stay in Pattaya means the Gulf is outside, not a ranked resort list. Two properties have a nightly figure from more than one current listing: a north-Pattaya resort with its own beach, and a central beach tower."
     >
       <Section title="What a night costs">

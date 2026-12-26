@@ -7,7 +7,7 @@ import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Don Mueang to Sukhumvit Taxi Price 2026 – Meter, Tolls & Red Line",
+  "Don Mueang to Sukhumvit Taxi Price – Meter, Tolls & Red Line",
   "Don Mueang (DMK) to Sukhumvit (Nana, Asok) in 2026: taxi about 220–400 THB plus tolls, a 50 THB airport surcharge, and Red Line plus MRT for about 75 THB.",
   "/bangkok/don-mueang-to-sukhumvit-taxi-price/",
 );
@@ -16,7 +16,7 @@ export default function DonMueangSukhumvitTaxiPage() {
   return (
     <PageShell
       path="/bangkok/don-mueang-to-sukhumvit-taxi-price/"
-      title="Don Mueang to Sukhumvit: Taxi Price (2026)"
+      title="Don Mueang to Sukhumvit: Taxi Price"
       lead="A metered taxi from Don Mueang to Nana or Asok is about 220–400 THB including the 50 THB airport surcharge, before expressway tolls. Tolls add about 70–100 THB if you take them. The Red Line plus MRT is about 75 THB."
     >
       <Section title="2026 prices compared">

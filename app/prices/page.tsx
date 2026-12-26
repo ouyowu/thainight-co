@@ -5,14 +5,14 @@ import { A, Bullets, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Thailand Nightlife Prices 2026 – Bangkok & Pattaya",
+  "Thailand Nightlife Prices – Bangkok & Pattaya",
   "2026 price reference for Bangkok and Pattaya nightlife: beer, cocktails, rooftop bars, club entry, shows and late-night transport.",
   "/prices/",
 );
 
 export default function PricesPage() {
   return (
-    <PageShell path="/prices/" title="Thailand Nightlife Prices 2026 – Bangkok & Pattaya Quick Reference">
+    <PageShell path="/prices/" title="Thailand Nightlife Prices – Bangkok & Pattaya Quick Reference">
       <p>
         Prices are approximate ranges in Thai baht, based on venue menus and recent visitor
         reports. Always confirm on the spot. High season (Nov–Apr) leans to the higher end. Many

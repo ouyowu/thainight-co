@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Where to Stay 2026: Sukhumvit, Silom, Riverside, Old Town",
+  "Where to Stay in Bangkok: Sukhumvit, Silom, Riverside",
   "Which Bangkok area to sleep in for nightlife: Sukhumvit, Silom and Sathorn, the riverside, or the Old Town. Nightly ranges to confirm, plus a city hotel search.",
   "/bangkok/where-to-stay/",
 );
@@ -15,7 +15,7 @@ export default function BangkokWhereToStayPage() {
   return (
     <PageShell
       path="/bangkok/where-to-stay/"
-      title="Where to Stay in Bangkok (2026)"
+      title="Where to Stay in Bangkok"
       opening="For nightlife, stay on Sukhumvit (Nana–Asok–Thong Lo) for Soi 11, hotel rooftops and Thong Lo; in Silom or Sathorn for the sky bars; by the river for a dinner cruise; or in the Old Town for temples by day and Khao San at night. There is no ranked winner: match the area to your night."
       lead="Stay on Sukhumvit if the night is Soi 11, hotel rooftops and Thong Lo. Stay in Silom or Sathorn for the sky bars. Stay on the river for a dinner cruise. Stay in the Old Town if the day is temples and the night is Khao San. There is no ranked winner."
     >

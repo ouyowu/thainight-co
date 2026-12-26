@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Where to Stay in Phuket 2026 – Patong, Kata, Karon, Old Town",
+  "Where to Stay in Phuket – Patong, Kata, Karon, Old Town",
   "Which Phuket area to sleep in for nightlife: Patong, Kata and Karon, or Phuket Old Town. Nightly ranges to confirm on the spot, plus a city-wide hotel search.",
   "/phuket/where-to-stay/",
 );
@@ -15,7 +15,7 @@ export default function PhuketWhereToStayPage() {
   return (
     <PageShell
       path="/phuket/where-to-stay/"
-      title="Where to Stay in Phuket (2026)"
+      title="Where to Stay in Phuket"
       lead="Stay in Patong if the night is Bangla Road. Stay in Kata or Karon if the beach is the trip and Bangla is one taxi away. Stay in Phuket Old Town for the Sunday market and a cheaper room, with the west-coast beaches as a ride. There is no ranked winner."
     >
       <Section title="Which area?">

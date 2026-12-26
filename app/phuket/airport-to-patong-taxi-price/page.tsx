@@ -7,7 +7,7 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Phuket Airport to Patong Price 2026 – Taxi, Grab, Bus, Transfer",
+  "Phuket Airport to Patong Price – Taxi, Grab, Bus, Transfer",
   "Phuket airport (HKT) to Patong in 2026: metered taxi with the 100 THB surcharge, limousine, Grab, transfers, minivan and the 100 THB Smart Bus.",
   "/phuket/airport-to-patong-taxi-price/",
 );
@@ -16,7 +16,7 @@ export default function PhuketAirportPatongPage() {
   return (
     <PageShell
       path="/phuket/airport-to-patong-taxi-price/"
-      title="Phuket Airport to Patong: Taxi Price (2026)"
+      title="Phuket Airport to Patong: Taxi Price"
       lead="Expect about 800–1,000 THB for a taxi or limousine counter car from Phuket airport to Patong, including the 100 THB airport surcharge. Pre-booked sedans can be cheaper; the Smart Bus costs 100 THB."
     >
       <Section title="2026 prices compared">

@@ -5,14 +5,14 @@ import { A, Bullets, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Getting Around Pattaya at Night 2026",
+  "Getting Around Pattaya at Night",
   "Baht buses, motorbike taxis, Grab and Bolt in Pattaya 2026: fares, Beach Road and Second Road loops, how to pay, Walking Street hours and what to avoid.",
   "/pattaya/getting-around/",
 );
 
 export default function PattayaGettingAroundPage() {
   return (
-    <PageShell path="/pattaya/getting-around/" title="Getting Around Pattaya at Night (2026)">
+    <PageShell path="/pattaya/getting-around/" title="Getting Around Pattaya at Night">
       <p>
         Pattaya is compact. Baht buses cover the main loops for a small flat fare; Grab and Bolt
         cover everything else. Avoid opaque fixed prices from touts at the Walking Street ends.

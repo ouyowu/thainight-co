@@ -5,8 +5,8 @@ import { PageTitle } from "@/components/site/PageTitle";
 import { RelatedPosts } from "@/components/site/RelatedPosts";
 import { cityListingCards, isCityHub } from "@/lib/city-listings";
 import { breadcrumbsFor } from "@/lib/breadcrumbs";
-import { lastModifiedIso } from "@/lib/dates";
-import { LAST_UPDATED, SITE_NAME, SITE_URL } from "@/lib/site";
+import { lastModifiedIso, lastUpdatedLabel } from "@/lib/dates";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 type PageShellProps = {
   title: string;
@@ -32,13 +32,13 @@ export function PageShell({
   const dateModified = lastModifiedIso(path);
   const crumbs = breadcrumbsFor(path);
   const hub = isCityHub(path);
-  const updated = showUpdated ? LAST_UPDATED : undefined;
+  const updated = showUpdated ? lastUpdatedLabel(path) : undefined;
 
   const articleLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: title,
-    dateModified,
+    ...(dateModified ? { dateModified } : {}),
     url,
     author: { "@type": "Organization", name: SITE_NAME },
     publisher: { "@type": "Organization", name: SITE_NAME },
