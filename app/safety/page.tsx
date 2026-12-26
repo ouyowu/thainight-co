@@ -19,7 +19,7 @@ export default function SafetyPage() {
     >
       <Section title="Before you go out">
         <Bullets>
-          <li>Carry only what you need. Leave the passport in the hotel safe and take a photo of the photo page on your phone.</li>
+          <li>Carry only what you need. Many visitors leave the passport in the hotel safe and carry a copy of the photo page and the entry stamp. Know the trade-off: Canada’s travel advice for Thailand says you must carry identification at all times and that police may still ask for the original, and can detain you if you cannot produce it (<a href="https://travel.gc.ca/destinations/thailand" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">travel.gc.ca, read 26 December 2026</a>).</li>
           <li>Note the hotel name in Thai and a nearby landmark. A street name alone is not enough for a driver.</li>
           <li>Set a spending limit before the first drink, and take that much in cash.</li>
           <li>Charge your phone. No battery means no Grab, no map and no way to call anyone.</li>
