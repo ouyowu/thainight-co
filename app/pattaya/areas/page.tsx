@@ -62,7 +62,7 @@ export default function PattayaAreasPage() {
 
       <Section title="Getting between them">
         <Bullets>
-          <li>Baht buses run fixed loops along Beach Road and Second Road for 10–20 THB. Press the buzzer, pay at the window when you get off.</li>
+          <li>Baht buses run fixed loops along Beach Road and Second Road for 15–20 THB. Press the buzzer, pay at the window when you get off.</li>
           <li>Soi Buakhao, Tree Town and Walking Street are all walkable from a central hotel — ten to twenty minutes end to end.</li>
           <li>Jomtien is a separate beach. Budget a baht bus or Grab each way.</li>
           <li>Walking Street is closed to cars in the evening, so a taxi drops you at the entrance.</li>
@@ -105,7 +105,7 @@ export default function PattayaAreasPage() {
           },
           {
             q: "How do I get around Pattaya at night?",
-            a: "Baht buses run fixed loops for 10–20 THB, paid when you get off. Central areas are walkable; Jomtien needs a ride.",
+            a: "Baht buses run fixed loops for 15–20 THB, paid when you get off. Central areas are walkable; Jomtien needs a ride.",
           },
         ]}
       />

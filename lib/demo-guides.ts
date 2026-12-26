@@ -210,7 +210,7 @@ export const demoGuides: DemoGuide[] = [
     city: "Pattaya",
     category: "Taxis",
     description:
-      "Pattaya baht bus fares: 10–20 THB on fixed routes vs private charter, Beach Road and Second Road loops.",
+      "Pattaya baht bus fares: 15–20 THB on fixed routes vs private charter, Beach Road and Second Road loops.",
     image: "centralPattaya",
     tone: "#243044",
   },

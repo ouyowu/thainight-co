@@ -42,7 +42,7 @@ export default function SafetyPage() {
         <Bullets>
           <li>Grab or Bolt over a random taxi or tuk-tuk late at night. The price is fixed and the ride is recorded.</li>
           <li>The BTS and MRT in Bangkok stop around midnight, well before the clubs close. Plan the ride home before you need it.</li>
-          <li>In Pattaya, a baht bus on the fixed loop is 10–20 THB. A driver who asks where you want to go first is quoting a charter.</li>
+          <li>In Pattaya, a baht bus on the fixed loop is 15–20 THB. A driver who asks where you want to go first is quoting a charter.</li>
           <li>Share your live location with someone if you are alone.</li>
           <li>If a situation feels wrong, leave. There is always another bar.</li>
         </Bullets>

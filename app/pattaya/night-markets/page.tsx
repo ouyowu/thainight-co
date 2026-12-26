@@ -57,7 +57,7 @@ export default function PattayaNightMarketsPage() {
       <Section title="Getting there">
         <Bullets>
           <li>
-            Fixed-route <A href="/pattaya/baht-bus/">baht buses</A> toward Jomtien are about 10–20 THB
+            Fixed-route <A href="/pattaya/baht-bus/">baht buses</A> toward Jomtien are about 15–20 THB
             per person. Naming the market as a private drop-off turns it into a charter — agree the
             price first, or use Grab or Bolt.
           </li>
@@ -77,7 +77,7 @@ export default function PattayaNightMarketsPage() {
             smaller stop. Thepprasit is the large inland one on Thepprasit Road.
           </li>
           <li>
-            <strong>Charter songthaew.</strong> A fixed-route seat is 10–20 THB. A driver who quotes
+            <strong>Charter songthaew.</strong> A fixed-route seat is 15–20 THB. A driver who quotes
             a few hundred baht for “the market” is chartering the truck.
           </li>
         </Bullets>
@@ -99,7 +99,7 @@ export default function PattayaNightMarketsPage() {
           },
           {
             q: "How do I get to Thepprasit Night Market from Walking Street?",
-            a: "It is not on the Beach Road loop. Use Grab or Bolt, or a baht bus toward Jomtien on a fixed route (about 10–20 THB). Agree a price first if the driver is chartering the truck.",
+            a: "It is not on the Beach Road loop. Use Grab or Bolt, or a baht bus toward Jomtien on a fixed route (about 15–20 THB). Agree a price first if the driver is chartering the truck.",
           },
         ]}
       />

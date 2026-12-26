@@ -30,7 +30,7 @@ export default function PattayaPricesPage() {
             ],
             ["Cocktail, club", "250–400 THB"],
             ["Bucket / tower deals", "Varies — count the drinks"],
-            ["Baht bus, fixed route", "10–20 THB per person"],
+            ["Baht bus, fixed route", "15–20 THB per person"],
           ]}
         />
         <p>
@@ -98,7 +98,7 @@ export default function PattayaPricesPage() {
           <li>Beer bars and baht buses are cash. Bigger clubs and hotel bars take cards.</li>
           <li>Bars keep a slip in a cup on your table. Check it against what you drank before you pay.</li>
           <li>Tipping is not required. Rounding up, or 20–50 THB at a bar you liked, is normal.</li>
-          <li>Baht bus: press the buzzer, then pay 10–20 THB at the driver’s window when you get off. Don’t hand money over at the start.</li>
+          <li>Baht bus: press the buzzer, then pay 15–20 THB at the driver’s window when you get off. Don’t hand money over at the start.</li>
           <li>A baht bus that offers to take you somewhere “direct” is a charter and costs many times the fixed fare. Agree the price first: <A href="/pattaya/baht-bus/">baht bus prices</A>.</li>
         </Bullets>
       </Section>
@@ -143,7 +143,7 @@ export default function PattayaPricesPage() {
           },
           {
             q: "How much is the baht bus in Pattaya?",
-            a: "10–20 THB per person on a fixed route, paid when you get off. A charter costs far more; agree the price first.",
+            a: "15–20 THB per person on a fixed route, paid when you get off. A charter costs far more; agree the price first.",
           },
         ]}
       />

@@ -76,7 +76,7 @@ export default function PricesPage() {
               </>,
             ],
             ["Cocktail, club", "250–400", "—"],
-            ["Baht bus, fixed route", "10–20 per person", "Private hire costs much more — agree first"],
+            ["Baht bus, fixed route", "15–20 per person", "Private hire costs much more — agree first"],
           ]}
         />
         <p>

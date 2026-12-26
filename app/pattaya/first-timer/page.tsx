@@ -52,7 +52,7 @@ export default function PattayaFirstTimerPage() {
             ["Beer, open beer bar", "60–130 THB"],
             ["Beer, Walking Street bar or club", "150–250 THB"],
             ["Cocktail, club", "250–400 THB"],
-            ["Baht bus ride on a fixed route", "Commonly 10–20 THB per person"],
+            ["Baht bus ride on a fixed route", "Commonly 15–20 THB per person"],
           ]}
         />
         <p>

@@ -23,7 +23,7 @@ export default function PattayaGettingAroundPage() {
           caption="Pattaya transport 2026"
           headers={["Option", "Fare", "Use it for"]}
           rows={[
-            ["Baht bus on the loop", "10–20 THB per person", "Anywhere along Beach or Second Road"],
+            ["Baht bus on the loop", "15–20 THB per person", "Anywhere along Beach or Second Road"],
             ["Baht bus off the route", "Agreed charter, far more", "Only if you must; settle the price first"],
             ["Motorbike taxi", "about 40–100 THB in town", "Short hops, solo, no luggage"],
             ["Grab / Bolt", "about 60–150 THB in town", "Jomtien, late nights, bad weather"],
@@ -47,7 +47,7 @@ export default function PattayaGettingAroundPage() {
       <Section title="Baht bus (songthaew)">
         <Bullets>
           <li>Pickup trucks with bench seats loop Beach Road (southbound) and Second Road (northbound).</li>
-          <li>Flag one down, ride, press the buzzer, pay the driver at the window — usually 10–20 THB on the loop.</li>
+          <li>Flag one down, ride, press the buzzer, pay the driver at the window — usually 15–20 THB on the loop.</li>
           <li>If you ask to go off the route, it becomes a private hire: agree the price before you get in.</li>
           <li>Full guide: <A href="/pattaya/baht-bus/">baht bus prices and routes</A>.</li>
         </Bullets>
@@ -96,7 +96,7 @@ export default function PattayaGettingAroundPage() {
         items={[
           {
             q: "How much is a baht bus in Pattaya?",
-            a: "10–20 THB per person on the fixed loop, paid at the driver's window when you get off. Going off the route makes it a charter at a much higher agreed price.",
+            a: "15–20 THB per person on the fixed loop, paid at the driver's window when you get off. Going off the route makes it a charter at a much higher agreed price.",
           },
           {
             q: "How do I stop a baht bus?",

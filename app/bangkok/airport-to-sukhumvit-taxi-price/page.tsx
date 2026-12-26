@@ -3,7 +3,7 @@ import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
 import { StayNearby } from "@/components/StayNearby";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -33,13 +33,13 @@ export default function AirportSukhumvitPage() {
         />
         <Bullets>
           <li>Taxi total = meter + 50 THB airport surcharge + expressway tolls. The airport’s own page says the surcharge follows a Ministry of Transport announcement and that passengers pay the tolls.</li>
-          <li>Tolls on this route are usually about 70–75 THB in total, paid in cash at each booth (about 25–50 THB a booth).</li>
-          <li>Airport Rail Link: 45 THB to Phaya Thai or Makkasan, then the BTS or MRT. Runs about 05:30 to midnight.</li>
+          <li>Tolls are paid in cash at each booth. The expressway booth is 50 THB for a car on the operator’s rate page. Guides put the total with the motorway booth near the airport at about 70–75 THB; we found no official page for that booth.</li>
+          <li>Airport Rail Link: 45 THB to Phaya Thai, less to Makkasan, then the BTS or MRT. Runs 05:30 to midnight.</li>
         </Bullets>
         <p className="text-sm text-muted">
-          Checked October 2026 against the Suvarnabhumi Airport transport page (taxi stand,
-          surcharge, tolls), Grab’s 2026 airport release (pick-up zone), the Bangkok Post (meter
-          rates) and recent visitor reports. They change. Confirm before you pay.
+          Checked 26 December 2026. What was read where is listed under Sources below. The
+          400–700 THB total is our estimate from the meter rates, not a quoted fare. Confirm
+          before you pay.
         </p>
       </Section>
 
@@ -57,7 +57,7 @@ export default function AirportSukhumvitPage() {
             ["Meter (35 start + distance bands)", "about 245"],
             ["Slow-traffic minutes", "0 at night; often 50–150+ at rush hour"],
             ["Airport surcharge", "50"],
-            ["Expressway tolls", "about 70–75"],
+            ["Tolls", "50 at the expressway booth; about 70–75 in all by guides"],
             ["Typical total", "about 365 at night, 450–700 in traffic"],
           ]}
         />
@@ -100,7 +100,7 @@ export default function AirportSukhumvitPage() {
 
       <Section title="The train: Airport Rail Link">
         <Bullets>
-          <li>The station is on the basement level under the terminal. A ticket to Phaya Thai or Makkasan is 45 THB. Since November 2025 you can tap a contactless bank card at the gate.</li>
+          <li>The station is on the basement level under the terminal. A ticket to Phaya Thai is 45 THB, the top fare on the line. Since 8 November 2025 you can tap a contactless bank card at the gate.</li>
           <li>For Nana or Asok: change at Phaya Thai to the BTS, or walk from Makkasan to MRT Phetchaburi, one stop from Sukhumvit / Asok.</li>
           <li>Trains run about every 10–15 minutes from about 05:30 to midnight. In July 2026 the line had two disruptions, one with trains about every 30 minutes afterwards. Check the operator’s page if your flight lands late.</li>
           <li>With big suitcases the stairs and crowds at Phaya Thai at rush hour are the hard part, not the price.</li>
@@ -135,11 +135,30 @@ export default function AirportSukhumvitPage() {
         </p>
       </Section>
 
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://suvarnabhumi.airportthai.co.th/service/transportation/detail/304", label: "Suvarnabhumi Airport: Public Taxi", note: "Taxi counter on Floor 1 between Gate 4 and Gate 7, the 50 THB additional charge, and tolls paid by the passenger." },
+          { href: "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK", label: "Suvarnabhumi Airport: ways to transport to and from the airport", note: "Taxis run 24 hours on Level 1 between Gates 4 and 7. The Airport Rail Link station is on Level B1 and runs 05:30–24:00." },
+          { href: "https://www.nationthailand.com/thailand/general/40024046", label: "The Nation, 16 January 2023: Bangkok taxi fares to start rising from today", note: "Flag fall 35 THB for ordinary taxis and 40 THB for large cabs, the per-kilometre bands, 3 THB a minute under 6 km/h, 20 THB for a called taxi and 50 THB from either airport." },
+          { href: "https://expressway.bemplc.co.th/Rate?lang=en", label: "BEM: expressway toll rates", note: "50 THB for a four-wheel vehicle at the Si Rat expressway toll plazas. The page dates its table 20 February 2020." },
+          { href: "https://www.grab.com/th/en/press/others/grabairport2026/", label: "Grab press release, 21 September 2026", note: "Pick-up zone on Level 1 at Gate 4, expanded to 12 lanes, with a four-digit PIN queue." },
+          { href: "https://www.nationthailand.com/news/general/40057793", label: "The Nation, 5 November 2025: Airport Rail Link launches EMV Contactless payment", note: "Contactless credit and debit cards accepted at all stations from 8 November 2025." },
+          { href: "https://www.nationthailand.com/news/general/40068936", label: "The Nation, 23 July 2026: Airport Rail Link resumes full service after disruption", note: "A day-long disruption in July 2026, and the regular hours of 5.30am to midnight." },
+        ]}
+      >
+        <p>
+          Not confirmed on an official page: the 45 THB Airport Rail Link fare (we could not open
+          the operator’s fare table; the figure is the one published in guides), the motorway toll
+          near the airport, and the BTS fare that makes up the rest of the 70–105 THB rail total.
+        </p>
+      </Sources>
+
       <FaqList
         items={[
           {
             q: "How much is a taxi from Suvarnabhumi to Sukhumvit?",
-            a: "Usually about 400–700 THB in total including the 50 THB airport surcharge and about 70–75 THB of expressway tolls. Late at night it can be under 400 THB.",
+            a: "Usually about 400–700 THB in total including the 50 THB airport surcharge and tolls. The expressway booth is 50 THB; guides put all tolls at about 70–75 THB. Late at night it can be under 400 THB.",
           },
           {
             q: "Is there a Suvarnabhumi airport taxi surcharge?",

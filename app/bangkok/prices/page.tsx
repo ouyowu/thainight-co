@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 const lead =
@@ -94,7 +94,8 @@ export default function BangkokPricesPage() {
         />
         <p className="text-sm text-muted">
           Checked October 2026 against venue menus, booking platforms and recent visitor
-          reports. They change. Confirm before you order.
+          reports. Bars publish no official price list, so these are ranges, not quotes, and
+          the three budgets are our arithmetic on them. Confirm before you order.
         </p>
       </Section>
 
@@ -130,6 +131,19 @@ export default function BangkokPricesPage() {
           <A href="/bangkok/calypso-cabaret/">Calypso Cabaret</A>.
         </p>
       </Section>
+
+      <Sources
+        checked="26 December 2026"
+        items={[
+          { href: "https://www.rd.go.th/english/6043.html", label: "Revenue Department of Thailand: Value Added Tax", note: "The general VAT rate is 7 percent." },
+        ]}
+      >
+        <p>
+          The 10% service charge is what venues print on their menus, not a legal rate. We found
+          no official source for drink prices or club entry; the ranges above were not rechecked
+          on this date.
+        </p>
+      </Sources>
 
       <FaqList
         items={[
