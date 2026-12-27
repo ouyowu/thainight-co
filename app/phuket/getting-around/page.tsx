@@ -63,6 +63,7 @@ export default function PhuketGettingAroundPage() {
           </li>
           <li>Inside Patong, walking is the default while the street is busy.</li>
           <li>Patong to Kata, Karon, Kamala or Phuket Old Town: Grab or Bolt, so the fare is on the screen before you get in.</li>
+          <li>Patong back to Karon or Kata by bus: the last one is timetabled for 01:00. See <A href="/phuket/smart-bus-last-bus/">last bus times</A>.</li>
           <li>Phuket Town to Patong in the daytime: the shared songthaew, if one is running and the driver confirms the fare.</li>
           <li>Airport to the west-coast beaches: the Smart Bus at the flat fare above, or a taxi or pre-booked car. Details on the airport page.</li>
         </Bullets>

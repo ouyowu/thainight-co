@@ -72,8 +72,8 @@ export default function AlcoholBanDaysPage() {
           ]}
         />
         <p className="text-sm text-muted">
-          Checked 14 October 2026. Most of these days have already passed. This page does not list
-          2027 dates.
+          Checked 14 October 2026. These days have passed. For next year, see{" "}
+          <a href="/thailand/alcohol-ban-days-2027/" className="text-accent hover:underline">the 2027 dates</a>.
         </p>
       </Section>
 

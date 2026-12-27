@@ -135,7 +135,7 @@ export default function AsiatiqueEveningPage() {
       />
 
       <Related
-        links={[
+        links={[{ href: "/bangkok/iconsiam-evening/", label: "ICONSIAM in the evening" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },
           { href: "/bangkok/dinner-cruise-princess-vs-chaophraya/", label: "Two dinner boats compared" },
