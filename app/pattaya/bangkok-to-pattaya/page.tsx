@@ -60,7 +60,7 @@ export default function BangkokToPattayaPage() {
         { q: "Can I use Grab the whole way?", a: "Usually. Check the live fare and the driver willingness for an intercity trip before you get in." },
         { q: "What about U-Tapao?", a: "Closer to Pattaya than BKK. Grab or a booked car into Central or Jomtien — see the airport page." },
       ]} />
-      <Related links={[{ href: "/pattaya/airport/", label: "Airport / U-Tapao notes" }, { href: "/pattaya/first-timer/", label: "First-timer" }, { href: "/pattaya/getting-around/", label: "Getting around Pattaya" }]} />
+      <Related links={[{ href: "/pattaya/last-bus-to-bangkok/", label: "Last bus back to Bangkok" }, { href: "/pattaya/airport/", label: "Airport / U-Tapao notes" }, { href: "/pattaya/first-timer/", label: "First-timer" }, { href: "/pattaya/getting-around/", label: "Getting around Pattaya" }]} />
     </PageShell>
   );
 }

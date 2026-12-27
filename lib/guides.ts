@@ -67,6 +67,7 @@ export const pattayaGuides = [
   { href: "/pattaya/getting-around/", label: "Getting around at night" },
   { href: "/pattaya/baht-bus/", label: "Baht bus prices" },
   { href: "/pattaya/bangkok-to-pattaya/", label: "Bangkok to Pattaya transfer" },
+  { href: "/pattaya/last-bus-to-bangkok/", label: "Last bus from Pattaya to Bangkok" },
   { href: "/pattaya/airport/", label: "Airport / Bangkok to Pattaya" },
   { href: "/pattaya/bangkok-airport-to-pattaya-taxi-price/", label: "Airport → Pattaya taxi price" },
   { href: "/pattaya/faq/", label: "FAQ" },

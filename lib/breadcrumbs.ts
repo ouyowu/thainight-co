@@ -80,6 +80,7 @@ const LABELS: Record<string, string> = {
   prices: "Prices",
   tonight: "Tonight",
   "bangkok-to-pattaya": "Bangkok to Pattaya",
+  "last-bus-to-bangkok": "Last bus to Bangkok",
   "cabaret-shows": "Cabaret shows",
   "walking-street": "Walking Street",
   "jomtien-beach-road": "Jomtien Beach Road",

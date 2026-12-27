@@ -75,6 +75,7 @@ export const routes = [
   "/pattaya/getting-around/",
   "/pattaya/airport/",
   "/pattaya/bangkok-to-pattaya/",
+  "/pattaya/last-bus-to-bangkok/",
   "/pattaya/night-activities/",
   "/pattaya/night-markets/",
   "/pattaya/sanctuary-of-truth-night/",
