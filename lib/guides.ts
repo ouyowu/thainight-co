@@ -19,6 +19,7 @@ export const bangkokGuides = [
   { href: "/bangkok/cabaret-with-kids/", label: "Cabaret shows with kids" },
   { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },
   { href: "/bangkok/iconsiam-evening/", label: "ICONSIAM in the evening" },
+  { href: "/bangkok/chinese-new-year-2027-chinatown/", label: "Chinese New Year 2027 in Chinatown" },
   { href: "/bangkok/night-markets/", label: "Night markets" },
   { href: "/bangkok/jodd-fairs-vs-asiatique/", label: "Jodd Fairs vs Asiatique" },
   { href: "/bangkok/night-activities/", label: "Night activities: cabaret, markets, river" },
@@ -94,6 +95,7 @@ export const chiangMaiGuides = [
   { href: "/chiang-mai/old-city-nightlife/", label: "Old City & riverside live music" },
   { href: "/chiang-mai/nimman-hotels/", label: "Nimman hotels" },
   { href: "/chiang-mai/dinner-cruise/", label: "Ping River dinner cruise" },
+  { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Bangkok to Chiang Mai night train" },
 ] as const;
 
 export const phuketGuides = [
@@ -101,6 +103,7 @@ export const phuketGuides = [
   { href: "/phuket/prices/", label: "Nightlife prices" },
   { href: "/phuket/getting-around/", label: "Getting around at night" },
   { href: "/phuket/smart-bus-last-bus/", label: "Smart Bus last bus" },
+  { href: "/phuket/last-boat-back-phi-phi/", label: "Last boat back from Phi Phi" },
   { href: "/phuket/where-to-stay/", label: "Where to stay for nightlife" },
   { href: "/phuket/luxury-hotels/", label: "Luxury hotels" },
   { href: "/phuket/pool-villas/", label: "Pool villas" },

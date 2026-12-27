@@ -114,6 +114,7 @@ export default function ChiangMaiFirstTimerPage() {
           links={[
             { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
             { href: "/chiang-mai/night-markets/", label: "Night markets" },
+            { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Bangkok to Chiang Mai night train" },
             { href: "/chiang-mai/nimman-nightlife/", label: "Nimman bars and clubs" },
             { href: "/chiang-mai/old-city-nightlife/", label: "Old City and riverside" },
             { href: "/chiang-mai/where-to-stay/", label: "Where to stay" },

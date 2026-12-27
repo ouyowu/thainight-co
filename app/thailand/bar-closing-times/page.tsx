@@ -86,7 +86,7 @@ export default function BarClosingTimesPage() {
       <Section title="Nights when the rules change">
         <Bullets>
           <li><strong>New Year’s Eve.</strong> Venues in every part of the country may open until 6 am on 1 January. Countdown plans are on <A href="/bangkok/new-years-eve/">the Bangkok New Year’s Eve page</A>.</li>
-          <li><strong>Buddhist holidays.</strong> Sales are banned on five days a year. A new notification took effect on 7 November 2026 with exemptions for international airports, licensed entertainment venues and hotels. Dates are on <A href="/thailand/alcohol-ban-days-2026/">the alcohol ban days page</A>.</li>
+          <li><strong>Buddhist holidays.</strong> Sales are banned on five days a year. A new notification took effect on 7 November 2026 with exemptions for international airports, licensed entertainment venues and hotels. Dates are on <A href="/thailand/alcohol-ban-days-2026/">the 2026 ban days page</A> and <A href="/thailand/alcohol-ban-days-2027/">the 2027 page</A>.</li>
           <li><strong>Elections.</strong> For the general election of 8 February 2026 the ban ran from 18:00 the evening before to 18:00 on polling day. Local elections bring the same window inside the voting area only.</li>
         </Bullets>
       </Section>
@@ -139,7 +139,8 @@ export default function BarClosingTimesPage() {
 
       <Related
         links={[
-          { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days" },
+          { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days 2026" },
+          { href: "/thailand/alcohol-ban-days-2027/", label: "Alcohol ban days 2027" },
           { href: "/bangkok/rca-clubs/", label: "RCA clubs" },
           { href: "/bangkok/last-train-getting-back/", label: "Last train and getting back" },
           { href: "/safety/", label: "Safety" },

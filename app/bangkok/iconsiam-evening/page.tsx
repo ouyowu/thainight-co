@@ -99,6 +99,7 @@ export default function IconsiamEveningPage() {
           { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },
           { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels and their boats" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruises" },
+          { href: "/bangkok/chinese-new-year-2027-chinatown/", label: "Chinese New Year in Chinatown 2027" },
         ]}
       />
     </PageShell>
