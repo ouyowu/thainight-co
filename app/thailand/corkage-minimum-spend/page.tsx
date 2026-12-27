@@ -54,16 +54,17 @@ export default function CorkageMinimumSpendPage() {
             ["Baan Tepa", "Bangkok", "THB 2,000++ per 75 cl", "Wine, champagne or spirits; waived if you also order a bottle from the list"],
             ["Lawry’s The Prime Rib", "Bangkok", "THB 2,000", "Wine, champagne or spirits"],
             ["Acqua", "Bangkok", "THB 1,000 wine; THB 2,000 spirits", "—"],
-            ["Restaurant Belén", "Chiang Mai", "THB 2,000 plus service charge and VAT", "Per 750 ml bottle of wine or champagne"],
+            ["Restaurant Belén", "Chiang Mai", "THB 2,000 plus service charge and VAT", "Per 750 ml bottle of wine or champagne; waived one for one against bottles bought from its list; no spirits allowed in"],
             ["HONG’s Sky Bar (InterContinental)", "Chiang Mai", "THB 1,000++", "Wine, liquors or spirits"],
             ["Friend’s Table", "Chiang Mai", "THB 800", "“1-for-1 policy”"],
+            ["CLUB SEEN (beach club)", "Koh Samui", "THB 1,500 wine; THB 1,900 spirits or champagne", "No other outside food or drink"],
           ]}
         />
         <p className="mt-3">
           Two patterns: spirits cost as much as wine or more, and the waiver, where there is one, is
-          bottle for bottle. Beach clubs are a different case. Nikki Beach Koh Samui says outside food
-          and beverages are not permitted at all. We found no rooftop bar or club that publishes a
-          corkage fee, and no venue in Pattaya that does.
+          bottle for bottle. Beach clubs differ: CLUB SEEN on Koh Samui prints a fee, while Nikki Beach
+          Koh Samui says outside food and beverages are not permitted at all. We found no
+          nightclub and no venue in Pattaya that publishes a corkage fee.
         </p>
       </Section>
 
@@ -121,17 +122,18 @@ export default function CorkageMinimumSpendPage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://www.gaabkk.com/", label: "Gaa, Bangkok", note: "“our corkage fee is THB 3,000++ per bottle. Please note that the corkage policy applies only to wine bottles”." },
+          { href: "https://www.gaabkk.com/", label: "Gaa, Bangkok", note: "“our corkage fee is THB 3,000++ per bottle”; wine bottles only." },
           { href: "https://baantepabkk.com/contact", label: "Baan Tepa, Bangkok", note: "“THB 2,000++ per 75cl bottle (wine, champagne, or spirits)”; the waiver; “THB 7,500++ per person (Equivalent to THB 8,828 net per person)”; “This price excludes a 10% service charge and 7% VAT.”" },
           { href: "https://lawrysthailand.com/faq-2/", label: "Lawry’s The Prime Rib, Bangkok: FAQ", note: "“a corkage fee of 2,000 THB per bottle”." },
           { href: "https://www.acquarestaurantbangkok.com/", label: "Acqua, Bangkok", note: "“Corkage charge 1000 THB per bottle - Spirits charge 2000 THB per bottle.”" },
-          { href: "https://restaurantbelen.com/faq", label: "Restaurant Belén, Chiang Mai: FAQ", note: "“A corkage fee of 2,000 THB (subject to service charge and VAT) per 750ml bottle of wine or champagne applies.”" },
+          { href: "https://restaurantbelen.com/faq", label: "Restaurant Belén, Chiang Mai: FAQ", note: "“A corkage fee of 2,000 THB (subject to service charge and VAT)”; the one-for-one waiver; no spirits." },
+          { href: "https://www.seenbeachclubsamui.com/terms-and-conditions/", label: "CLUB SEEN Koh Samui: terms", note: "Corkage of THB 1,500 for wine and THB 1,900 for spirits or champagne." },
           { href: "https://www.tablecheck.com/en/intercontinental-chiang-mai-hongs-sky-bar/reserve", label: "HONG’s Sky Bar, InterContinental Chiang Mai: booking page", note: "“THB 1000++ per bottle, i.e. wine, liquors or spirits”." },
           { href: "https://www.tablecheck.com/en/friends-table-chiang-mai/reserve/landing", label: "Friend’s Table, Chiang Mai: booking page", note: "“Corkage: THB 800 per bottle (1-for-1 policy).”" },
           { href: "https://singsingtheater.com/", label: "Sing Sing Theater, Bangkok", note: "The entrance fees by night." },
           { href: "https://www.paradiselostbangkok.com/faqs", label: "Paradise Lost, Bangkok: FAQs", note: "No entry fee and no standard minimum spend for regular visits." },
           { href: "https://www.ark-bar.com/about-us/faqs/", label: "ARKbar, Koh Samui: FAQs", note: "“Lounger on the Beach: 300 THB minimum spend”; “A 500 THB minimum spend is required to use the pool facilities.”; free entry." },
-          { href: "https://carpediemphuket.com/beach-club/", label: "Carpe Diem Beach Club, Phuket", note: "“POOL DECK BEDS THB 6,000 PER GUEST … THB 4,000 Food & Beverage credit per person”; the cabana; the range from THB 3,000." },
+          { href: "https://carpediemphuket.com/beach-club/", label: "Carpe Diem Beach Club, Phuket", note: "“THB 6,000 PER GUEST” with “THB 4,000 Food & Beverage credit per person” for a pool deck bed; the cabana; the range from THB 3,000." },
           { href: "https://www.illuzionphuket.com/vip-table-booking/", label: "Illuzion Phuket: VIP tables", note: "“The minimum spending for one VIP table starts from 5,000 THB.”" },
           { href: "https://www.tablecheck.com/en/avani-plus-seen-restaurant-and-bar-bangkok/reserve", label: "SEEN Restaurant & Bar, Bangkok: booking page", note: "“THB 5,000 minimum spend required for Premium Outdoor tables by the window”." },
           { href: "https://mustachebangkok.com/", label: "Mustache, Bangkok", note: "The table packages for 31 December 2026; “every guest still needs an entry ticket”." },

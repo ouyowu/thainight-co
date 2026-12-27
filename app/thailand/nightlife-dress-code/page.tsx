@@ -29,9 +29,9 @@ export default function NightlifeDressCodePage() {
           headers={["Venue", "Dress rule it publishes", "Age and ID", "Also stated"]}
           rows={[
             ["Sky Bar and Sirocco (Lebua)", "Smart casual. For men, collared shirts, t-shirts, tailored shorts, loafers or elegant sandals are welcome. Not permitted: athletic wear, swimwear, sleeveless shirts for men, flip-flops and beach slippers", "Sky Bar: children aged 7 and above with an adult. Sirocco: all ages", "Bars are walk-in only; the dress code applies to children too"],
-            ["SEEN (Avani+ Riverside)", "Smart casual. Indoors: shorts fine, covered shoes required, no rubber flip-flops, no hotel slippers, no tank tops for men. Outdoors: rubber flip-flops allowed", "Not stated; the adults-only SIN rooftop upstairs is 18+", "THB 5,000 minimum spend for premium outdoor tables by the window"],
+            ["SEEN (Avani+ Riverside)", "Smart casual. Indoors: shorts fine, covered shoes required, no rubber flip-flops, no hotel slippers, no tank tops for men. Outdoors: rubber flip-flops allowed, but still no hotel slippers or tank tops for men", "Not stated; the adults-only SIN rooftop upstairs is 18+", "THB 5,000 minimum spend for premium outdoor tables by the window"],
             ["Tichuca", "None stated", "20 or above. Only original passports; copies and digital versions refused. The Thai ID app is not accepted either", "Walk-ins only"],
-            ["CRU Champagne Bar", "None stated on the page read", "20+ only", "17:00 to 01:00 daily; last drinks 00:45"],
+            ["CRU Champagne Bar", "None stated on the page read", "20+ only", "17:00 to 01:00 daily; last drink orders 00:45"],
             ["Paradise Lost (Siam@Siam)", "“There isn’t a specific dress code, but smart casual is recommended.”", "Best suited to adults, it says", "Daily 5 PM to 1 AM; no entry fee"],
             ["Octave (Bangkok Marriott Sukhumvit)", "“Smart Casual”, with no list", "Not stated", "Every day 5:00 PM to 2:00 AM"],
             ["Red Sky (Centara Grand at CentralWorld)", "“Smart Casual”, with no list", "Not stated", "Dinner 17:00 to 01:00, last order 23:30"],
@@ -89,18 +89,18 @@ export default function NightlifeDressCodePage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://lebua.com/dress-code/", label: "Lebua: dress code", note: "“Not permitted: Athletic wear, swimwear, sleeveless shirts (for men), flip-flops, and beach slippers.”; walk-in only." },
-          { href: "https://lebua.com/restaurants/sky-bar/", label: "Lebua: Sky Bar", note: "Children aged 7 and above at Sky Bar; all ages at Sirocco; the code applies to children." },
-          { href: "https://www.tablecheck.com/en/avani-plus-seen-restaurant-and-bar-bangkok/reserve", label: "SEEN Restaurant & Bar: booking page with the venue’s policy", note: "“Indoor: Shorts fine. Covered shoes required. No rubber flip-flops, no hotel slippers. No tank tops for gentlemen.”; the outdoor rule; the window-table minimum." },
+          { href: "https://lebua.com/dress-code-policy/", label: "Lebua: dress code", note: "“Not permitted: Athletic wear, swimwear, sleeveless shirts (for men), flip-flops, and beach slippers.”; walk-in only." },
+          { href: "https://lebua.com/restaurants/sky/", label: "Lebua: Sky Bar", note: "Children aged 7 and above at Sky Bar; all ages at Sirocco; the code applies to children." },
+          { href: "https://www.tablecheck.com/en/avani-plus-seen-restaurant-and-bar-bangkok/reserve", label: "SEEN Restaurant & Bar: booking page with the venue’s policy", note: "“Indoor: Shorts fine. Covered shoes required.”; “Outdoor: Shorts fine. Rubber flip-flops allowed. No hotel slippers.”; no tank tops for men in any area; the window-table minimum." },
           { href: "https://www.tichuca.co/post/tichuca-faqs", label: "Tichuca: FAQs", note: "“20 years old or above only.”; “Only original passports are acceptable.”; walk-ins only." },
-          { href: "https://www.champagnecru.com/", label: "CRU Champagne Bar", note: "“Age Restriction: 20+ only”; hours and last orders." },
+          { href: "https://www.centarahotelsresorts.com/centaragrand/cgcw/cru-champagne-bar", label: "CRU Champagne Bar", note: "“Age Restriction: 20+ only”; hours and last orders." },
           { href: "https://www.paradiselostbangkok.com/faqs", label: "Paradise Lost: FAQs", note: "The dress line quoted above; hours; no entry fee." },
           { href: "https://www.marriott.com/en-us/hotels/bkkms-bangkok-marriott-hotel-sukhumvit/dining/", label: "Bangkok Marriott Hotel Sukhumvit: dining", note: "Octave: “Everyday 5:00 PM-2:00 AM … Dress Code: Smart Casual”." },
           { href: "https://www.centarahotelsresorts.com/centaragrand/cgcw/red-sky-rooftop-restaurant", label: "Centara Grand at CentralWorld: Red Sky", note: "“Dinner: 17:00 - 01:00 hrs. daily (Last Order 23:30 Hrs.) … Smart Casual”." },
           { href: "https://www.levelsclub.com/terms-and-conditions/", label: "Levels: home page and terms", note: "The dress list; minimum age 20; “Photocopies are not accepted.”" },
           { href: "https://www.sugarclub-bangkok.com/", label: "Sugar Club", note: "“Please Note: No flip flops (Slippers), vests or tanktops.”" },
           { href: "https://singsingtheater.com/", label: "Sing Sing Theater", note: "The dress line quoted above; “Guests must be 20 or older, with a valid photo ID.”; opening days." },
-          { href: "https://mustachebangkok.com/", label: "Mustache", note: "“DOOR DRESS CODE 20+, real ID at the door. No swim shorts, no singlets, no flip flops.”" },
+          { href: "https://mustachebangkok.com/", label: "Mustache", note: "“No swim shorts, no singlets, no flip flops.”; “20+, real ID at the door”." },
           { href: "https://onyxbangkok.club/terms", label: "Onyx: terms", note: "Entry limited to persons aged 20 or older; proof of identity." },
           { href: "https://nikkibeach.com/koh-samui/booking-reservation-policy/", label: "Nikki Beach Koh Samui: policy", note: "“Dress code: Beach chic resort wear.”; the list of items not allowed." },
           { href: "https://carpediemphuket.com/beach-club/", label: "Carpe Diem Beach Club, Phuket", note: "Minimum age 15 for pool and beach beds; the door policy." },

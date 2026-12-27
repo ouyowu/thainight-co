@@ -75,7 +75,7 @@ export default function BarClosingTimesPage() {
         <Bullets>
           <li>The Public Health Ministry said at the time that the focus would be warnings, not immediate fines.</li>
           <li>In December 2025 the Associated Press reported that customers could keep drinking until 1 am even though sales end at midnight.</li>
-          <li>We could not confirm whether that one-hour allowance still stands after the May 2026 notice. The tourism authority’s page does not mention it.</li>
+          <li>We could not confirm whether that one-hour allowance still stands after the May 2026 notice. That notice, as Thairath printed it, sets sales hours only and replaces only the December 2025 notice on sales hours; it says nothing about finishing a drink.</li>
         </Bullets>
         <p className="mt-3">
           The practical version: in a restaurant or an unlicensed bar, order your last drink before
@@ -104,7 +104,7 @@ export default function BarClosingTimesPage() {
         <Bullets>
           <li>Any change to venue closing hours after December 2023. We found none reported, so the five areas are the last confirmed state.</li>
           <li>The outcome of an October 2025 government study on ending the zones and allowing 4 am everywhere. It was reported as a plan with a January 2026 target; we found no report that it became law, and none that it was dropped.</li>
-          <li>The text of the regulations themselves. We read the tourism authority’s notice and press reports quoting officials, not the Royal Gazette.</li>
+          <li>The text of the regulations themselves. We read the tourism authority’s notice, press reports quoting officials and Thairath’s English version of the May 2026 notice, not the Royal Gazette itself.</li>
         </Bullets>
       </Section>
 
@@ -112,11 +112,12 @@ export default function BarClosingTimesPage() {
         checked="27 December 2026"
         items={[
           { href: "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand/", label: "Tourism Authority of Thailand newsroom (29 May 2026)", note: "“Effective 29 May 2026, alcoholic beverages may generally be sold from 11.00 to 24.00 Hrs.”; the 14.00–17.00 period; the places with different conditions; “The legal drinking age in Thailand is 20”." },
-          { href: "https://nationthailand.com/thailand/general/40033866", label: "The Nation (16 December 2023)", note: "“The extended operating hours apply to registered establishments in Bangkok, Phuket, Chonburi, Chiang Mai, Surat Thani’s Samui island, and bars in hotels nationwide.”; the Chiang Mai count." },
-          { href: "https://nationthailand.com/thailand/general/40032589", label: "The Nation (6 November 2023)", note: "The three Bangkok zones; “pubs, bars and discotheques in other zones like Thonglor, will still have to close at 2am”; the licence condition." },
+          { href: "https://en.thairath.co.th/news/society/2936028", label: "Thairath English (28 May 2026)", note: "The articles of the notice on sales hours, with the earlier notice of 1 December 2025 repealed." },
+          { href: "https://nationthailand.com/thailand/general/40033866", label: "The Nation (16 December 2023)", note: "“The extended operating hours apply to registered establishments” in the five areas, “and bars in hotels nationwide”; the Chiang Mai count." },
+          { href: "https://nationthailand.com/thailand/general/40032589", label: "The Nation (6 November 2023)", note: "The three Bangkok zones; venues in other zones “like Thonglor, will still have to close at 2am”; the licence condition." },
           { href: "https://www.bangkokpost.com/thailand/general/2706504/night-venues-warned-to-respect-late-opening-rules", label: "Bangkok Post (16 December 2023)", note: "The same list of areas; Patong’s six zones; only venues with a valid licence can sell alcohol after midnight." },
           { href: "https://www.thaipost.net/hi-light/502015/", label: "Thai Post, quoting the Interior Ministry spokesperson (15 December 2023, in Thai)", note: "The regulation’s name and Gazette date; Ko Samui district; hotel venues nationwide; 6.00 on New Year’s Eve; keeping under-20s out." },
-          { href: "https://www.nationthailand.com/news/general/40058015", label: "The Nation (10 November 2025)", note: "“Those who continue drinking during such hours face a fine of up to 10,000 baht under Section 37/1.”; the exempt venues." },
+          { href: "https://www.nationthailand.com/news/general/40058015", label: "The Nation (10 November 2025)", note: "“a fine of up to 10,000 baht under Section 37/1”; the exempt venues." },
           { href: "https://www.nationthailand.com/news/general/40058091", label: "The Nation (11 November 2025)", note: "“the focus is on education and warnings rather than immediate fines”." },
           { href: "https://www.yahoo.com/news/articles/thailand-lifts-ban-afternoon-alcohol-103558189.html", label: "Associated Press (3 December 2025)", note: "The 180-day trial; “customers at nightlife venues are allowed to keep drinking until 1 a.m.”" },
           { href: "https://www.nationthailand.com/news/policy/40073217", label: "The Nation (7 November 2026)", note: "The new Buddhist-holiday notification, its five days and its exemptions." },
