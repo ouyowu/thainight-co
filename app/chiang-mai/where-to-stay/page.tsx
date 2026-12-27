@@ -83,7 +83,7 @@ export default function ChiangMaiWhereToStayPage() {
           The night on this site is <A href="/chiang-mai/nimman-nightlife/">Nimman bars and
           clubs</A>. Sunday Walking Street is inside the Old City, so plan a ride if that market
           is the reason you came. See <A href="/chiang-mai/night-markets/">night markets</A> for
-          the days.
+          the days. Four hotels by road and soi: <A href="/chiang-mai/nimman-hotels/">Nimman hotels</A>.
         </p>
         <p>
           Published 2026 bands run about ฿1,500–4,500 a night, depending on whether you are in the

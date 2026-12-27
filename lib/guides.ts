@@ -38,6 +38,7 @@ export const bangkokGuides = [
   { href: "/bangkok/airport-to-sukhumvit-taxi-price/", label: "Suvarnabhumi → Sukhumvit taxi price" },
   { href: "/bangkok/don-mueang-to-sukhumvit-taxi-price/", label: "Don Mueang → Sukhumvit taxi price" },
   { href: "/bangkok/faq/", label: "FAQ" },
+  { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels: which run a boat" },
 ] as const;
 
 export const bangkokAreas = [
@@ -88,6 +89,8 @@ export const chiangMaiGuides = [
   { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },
   { href: "/chiang-mai/nimman-nightlife/", label: "Nimman bars & clubs" },
   { href: "/chiang-mai/old-city-nightlife/", label: "Old City & riverside live music" },
+  { href: "/chiang-mai/nimman-hotels/", label: "Nimman hotels" },
+  { href: "/chiang-mai/dinner-cruise/", label: "Ping River dinner cruise" },
 ] as const;
 
 export const phuketGuides = [
@@ -119,4 +122,6 @@ export const generalGuides = [
   { href: "/thailand/carry-passport-night-out/", label: "Passport on a night out" },
   { href: "/scams/", label: "Scams" },
   { href: "/safety/", label: "Safety" },
+  { href: "/hua-hin/night-markets-evening/", label: "Hua Hin at night" },
+  { href: "/chiang-rai/night-bazaar-clock-tower/", label: "Chiang Rai at night" },
 ] as const;

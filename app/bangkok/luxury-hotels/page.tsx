@@ -117,6 +117,7 @@ export default function BangkokLuxuryHotelsPage() {
           { href: "/bangkok/design-hotels/", label: "Sukhumvit design hotels" },
           { href: "/bangkok/couples-hotels/", label: "Hotels for couples" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise" },
+          { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels: which run a boat" },
         ]}
       />
     </PageShell>

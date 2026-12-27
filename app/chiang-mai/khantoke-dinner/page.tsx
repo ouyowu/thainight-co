@@ -138,6 +138,7 @@ export default function KhantokeDinnerPage() {
           { href: "/chiang-mai/night-markets/", label: "Chiang Mai night markets" },
           { href: "/chiang-mai/first-night/", label: "Your first night in Chiang Mai" },
           { href: "/chiang-mai/old-city-nightlife/", label: "Old City and riverside" },
+          { href: "/chiang-mai/dinner-cruise/", label: "Ping River dinner cruise" },
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
         ]}
       />

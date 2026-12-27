@@ -21,6 +21,8 @@ export default function ThailandPage() {
             { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days 2026" },
             { href: "/bangkok/songkran/", label: "Songkran nightlife 2027" },
             { href: "/koh-samui/where-to-stay/", label: "Koh Samui where to stay" },
+            { href: "/hua-hin/night-markets-evening/", label: "Hua Hin at night" },
+            { href: "/chiang-rai/night-bazaar-clock-tower/", label: "Chiang Rai at night" },
             { href: "/thailand/esim-for-tourists/", label: "eSIM for tourists" },
             { href: "/cash/", label: "Cash and payments" },
             { href: "/safety/", label: "Safety" },

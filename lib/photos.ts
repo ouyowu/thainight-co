@@ -165,4 +165,28 @@ export const photos = {
     credit: "Rinto Jiang / Wikimedia Commons (public domain)",
     href: "https://commons.wikimedia.org/wiki/File:Nawarat_Bridge_1.jpg",
   },
+  chaoPhrayaNight: {
+    src: "/images/chao-phraya-night.webp",
+    alt: "The Chao Phraya River in Bangkok at night in 2020, seen from a boat: lit cruise boats and the skyline",
+    credit: "Nina R / Wikimedia Commons (CC BY 2.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Bangkok_by_night_(50714323477).jpg",
+  },
+  nimmanRoad: {
+    src: "/images/nimman-road.webp",
+    alt: "The Nimmanhaemin Road street sign at a junction in Chiang Mai, with a teak-roofed restaurant behind, December 2025",
+    credit: "Setawut / Wikimedia Commons (CC BY 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Nimmanhaeminda_Road_Sign.jpg",
+  },
+  cicadaMarket: {
+    src: "/images/cicada-market.webp",
+    alt: "The Cicada Market sign in Hua Hin at dusk in June 2020, with a coupon booth and stalls under the trees behind",
+    credit: "Wutthichai Charoenburi / Wikimedia Commons (CC BY 2.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Cicada_Hua_Hin_Night_Market.jpg",
+  },
+  chiangRaiClockTower: {
+    src: "/images/chiang-rai-clock-tower.webp",
+    alt: "The gold clock tower in Chiang Rai lit red and gold at night, April 2023",
+    credit: "Alexey Komarov / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:New_clock_tower_of_Chiang_Rai_at_night.jpg",
+  },
 } as const satisfies Record<string, Photo>;

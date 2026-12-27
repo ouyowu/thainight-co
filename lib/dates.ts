@@ -7,6 +7,11 @@
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
+  "/chiang-rai/night-bazaar-clock-tower/": "2026-12-27",
+  "/hua-hin/night-markets-evening/": "2026-12-27",
+  "/chiang-mai/dinner-cruise/": "2026-12-27",
+  "/chiang-mai/nimman-hotels/": "2026-12-27",
+  "/bangkok/riverside-hotels-boat-shuttle/": "2026-12-27",
   "/bangkok/last-train-getting-back/": "2026-12-26",
   "/bangkok/hotels-with-rooftop-bar/": "2026-12-26",
   "/bangkok/silom-sathorn-hotels/": "2026-12-26",
@@ -128,6 +133,11 @@ export const PAGE_MODIFIED: Record<string, string> = {
 
 /** Date each page file was first committed (YYYY-MM-DD), read from git history. Add a line with a new page. */
 export const PAGE_PUBLISHED: Record<string, string> = {
+  "/chiang-rai/night-bazaar-clock-tower/": "2026-12-27",
+  "/hua-hin/night-markets-evening/": "2026-12-27",
+  "/chiang-mai/dinner-cruise/": "2026-12-27",
+  "/chiang-mai/nimman-hotels/": "2026-12-27",
+  "/bangkok/riverside-hotels-boat-shuttle/": "2026-12-27",
   "/bangkok/last-train-getting-back/": "2026-12-26",
   "/bangkok/hotels-with-rooftop-bar/": "2026-12-26",
   "/bangkok/silom-sathorn-hotels/": "2026-12-26",

@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
@@ -64,7 +64,10 @@ export default function NimmanPage() {
       />
 
       <StayNearby label="Hotels in Nimman" link="hotelChiangMai">
-        <p className="mt-2">Staying in Nimman means walking home from the bars.</p>
+        <p className="mt-2">
+          Staying in Nimman means walking home from the bars. Four hotels and where each sits:{" "}
+          <A href="/chiang-mai/nimman-hotels/">Nimman hotels</A>.
+        </p>
       </StayNearby>
     </PageShell>
   );

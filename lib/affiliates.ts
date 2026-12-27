@@ -23,6 +23,10 @@ const AGODA_PHUKET = agodaCitySearch("16056");
 const AGODA_CHIANG_MAI = agodaCitySearch("7401");
 /** city=17198 from https://www.agoda.com/city/koh-samui-th.html defaultSearchURL. geoName "Koh Samui", objectId 17198. Checked 15 October 2026. */
 const AGODA_KOH_SAMUI = agodaCitySearch("17198");
+/** city=17019 from https://www.agoda.com/city/hua-hin-cha-am-th.html defaultSearchURL. Read 27 December 2026. */
+const AGODA_HUA_HIN = agodaCitySearch("17019");
+/** city=4234 from https://www.agoda.com/city/chiang-rai-th.html defaultSearchURL. Read 27 December 2026. */
+const AGODA_CHIANG_RAI = agodaCitySearch("4234");
 
 /** Agoda partner hotel link: opens the city search with this hotel pinned first. */
 function agodaHotel(hotelId: string): string {
@@ -104,6 +108,8 @@ export const affiliates = {
   hotelChiangMai: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_CHIANG_MAI, AGODA_CHIANG_MAI),
   hotelKohSamui: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_KOH_SAMUI, AGODA_KOH_SAMUI),
   hotelPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_PHUKET, AGODA_PHUKET),
+  hotelHuaHin: AGODA_HUA_HIN,
+  hotelChiangRai: AGODA_CHIANG_RAI,
   cabaretPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_CABARET_PHUKET, KLOOK.cabaretPhuket),
   muayThaiPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_MUAY_THAI_PHUKET, KLOOK.muayThaiPhuket),
   transferPhuketAirport: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_TRANSFER_PHUKET_AIRPORT, KLOOK.airportTransfers),

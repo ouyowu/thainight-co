@@ -119,6 +119,7 @@ export default function DinnerCruisePage() {
           { href: "/bangkok/one-night-plan/", label: "One-night plans" },
           { href: "/bangkok/night-markets/", label: "Night markets" },
           { href: "/bangkok/sky-bar/", label: "Sky Bar" },
+          { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels: which run a boat" },
         ]}
       />
       <StickyBookBar link="dinnerCruise" price="From about 1,200 THB" label="Compare cruises" />

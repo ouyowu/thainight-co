@@ -24,6 +24,7 @@ export default function BangkokAirportPage() {
           <li>Main international airport.</li>
           <li>Airport Rail Link to Makkasan (walk to MRT Phetchaburi → Sukhumvit) or to Phaya Thai (BTS). Clean, cheap, no negotiating.</li>
           <li>Tired or heavy bags: Grab from the official pickup point, or the public taxi queue with the meter — see <A href="/bangkok/airport-to-sukhumvit-taxi-price/">taxi price to Sukhumvit</A>.</li>
+          <li>Going straight to Hua Hin: a coach leaves from floor 1, gate 8, last departure 18:30. Times and fare are on <A href="/hua-hin/night-markets-evening/">Hua Hin at night</A>.</li>
         </Bullets>
       </Section>
 
