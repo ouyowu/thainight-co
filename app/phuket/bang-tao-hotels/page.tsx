@@ -29,7 +29,7 @@ export default function BangTaoHotelsPage() {
           headers={["Hotel", "Where it says it is", "After dark on site", "Getting around", "Worth knowing"]}
           rows={[
             ["Dusit Thani Laguna Phuket", "“Set on the white sands of Bang Tao beach”", "A beachfront restaurant with “the bar next door for after-dinner drinks”; no hours stated", "Shuttle bus within the Laguna Phuket premises", "Inside Laguna"],
-            ["SAii Laguna Phuket", "Between a lagoon and Bang Tao Beach, by its own description (not re-verified)", "Not stated on the page read", "Not stated; it is one of the Laguna hotels", "—"],
+            ["SAii Laguna Phuket", "“Nestled between a tropical lagoon and pristine Bangtao Beach”", "Not stated on the page read", "Not stated; it is one of the Laguna hotels", "—"],
             ["Occidental Bangtao Beach Resort", "Bang Tao Beach 0.5 km; Bang Tao Night Market 2 km; Patong Beach 20 km", "Not stated", "About 22 km and 40 minutes by car from Phuket airport", "202 rooms"],
             ["Best Western Premier Bangtao Beach Resort & Spa", "“located directly on the white sand beach of Bangtao bay”", "Lobby Bar, 10.00 to 01.00; swim-up pool bar, 10.00 to 19.00", "A shuttle bus is listed with no route or timetable", "Two swimming pools"],
           ]}
@@ -54,6 +54,7 @@ export default function BangTaoHotelsPage() {
       <Section title="Where the evening is">
         <Bullets>
           <li><strong>Catch Beach Club,</strong> on Bang Tao Beach: daily 7:30 am to 12 am, lunch and dinner from 12 pm to 10:30 pm, a day pass from 11 am to 6 pm. Prices and the other clubs are on <A href="/phuket/beach-clubs/">the Phuket beach clubs page</A>.</li>
+          <li><strong>Laguna’s own weekend night market:</strong> every Saturday and Sunday from 5 pm, with crafts and street food, by Laguna Phuket’s listing.</li>
           <li><strong>Bang Tao Night Market:</strong> Occidental lists it 2 km from the hotel. We found no official hours for it.</li>
           <li><strong>Patong:</strong> 20 km by Occidental’s figure. What Bangla Road is like, and when it gets going, is on <A href="/phuket/bangla-road/">the Bangla Road page</A>; how to price the ride is on <A href="/phuket/getting-around/">getting around Phuket</A>.</li>
         </Bullets>
@@ -79,11 +80,11 @@ export default function BangTaoHotelsPage() {
         checked="27 December 2026"
         items={[
           { href: "https://www.dusit.com/dusitthani-lagunaphuket/", label: "Dusit Thani Laguna Phuket", note: "“Set on the white sands of Bang Tao beach”; “shuttle Bus within Laguna Phuket premise”; “move to the bar next door for after-dinner drinks”." },
-          { href: "https://www.saiihotels.com/laguna-phuket/", label: "SAii Laguna Phuket", note: "Describes itself as set between a lagoon and Bang Tao Beach. Read once on 27 December 2026; a second request was refused, so the wording is given in our own words." },
-          { href: "https://www.barcelo.com/en-ww/occidental-bangtao-beach-resort/", label: "Occidental Bangtao Beach Resort", note: "“Phuket International Airport (HKT) 22 km … Bang Tao Beach 0.5 km Bang Tao Night Market 2 km”; “Patong Beach, 20 km away”; “The hotel’s 202 rooms”." },
+          { href: "https://www.saiihotels.com/laguna-phuket/", label: "SAii Laguna Phuket", note: "“Nestled between a tropical lagoon and pristine Bangtao Beach”." },
+          { href: "https://www.barcelo.com/en-ww/occidental-bangtao-beach-resort/", label: "Occidental Bangtao Beach Resort", note: "Airport 22 km, Bang Tao Beach 0.5 km, Bang Tao Night Market 2 km; “Patong Beach, 20 km away”; “The hotel’s 202 rooms”." },
           { href: "https://www.bangtaobeach.com/dining.html", label: "Best Western Premier Bangtao Beach Resort & Spa: home and dining pages", note: "“located directly on the white sand beach of Bangtao bay”; Lobby Bar “Opening hours : 10.00 - 01.00”; pool bar “10.00 - 19.00”." },
-          { href: "https://www.lagunaphuket.com/experience/move-around/", label: "Laguna Phuket: getting around, home and about pages", note: "“Operate 06:00 – 24:00 hrs. On-call service”; “Operate 9:00 – 24:00 hrs. Every 30 mins”; “complimentary shuttle bus and boat services”; six hotels on a 3 km stretch; more than 1,400 rooms." },
-          { href: "https://www.catchbeachclub.com/", label: "Catch Beach Club", note: "“Daily: 7:30am – 12am … Day Pass: 11am – 6pm Lunch & Dinner: 12pm – 10:30pm”." },
+          { href: "https://www.lagunaphuket.com/experience/move-around/", label: "Laguna Phuket: getting around, home, about and night market pages", note: "“Operate 06:00 – 24:00 hrs. On-call service”; “Operate 9:00 – 24:00 hrs. Every 30 mins”; “complimentary shuttle bus and boat services”; the night market “Every Saturday and Sunday”; six hotels on a 3 km stretch; more than 1,400 rooms." },
+          { href: "https://www.catchbeachclub.com/", label: "Catch Beach Club", note: "“Daily: 7:30am – 12am”; “Day Pass: 11am – 6pm”; “Lunch & Dinner: 12pm – 10:30pm”." },
         ]}
       >
         <p>The photo shows the south end of Bang Tao Beach at sunset in 2017, not any of the hotels.</p>

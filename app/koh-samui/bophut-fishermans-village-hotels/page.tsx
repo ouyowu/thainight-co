@@ -28,8 +28,8 @@ export default function BophutHotelsPage() {
           caption="Two hotels that place themselves in Fisherman’s Village"
           headers={["Hotel", "Where it says it is", "The walking street", "Size and setting"]}
           rows={[
-            ["The Waterfront Hotel, Bophut", "“@ Fisherman’s Village”, with “fifteen rooms right beside the beach”", "“the very popular Friday Walking Street with its myriad of stalls, as well as the Wednesday Walking Street, are just a saunter away”", "Fifteen rooms; calls itself peaceful"],
-            ["Eden Bungalows", "“in the heart of FISHERMAN VILLAGE BOPHUT … in a shopping district and only 20 meters from the BOPHUT beach”", "“Every Friday, the whole area becomes the site of the Fisherman’s Village Walking Street market”", "Bungalows in a tropical garden"],
+            ["The Waterfront Hotel, Bophut", "“@ Fisherman’s Village”, with “fifteen rooms right beside the beach”", "The Friday Walking Street and a Wednesday one “are just a saunter away”", "Fifteen rooms; calls itself peaceful"],
+            ["Eden Bungalows", "“in the heart of FISHERMAN VILLAGE BOPHUT”, “only 20 meters from the BOPHUT beach”", "“Every Friday, the whole area becomes the site of the Fisherman’s Village Walking Street market”", "Bungalows in a tropical garden; the site still shows a 2021 notice, so confirm details"],
           ]}
         />
       </Section>
@@ -41,8 +41,8 @@ export default function BophutHotelsPage() {
           rows={[
             ["Hansar Samui", "101/28 Moo 1, Bophut; its pool is “just a few steps from the beach”", "H Bistro serves dinner 18.00 to 23.00, last order 22.30; Chill Bar opens daily 1:00 P.M. to 10:00 P.M.", "A 15 by 30 metre infinity pool"],
             ["Zazen Boutique Resort & Spa", "“Nestled in the sunrise beach of Bophut Bay”; 177 Moo 1, Bophut", "A new beach club, The Club by Zazen; no hours on the page read", "Opened in 2000"],
-            ["Bandara Spa Resort & Pool Villas", "“set directly on the pristine white sand beachfront location of the idyllic BOPHUT BEACH”; 178/2 Moo 1", "Not stated", "168 rooms and suites"],
-            ["Bo Phut Resort & Spa", "“in the northern tip of the island, approximately 7.5 km. from Samui International Airport”", "Its Thai restaurant, Krua Bophut, is in Fisherman’s Village", "—"],
+            ["Bandara Spa Resort & Pool Villas", "On Bophut Beach; 178/2 Moo 1", "Lists Chom Dao Beach Club, a beach bar and a pool bar; its restaurant runs “from sunrise until midnight”", "168 rooms and suites; about 20 to 30 minutes from the airport"],
+            ["Bo Phut Resort & Spa", "“in the northern tip of the island, approximately 7.5 km. from Samui International Airport”", "Its Thai restaurant, Krua Bophut, is in Fisherman’s Village", "61 rooms and villas"],
           ]}
         />
         <p className="mt-3">
@@ -66,7 +66,7 @@ export default function BophutHotelsPage() {
 
       <Section title="Bophut or Chaweng">
         <Bullets>
-          <li>Bophut’s evening is the market, dinner and a hotel bar. The latest on-site hour any of these six publishes is Hansar’s restaurant, to 23:00.</li>
+          <li>Bophut’s evening is the market, dinner and a hotel bar. The latest on-site hours these six publish are Bandara’s seaside restaurant, to midnight, and Hansar’s, to 23:00.</li>
           <li>Chaweng is where the beach clubs and the 3 am bar are: see <A href="/koh-samui/chaweng-nightlife/">Chaweng nightlife by the clock</A> and <A href="/koh-samui/chaweng-hotels/">Chaweng hotels</A>.</li>
           <li>Staying in Bophut and going to Chaweng for one night means a taxi both ways. We found no official fare to quote; agree it before you get in.</li>
         </Bullets>
@@ -87,13 +87,13 @@ export default function BophutHotelsPage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://www.thewaterfrontbophut.com/", label: "The Waterfront Hotel, Bophut", note: "“has fifteen rooms right beside the beach”; “the very popular Friday Walking Street with its myriad of stalls, as well as the Wednesday Walking Street, are just a saunter away”." },
-          { href: "https://www.edenbungalows.com/", label: "Eden Bungalows", note: "“located in the heart of FISHERMAN VILLAGE BOPHUT in KOH SAMUI, in a shopping district and only 20 meters from the BOPHUT beach”; “Every Friday, the whole area becomes the site of the Fisherman’s Village Walking Street market”." },
+          { href: "https://www.thewaterfrontbophut.com/", label: "The Waterfront Hotel, Bophut", note: "“has fifteen rooms right beside the beach”; “the very popular Friday Walking Street”; “as well as the Wednesday Walking Street”." },
+          { href: "https://www.edenbungalows.com/", label: "Eden Bungalows", note: "“only 20 meters from the BOPHUT beach”; “Every Friday, the whole area becomes the site of the Fisherman’s Village Walking Street market”." },
           { href: "https://www.hansarsamui.com/dining/", label: "Hansar Samui: home and dining pages", note: "“Dinner: 18.00 - 23.00 (Last order at 22.30)”; “Chill Bar Open Daily: 1:00 P.M. - 10:00 P.M.”; the pool “just a few steps from the beach”; the address." },
           { href: "https://samuizazen.com/", label: "Zazen Boutique Resort & Spa", note: "“Nestled in the sunrise beach of Bophut Bay”; “our new beach club, The Club by Zazen”; “Zazen was born in 2000”." },
-          { href: "https://www.bandaragroup.com/bandara-samui-resort/", label: "Bandara Spa Resort & Pool Villas, Samui", note: "“set directly on the pristine white sand beachfront location of the idyllic BOPHUT BEACH in KOH SAMUI offering 168 cozily appointed guestrooms and suites”; the address." },
+          { href: "https://www.bandaragroup.com/bandara-samui-resort/", label: "Bandara Spa Resort & Pool Villas, Samui", note: "“168 cozily appointed guestrooms and suites”; “about 20-30 minutes from the airport”; “from sunrise until midnight”; the address." },
           { href: "https://www.bophutresort.com/", label: "Bo Phut Resort & Spa", note: "“approximately 7.5 km. from Samui International Airport”; “Krua Bophut … located in the beautiful Fisherman Village”." },
-          { href: "https://www.amari.com/koh-samui", label: "Amari Koh Samui", note: "“visit Fisherman’s Village in Bophut on a Friday evening, when the area comes alive with colourful street stalls”." },
+          { href: "https://www.amari.com/koh-samui", label: "Amari Koh Samui", note: "“visit Fisherman’s Village in Bophut on a Friday evening”." },
           { href: "https://www.nationthailand.com/thailand/tourism/40023899", label: "The Nation (11 January 2023)", note: "“more than 100 street vendors that line the 1-kilometre walking street on Samui’s coastline”." },
           { href: "https://www.nationthailand.com/life/30217998", label: "The Nation (25 October 2013)", note: "Walking streets by day of the week, with “Bophut on Friday”." },
           { href: "https://www.bangkokpost.com/life/travel/2586965/koh-samui-reinvented-one-of-thailands-best-holiday-islands-evolves-to-cater-for-gen-z-and-digital-nomads-heres-what-is-new", label: "Bangkok Post (7 June 2023)", note: "A food market at Fisherman’s Village every Monday, Wednesday and Friday." },
@@ -109,8 +109,8 @@ export default function BophutHotelsPage() {
         items={[
           { q: "Which hotels are in Fisherman’s Village, Koh Samui?", a: "Of the six we read, The Waterfront Hotel and Eden Bungalows say so themselves. Hansar, Zazen, Bandara and Bo Phut Resort describe themselves as on Bophut beach or bay and give no distance to the village." },
           { q: "Which night is the Fisherman’s Village walking street?", a: "Friday, on every source we read. One hotel also mentions Wednesday and a 2023 newspaper feature mentions Monday and Wednesday; no official page confirms those." },
-          { q: "Is Bophut good for nightlife?", a: "For a market evening and dinner, yes. For beach clubs and late bars you go to Chaweng; the latest on-site hour these Bophut hotels publish is 23:00." },
-          { q: "How far is Bophut from Samui airport?", a: "Bo Phut Resort & Spa gives approximately 7.5 km. The other hotels here state no distance on the pages we read." },
+          { q: "Is Bophut good for nightlife?", a: "For a market evening and dinner, yes. For beach clubs and late bars you go to Chaweng; the latest on-site hour these Bophut hotels publish is midnight." },
+          { q: "How far is Bophut from Samui airport?", a: "Bo Phut Resort & Spa gives approximately 7.5 km, and Bandara says about 20 to 30 minutes. The other hotels here state no distance on the pages we read." },
         ]}
       />
 

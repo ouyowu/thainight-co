@@ -18,7 +18,7 @@ export default function KataKaronHotelsPage() {
     <PageShell
       path="/phuket/kata-karon-hotels/"
       title="Kata or Karon? Four Phuket Hotels and How Far Each Says It Is From Patong"
-      opening="For nights out the difference between Karon and Kata is how long the ride to Patong takes. Paradox Resort, in Karon, says Patong is 10 to 15 minutes by car. The Shore at Katathani, on Kata Noi further south, says about 20 minutes, and tells its own guests plainly that “Kata Noi suits couples who want a quieter beach, while Patong suits those who want nightlife”. Neither beach has a bar street of its own in what these hotels publish; the late hours are on the property, and the latest we found is midnight."
+      opening="For nights out the difference between Karon and Kata is how long the ride to Patong takes. Paradox Resort, in Karon, says Patong is 10 to 15 minutes by car. The Shore at Katathani, on Kata Noi further south, says about 20 minutes, and tells its own guests plainly that Kata Noi suits couples after a quiet beach, “while Patong suits those who want nightlife”. Neither beach has a bar street of its own in what these hotels publish; the late hours are on the property, and the latest we found is midnight."
       lead="Pick Karon if you expect to go to Bangla Road more than once. Pick Kata Noi if you mostly will not."
     >
       <GuidePhoto {...photos.karonBeach} />
@@ -29,7 +29,7 @@ export default function KataKaronHotelsPage() {
           headers={["Hotel", "Beach", "Patong", "Airport", "After dark on site"]}
           rows={[
             ["Paradox Resort Phuket", "Karon; “steps from Karon Beach”, in 22 acres of gardens", "“10–15 minutes by car”", "“60–90 minutes”", "MINT, a beachfront bar it recommends for sunset; no hours stated"],
-            ["Pullman Phuket Karon Beach Resort", "“On Karon Beach”, at 333 Patak Road, in 75 acres of gardens", "Not stated", "“About 50 minutes by car”", "Five swimming pools; bar hours not on the page read"],
+            ["Pullman Phuket Karon Beach Resort", "“On Karon Beach”, at 333 Patak Road, in 75 acres of gardens", "Not stated", "“About 50 minutes by car”", "8 restaurants and bars, hours not on the page read; five swimming pools. Works are announced for the lobby lounge until 31 January 2027 and one restaurant until 1 May 2027"],
             ["Centara Grand Beach Resort Phuket", "Karon; the nearest beach is 100 m away and the centre of Karon Beach 1.1 km", "Not stated", "Not stated", "Three restaurants, including COAST Beach Club & Bistro; no hours on the page read"],
             ["The Shore at Katathani", "“on the far end of Kata Noi Beach”", "“approximately 20 minutes south of Patong Beach”", "50 minutes", "Orora Beachfront Restaurant & Bar, 18:00 to 24:00; Param Para, 18:30 to 24:00; The Nest Beach Club, drinks 11:00 to 19:00"],
           ]}
@@ -76,10 +76,10 @@ export default function KataKaronHotelsPage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://www.paradoxhotels.com/phuket", label: "Paradox Resort Phuket (home and dining pages)", note: "“Patong’s vibrant energy is 10–15 minutes by car, while the heritage charm of Phuket Old Town is about 30–40 minutes away.”; “Phuket International Airport is conveniently reached in 60–90 minutes.”; “steps from Karon Beach”." },
-          { href: "https://www.pullmanphuketkaron.com/", label: "Pullman Phuket Karon Beach Resort", note: "“On Karon Beach on Phuket’s west coast, at 333 Patak Road, set within 75 acres of tropical gardens”; “About 50 minutes by car.”; five swimming pools and a kids club." },
+          { href: "https://www.paradoxhotels.com/phuket", label: "Paradox Resort Phuket (home and dining pages)", note: "“Patong’s vibrant energy is 10–15 minutes by car”; “Phuket International Airport is conveniently reached in 60–90 minutes.”; “steps from Karon Beach”." },
+          { href: "https://www.pullmanphuketkaron.com/", label: "Pullman Phuket Karon Beach Resort", note: "“On Karon Beach on Phuket’s west coast, at 333 Patak Road”; 75 acres; “About 50 minutes by car.”; the notice of works; five swimming pools and a kids club." },
           { href: "https://www.centarahotelsresorts.com/centaragrand/cpbr", label: "Centara Grand Beach Resort Phuket", note: "“The nearest beach is 100 m”; “1.1 km from the center of Karon Beach”; the three restaurants." },
-          { href: "https://www.theshorephuket.com/location/index.php", label: "The Shore at Katathani: location and FAQ pages", note: "“rests on the far end of Kata Noi Beach, approximately 20 minutes south of Patong Beach, and 50 minutes from Phuket International Airport”; “Kata Noi suits couples who want a quieter beach, while Patong suits those who want nightlife.”; the venue hours." },
+          { href: "https://www.theshorephuket.com/location/index.php", label: "The Shore at Katathani: location and FAQ pages", note: "“rests on the far end of Kata Noi Beach”; “approximately 20 minutes south of Patong Beach”; “while Patong suits those who want nightlife”; the venue hours." },
         ]}
       >
         <p>The photo shows Karon Beach in 2015, not any of the hotels.</p>
