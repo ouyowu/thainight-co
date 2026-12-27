@@ -21,15 +21,15 @@ export default function LastBoatBackPhiPhiPage() {
       <Section title="Afternoon boats from Tonsai to Rassada">
         <PriceTable
           caption="Phi Phi Tonsai Pier to Phuket Rassada Pier, afternoon departures"
-          headers={["Leaves", "Arrives", "Boat", "Adult fare"]}
+          headers={["Leaves, arrives", "Boat", "Adult fare"]}
           rows={[
-            ["12:40", "13:40", "Speedboat, Andaman Wave Master", "825 THB"],
-            ["13:40", "14:40", "Speedboat, Bundhaya", "800 THB"],
-            ["14:30", "16:30", "Ferry, Andaman Wave Master", "550 THB"],
-            ["14:30", "15:30", "Speedboat, Andaman Wave Master", "825 THB"],
-            ["15:45", "16:45", "Speedboat, Andaman Wave Master", "850 THB"],
-            ["16:00", "17:00", "Speedboat, Bundhaya", "800 THB"],
-            ["17:00", "18:00", "Speedboat, Bundhaya", "800 THB"],
+            ["12:40 – 13:40", "Speedboat, Andaman Wave Master", "825 THB"],
+            ["13:40 – 14:40", "Speedboat, Bundhaya", "800 THB"],
+            ["14:30 – 16:30", "Ferry, Andaman Wave Master", "550 THB"],
+            ["14:30 – 15:30", "Speedboat, Andaman Wave Master", "825 THB"],
+            ["15:45 – 16:45", "Speedboat, Andaman Wave Master", "850 THB"],
+            ["16:00 – 17:00", "Speedboat, Bundhaya", "800 THB"],
+            ["17:00 – 18:00", "Speedboat, Bundhaya", "800 THB"],
           ]}
         />
         <p>

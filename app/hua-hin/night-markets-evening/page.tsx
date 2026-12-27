@@ -157,6 +157,7 @@ export default function HuaHinEveningPage() {
 
       <Related
         links={[
+          { href: "/hua-hin/bangkok-to-hua-hin-train/", label: "Bangkok to Hua Hin by train" },
           { href: "/bangkok/airport/", label: "Bangkok airport to the city" },
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },
           { href: "/cash/", label: "Cash and payments" },

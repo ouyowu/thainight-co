@@ -95,6 +95,7 @@ export const chiangMaiGuides = [
   { href: "/chiang-mai/old-city-nightlife/", label: "Old City & riverside live music" },
   { href: "/chiang-mai/nimman-hotels/", label: "Nimman hotels" },
   { href: "/chiang-mai/dinner-cruise/", label: "Ping River dinner cruise" },
+  { href: "/chiang-mai/airport-late-arrival/", label: "Late arrival at Chiang Mai airport" },
   { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Bangkok to Chiang Mai night train" },
 ] as const;
 
@@ -133,10 +134,12 @@ export const generalGuides = [
   { href: "/scams/", label: "Scams" },
   { href: "/safety/", label: "Safety" },
   { href: "/hua-hin/night-markets-evening/", label: "Hua Hin at night" },
+  { href: "/hua-hin/bangkok-to-hua-hin-train/", label: "Bangkok to Hua Hin train" },
   { href: "/chiang-rai/night-bazaar-clock-tower/", label: "Chiang Rai at night" },
   { href: "/thailand/bar-closing-times/", label: "What time bars close" },
   { href: "/thailand/nightlife-dress-code/", label: "Dress codes and ID at the door" },
   { href: "/thailand/corkage-minimum-spend/", label: "Corkage, minimum spend and ++" },
+  { href: "/koh-phangan/full-moon-party-dates-2027/", label: "Full Moon Party dates 2027" },
   { href: "/koh-phangan/full-moon-party-ferries/", label: "Full Moon Party: ferries to Koh Phangan" },
   { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },
   { href: "/koh-phangan/haad-rin-hotels/", label: "Haad Rin hotels for the Full Moon Party" },
