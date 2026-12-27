@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Getting to the Full Moon Party: Ferries to Koh Phangan and On to Haad Rin",
+  "Full Moon Party Ferries: Koh Samui and Mainland to Haad Rin",
   "Ferry times and fares to Koh Phangan from Koh Samui, Donsak, Surat Thani, Chumphon and Bangkok, read from the operators’ own sites, plus the last boat back and the road to Haad Rin.",
   "/koh-phangan/full-moon-party-ferries/",
 );

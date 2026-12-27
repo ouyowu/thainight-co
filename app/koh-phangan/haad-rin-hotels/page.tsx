@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Where to Stay for the Full Moon Party: Five Haad Rin Hotels by Distance to the Sand",
+  "Haad Rin Hotels for the Full Moon Party: Five Compared",
   "Five hotels in Haad Rin, Koh Phangan, compared by what each says on its own site: how far it is from the Full Moon Party beach, its pool, and whether it collects you from the pier.",
   "/koh-phangan/haad-rin-hotels/",
 );

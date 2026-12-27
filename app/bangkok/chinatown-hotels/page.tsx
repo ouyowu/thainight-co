@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Chinatown Hotels: Five in Yaowarat, and the 23:28 Last Train",
+  "Bangkok Chinatown Hotels: Five in Yaowarat, and the Last MRT",
   "Five hotels in Bangkok’s Chinatown compared by what each says on its own site: the walk to MRT Wat Mangkon, bars and rooftops with their hours, and the last MRT train back from a night elsewhere.",
   "/bangkok/chinatown-hotels/",
 );

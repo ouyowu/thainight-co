@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chaweng Hotels for Nightlife: Six on the Beach, From Party Resort to Quiet End",
+  "Chaweng Hotels for Nightlife: Six on the Beach Compared",
   "Six Chaweng Beach hotels compared by what each says on its own site: how close to the bars, how loud, how far from Samui airport, and what the transfer costs.",
   "/koh-samui/chaweng-hotels/",
 );

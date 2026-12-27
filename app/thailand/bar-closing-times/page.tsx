@@ -7,7 +7,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "What Time Do Bars Close in Thailand? 2 am, 4 am and the Midnight Rule",
+  "What Time Do Bars Close in Thailand? 2 am, 4 am or Midnight",
   "Which parts of Thailand may keep clubs open until 4 am, when shops and restaurants stop selling alcohol, and the fine for drinking after hours, each with its source and date.",
   "/thailand/bar-closing-times/",
 );

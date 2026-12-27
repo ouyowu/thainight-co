@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Fisherman’s Village Hotels, Bophut: Which Ones Are Actually in the Village",
+  "Fisherman’s Village Hotels, Bophut: Which Are in the Village",
   "Six Bophut hotels on Koh Samui, sorted by what each says on its own site: two place themselves inside Fisherman’s Village and its Friday walking street, four only on Bophut beach.",
   "/koh-samui/bophut-fishermans-village-hotels/",
 );

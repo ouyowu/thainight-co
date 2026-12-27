@@ -7,7 +7,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Full Moon Party Safety and Costs: What Governments Warn About and What You Will Pay",
+  "Full Moon Party: Safety Warnings, Entry Fee and Costs",
   "What the UK and Canadian governments say about Koh Phangan’s Full Moon Party, where the 24-hour hospital is, and the costs that can be sourced: ferries, tickets for other parties, and the entry fee nobody publishes.",
   "/koh-phangan/full-moon-party-safety-costs/",
 );

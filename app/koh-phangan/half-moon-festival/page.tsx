@@ -6,7 +6,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Half Moon Festival, Koh Phangan: Dates, Ticket Prices and How It Differs",
+  "Half Moon Festival, Koh Phangan: 2027 Dates and Ticket Prices",
   "The Half Moon Festival’s published dates for January and February 2027, its three ticket prices, opening hours and door rules, and how it differs from the Full Moon Party and Jungle Experience.",
   "/koh-phangan/half-moon-festival/",
 );

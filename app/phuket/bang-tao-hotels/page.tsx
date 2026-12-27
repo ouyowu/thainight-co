@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bang Tao Hotels, Phuket: Four on the Beach and How Late Things Stay Open",
+  "Bang Tao Hotels, Phuket: Four Compared for Evenings Out",
   "Four Bang Tao Beach hotels compared by what each says on its own site, with the Laguna shuttle that runs to midnight, Catch Beach Club’s hours, and how far Patong really is.",
   "/phuket/bang-tao-hotels/",
 );
