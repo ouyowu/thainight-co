@@ -18,8 +18,8 @@ export default function FullMoonPartyFerriesPage() {
     <PageShell
       path="/koh-phangan/full-moon-party-ferries/"
       title="Getting to the Full Moon Party: Ferries to Koh Phangan and On to Haad Rin"
-      opening="Koh Phangan has no airport, so every route ends on a boat to Thong Sala pier, and the party is at Haad Rin, a 20 to 30 minute drive beyond it. From Koh Samui, Lomprayah lists ten crossings a day from Bangrak, 30 minutes, 350 THB. From the mainland at Donsak its boats cost 550 THB and the Raja car ferry 270 THB. The catch is the way back: on the dates we checked, the last scheduled boat to Samui leaves Koh Phangan at 18:30."
-      lead="So a same-night return to Samui is not possible on a scheduled ferry. Either sleep on Koh Phangan or buy a party-night speedboat, and book the ferry out early, because the boats fill up on the days after the party."
+      opening="Koh Phangan has no airport, so every route ends on a boat to Thong Sala pier, and the party is at Haad Rin, a 20 to 30 minute drive beyond it. From Koh Samui, Lomprayah lists ten crossings a day from Bangrak, 30 minutes, 350 THB on most sailings. From the mainland at Donsak its boats cost 550 THB and the Raja car ferry 270 THB. The catch is the way back: Lomprayah’s booking search showed us no boat to Samui after 18:30."
+      lead="So do not count on a scheduled ferry back to Samui the same night. Either sleep on Koh Phangan or buy a party-night speedboat, and book the ferry out early, because the boats fill up on the days after the party."
     >
       <GuidePhoto {...photos.longtailSamuiPhangan} />
 
@@ -43,9 +43,10 @@ export default function FullMoonPartyFerriesPage() {
 
       <Section title="The last boat back to Samui">
         <p>
-          For 23 January 2027, Lomprayah lists its last departures from Koh Phangan at 18:00 to
-          Bangrak and 18:30 to Pralarn Pier, and the first boat of the day at 07:30. That is why
-          party-night speedboats exist:
+          For 23 January 2027, Lomprayah’s booking search returned last departures from Koh Phangan
+          at 18:00 to Bangrak and 18:30 to Pralarn Pier, and a first boat of the day at 07:30. Those
+          times came from the search, not from a printed timetable, and a wrong last boat strands you:
+          confirm them for your own date before you travel. Party-night speedboats fill the gap:
         </p>
         <Bullets>
           <li>Seatran’s booking menu lists a “Full Moon Party (Koh Phangan Speed Boat Round Trip)” product, with no times or prices in the page text.</li>
@@ -72,7 +73,7 @@ export default function FullMoonPartyFerriesPage() {
           ]}
         />
         <Bullets>
-          <li>Lomprayah’s rows are for travel on 21 January 2027. Its printed timetable is still the 2026 edition.</li>
+          <li>Lomprayah’s rows are what its booking search returned for travel on 21 January 2027, pier to pier. Tickets that include a hotel transfer on Koh Phangan cost more. Its printed timetable is still the 2026 edition.</li>
           <li>Raja Ferry says extra sailings are added in high season, from 30 December to 30 April, “as deemed necessary”.</li>
           <li>The overnight bus from Bangkok lands you on the island the morning of the party with no bed. If you take it, book a room for that day as well as that night.</li>
         </Bullets>
@@ -107,7 +108,7 @@ export default function FullMoonPartyFerriesPage() {
         <Bullets>
           <li>Seatran recommends booking online in advance around Full Moon Party dates and says ferries fill up quickly “on the days immediately following” it.</li>
           <li>It asks you to be at Thong Sala pier 30 to 45 minutes before departure.</li>
-          <li>Leaving the morning after: the first Lomprayah boat to Samui on the date we checked is 07:30.</li>
+          <li>Leaving the morning after: the booking search showed a first Lomprayah boat to Samui at 07:30 on the date we checked.</li>
         </Bullets>
       </Section>
 
@@ -142,8 +143,8 @@ export default function FullMoonPartyFerriesPage() {
 
       <FaqList
         items={[
-          { q: "How do you get to the Full Moon Party from Koh Samui?", a: "Take a ferry or speedboat from Bangrak to Thong Sala on Koh Phangan, about 30 minutes and 350 THB with Lomprayah, then a shared taxi to Haad Rin, about 20 to 30 minutes by road." },
-          { q: "Can I go back to Koh Samui the same night?", a: "Not on a scheduled ferry: on the dates we checked, Lomprayah’s last boat to Samui leaves at 18:30. You need a party-night speedboat, whose times the operators do not print, or a room on Koh Phangan." },
+          { q: "How do you get to the Full Moon Party from Koh Samui?", a: "Take a ferry or speedboat from Bangrak to Thong Sala on Koh Phangan, about 30 minutes and 350 THB on most Lomprayah sailings, then a shared taxi to Haad Rin, about 20 to 30 minutes by road." },
+          { q: "Can I go back to Koh Samui the same night?", a: "Do not count on a scheduled ferry: Lomprayah’s booking search showed us no boat to Samui after 18:30 on the date we checked. You need a party-night speedboat, whose times the operators do not print, or a room on Koh Phangan. Confirm the last boat for your date." },
           { q: "What is the cheapest way from the mainland?", a: "The Raja car ferry from Donsak to Thong Sala, 270 THB for an adult and about 2 hours 30 minutes. Lomprayah’s boat on the same route is 550 THB and faster." },
           { q: "When is the Full Moon Party in January 2027?", a: "No official date list was published where we looked. Organisers of two other parties imply about 22 January 2027; confirm with your hotel." },
         ]}

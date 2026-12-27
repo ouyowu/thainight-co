@@ -162,6 +162,7 @@ export default function CorkageMinimumSpendPage() {
           { href: "/prices/", label: "Prices" },
           { href: "/cash/", label: "Cash and payments" },
           { href: "/phuket/beach-clubs/", label: "Phuket beach clubs" },
+          { href: "/koh-samui/chaweng-nightlife/", label: "Chaweng nightlife, Koh Samui" },
           { href: "/thailand/nightlife-dress-code/", label: "Dress codes and ID" },
         ]}
       />

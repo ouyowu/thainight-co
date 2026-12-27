@@ -207,4 +207,22 @@ export const photos = {
     credit: "Per Meistrup / Wikimedia Commons (CC BY-SA 4.0), cropped",
     href: "https://commons.wikimedia.org/wiki/File:Long-tail-boat%2Bkoh-phangan_IMG_5114.jpg",
   },
+  arkbarChawengNight: {
+    src: "/images/arkbar-chaweng-night.webp",
+    alt: "The pool bar at ARKbar Beach Club on Chaweng Beach, Koh Samui, lit blue at night under strings of flags, April 2023",
+    credit: "Per Meistrup / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:ARKbar_Beach_Club_2023_IMG20230410000855_w2048.jpg",
+  },
+  chawengBeachDusk: {
+    src: "/images/chaweng-beach-dusk.webp",
+    alt: "The sea and headland off Chaweng Beach, Koh Samui, under a pink evening sky in 2016",
+    credit: "Damian Moore / Wikimedia Commons (CC BY-SA 2.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Chaweng_Beach,_Koh_Samui_(27953535942).jpg",
+  },
+  bophutFishermansVillage: {
+    src: "/images/bophut-fishermans-village.webp",
+    alt: "Shophouses and guesthouses lining the beach at Fisherman’s Village, Bophut, Koh Samui, seen from the pier around 2013",
+    credit: "Ralf Schmidt / Wikimedia Commons (CC BY-SA 3.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Fishermen%60s_village_-_panoramio.jpg",
+  },
 } as const satisfies Record<string, Photo>;

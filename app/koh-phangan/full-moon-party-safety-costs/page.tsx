@@ -18,7 +18,7 @@ export default function FullMoonPartySafetyCostsPage() {
       path="/koh-phangan/full-moon-party-safety-costs/"
       title="Full Moon Party Safety and Costs: What Governments Warn About and What You Will Pay"
       opening="Two governments name the Full Moon Party in their Thailand advice. The UK says attacks are most common during full moon parties and near bars late at night, and warns about spiked drinks and methanol. Canada says robberies and assaults occur at these events and that passport thefts and losses are common. The nearest hospital, Phangan International Hospital in Ban Tai, states that it is open 24 hours."
-      lead="On cost, the fixed parts are the boat, 350 THB from Koh Samui, and your bed. The entry fee is the part nobody publishes: the last figure from a newspaper is 100 THB, from 2014."
+      lead="On cost, the fixed parts are the boat, about 350 THB from Koh Samui, and your bed. The entry fee is the part nobody publishes: the last figure from a newspaper is 100 THB, from 2014."
     >
       <GuidePhoto {...photos.fullMoonPartyBeach} />
 
@@ -67,7 +67,7 @@ export default function FullMoonPartySafetyCostsPage() {
           caption="Full Moon Party costs that can be sourced"
           headers={["Item", "Figure", "Source and date"]}
           rows={[
-            ["Ferry, Koh Samui to Koh Phangan", "350 THB each way", "Lomprayah’s booking search, for January 2027"],
+            ["Ferry, Koh Samui to Koh Phangan", "350 THB each way on most sailings; 250 THB on one midday boat", "Lomprayah’s booking search, for January 2027"],
             ["Ferry, Donsak to Koh Phangan", "270 THB by car ferry; 550 THB by Lomprayah", "Raja Ferry and Lomprayah"],
             ["Entry fee at Haad Rin", "100 THB in 2014; no current official figure", "Bangkok Post, October 2014"],
             ["Jungle Experience, the night before", "1,000 THB online, 1,200 THB at the gate, one drink included", "Organiser’s page for its November 2026 event"],

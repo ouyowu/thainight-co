@@ -103,6 +103,9 @@ const LABELS: Record<string, string> = {
   "full-moon-party-safety-costs": "Full Moon Party safety and costs",
   "haad-rin-hotels": "Haad Rin hotels",
   "half-moon-festival": "Half Moon Festival",
+  "chaweng-nightlife": "Chaweng nightlife",
+  "chaweng-hotels": "Chaweng hotels",
+  "bophut-fishermans-village-hotels": "Fisherman’s Village hotels",
 };
 
 export type Crumb = { name: string; url: string };

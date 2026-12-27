@@ -61,7 +61,9 @@ export default function KohSamuiWhereToStayPage() {
         <p>
           Those two pages do not agree on which nights the Chaweng market runs, so this guide does
           not print a Chaweng market schedule. Ask that day. Parts of the beach road include
-          adult-entertainment venues, which Thai Night does not cover.
+          adult-entertainment venues, which Thai Night does not cover. What the beach clubs and bars
+          publish is on <A href="/koh-samui/chaweng-nightlife/">Chaweng nightlife by the clock</A>, and six
+          beach hotels are compared on <A href="/koh-samui/chaweng-hotels/">Chaweng hotels</A>.
         </p>
         <HotelCta label="Search hotels on Koh Samui" link="hotelKohSamui" />
       </Section>
@@ -75,7 +77,9 @@ export default function KohSamuiWhereToStayPage() {
         </p>
         <p>
           Stay here when you want that market on foot and you are happy to taxi to Chaweng on a
-          different night. The hotel button searches the whole island, including Bophut.
+          different night. The hotel button searches the whole island, including Bophut. Which hotels
+          say they are in the village itself:{" "}
+          <A href="/koh-samui/bophut-fishermans-village-hotels/">Fisherman’s Village hotels</A>.
         </p>
       </Section>
 

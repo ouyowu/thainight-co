@@ -131,4 +131,7 @@ export const generalGuides = [
   { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },
   { href: "/koh-phangan/haad-rin-hotels/", label: "Haad Rin hotels for the Full Moon Party" },
   { href: "/koh-phangan/half-moon-festival/", label: "Half Moon Festival, Koh Phangan" },
+  { href: "/koh-samui/chaweng-nightlife/", label: "Chaweng nightlife, Koh Samui" },
+  { href: "/koh-samui/chaweng-hotels/", label: "Chaweng hotels, Koh Samui" },
+  { href: "/koh-samui/bophut-fishermans-village-hotels/", label: "Fisherman’s Village hotels, Bophut" },
 ] as const;

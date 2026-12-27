@@ -7,6 +7,9 @@
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
+  "/koh-samui/bophut-fishermans-village-hotels/": "2026-12-27",
+  "/koh-samui/chaweng-hotels/": "2026-12-27",
+  "/koh-samui/chaweng-nightlife/": "2026-12-27",
   "/koh-phangan/half-moon-festival/": "2026-12-27",
   "/koh-phangan/haad-rin-hotels/": "2026-12-27",
   "/koh-phangan/full-moon-party-safety-costs/": "2026-12-27",
@@ -140,6 +143,9 @@ export const PAGE_MODIFIED: Record<string, string> = {
 
 /** Date each page file was first committed (YYYY-MM-DD), read from git history. Add a line with a new page. */
 export const PAGE_PUBLISHED: Record<string, string> = {
+  "/koh-samui/bophut-fishermans-village-hotels/": "2026-12-27",
+  "/koh-samui/chaweng-hotels/": "2026-12-27",
+  "/koh-samui/chaweng-nightlife/": "2026-12-27",
   "/koh-phangan/half-moon-festival/": "2026-12-27",
   "/koh-phangan/haad-rin-hotels/": "2026-12-27",
   "/koh-phangan/full-moon-party-safety-costs/": "2026-12-27",
