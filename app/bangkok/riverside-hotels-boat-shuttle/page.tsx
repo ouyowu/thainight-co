@@ -126,11 +126,12 @@ export default function RiversideHotelsBoatShuttlePage() {
       </StayNearby>
 
       <Sources
-        checked="26 December 2026"
+        checked="27 December 2026"
         items={[
           { href: "https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/", label: "Royal Orchid Sheraton Riverside Hotel Bangkok (hotel’s own page)", note: "Free shuttle boat to “Taksin skytrain (BTS) station” and ICONSIAM; “a total of ten-minute ride journey”; the address." },
           { href: "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river", label: "Mandarin Oriental, Bangkok (questions at the foot of the page)", note: "Boat to ICONSIAM every 30 minutes; a one-way boat to Sathorn Pier “upon request”; the address." },
-          { href: "https://www.chatrium.com/chatriumbangkokriverside", label: "Chatrium Bangkok Riverside (hotel’s own page)", note: "“a private boat shuttle to BTS”; shuttle arrangements differ by hotel." },
+          { href: "https://www.chatrium.com/chatriumbangkokriverside", label: "Chatrium Bangkok Riverside (hotel’s own page)", note: "“a private boat shuttle to BTS”." },
+          { href: "https://www.chatrium.com/faq", label: "Chatrium Hospitality: FAQ", note: "“Schedules, routes and availability vary by property. Please check your chosen hotel's transportation information or contact the property for current details.”" },
           { href: "https://www.hilton.com/en/hotels/bkkhitw-millennium-hilton-bangkok/hotel-location/", label: "Millennium Hilton Bangkok: location", note: "The four distances; no airport shuttle; no mention of a boat on this page." },
           { href: "https://www.shangri-la.com/bangkok/shangrila/about/", label: "Shangri-La Bangkok: about", note: "“located by the Chao Phraya River”; “89 Soi Wat Suan Plu, New Road, Bangrak”." },
           { href: "https://www.peninsula.com/en/bangkok/5-star-luxury-hotel-riverside", label: "The Peninsula Bangkok", note: "“333 Charoennakorn Road, Klongsan”; “39 km (24 miles), 45 minutes from Suvarnabhumi Airport”." },

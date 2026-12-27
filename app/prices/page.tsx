@@ -104,7 +104,7 @@ export default function PricesPage() {
         <Bullets>
           <li>Check the menu price before you order, especially in bars without a printed menu.</li>
           <li>Paying round by round reduces bill surprises.</li>
-          <li>Look for “++” — it adds about 17% to hotel-bar prices.</li>
+          <li>Look for “++” — it adds about 17% to hotel-bar prices. Worked examples, corkage and minimum spends: <A href="/thailand/corkage-minimum-spend/">corkage, minimum spend and ++</A>.</li>
           <li>Low season (roughly May–Oct) can be cheaper, with more promotions.</li>
         </Bullets>
         <p>

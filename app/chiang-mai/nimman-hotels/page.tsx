@@ -70,7 +70,7 @@ export default function NimmanHotelsPage() {
       </StayNearby>
 
       <Sources
-        checked="26 December 2026"
+        checked="27 December 2026"
         items={[
           { href: "https://www.uhotelsresorts.com/unimmanchiangmai/", label: "U Nimman Chiang Mai (hotel’s own site)", note: "“on Nimmanhaemin Road, just minutes away from the city’s trendiest shopping, dining and nightlife district”; “147 rooms and suites”; “a swimming pool and bar, a wine bar with library”; “check in at your convenience and stay in your room for 24 hours”; “complimentary breakfast whenever/wherever”" },
           { href: "https://www.artmaigalleryhotel.com/", label: "Art Mai Gallery Hotel (hotel’s own site)", note: "“The hotel is at 21 Soi 3 Nimmanhaemin Road in Suthep”; “Yes. The hotel has a rooftop swimming pool.”" },

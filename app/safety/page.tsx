@@ -109,6 +109,7 @@ export default function SafetyPage() {
         links={[
           { href: "/bangkok/last-train-getting-back/", label: "Last BTS train in Bangkok" },
           { href: "/scams/", label: "Common scams" },
+          { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },
           { href: "/prices/", label: "Prices" },
           { href: "/cash/", label: "Cash & payments" },
           { href: "/budgets/", label: "Budgets" },

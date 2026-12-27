@@ -189,4 +189,22 @@ export const photos = {
     credit: "Alexey Komarov / Wikimedia Commons (CC BY-SA 4.0), cropped",
     href: "https://commons.wikimedia.org/wiki/File:New_clock_tower_of_Chiang_Rai_at_night.jpg",
   },
+  haadRinAerial: {
+    src: "/images/haad-rin-aerial.webp",
+    alt: "Haad Rin on Koh Phangan from the air in 2010: the long white beach on the right is where the Full Moon Party is held, with the pier side on the left",
+    credit: "zhaffsky / Wikimedia Commons (CC BY-SA 2.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Hat_Rin_from_above.jpg",
+  },
+  fullMoonPartyBeach: {
+    src: "/images/full-moon-party-haad-rin.webp",
+    alt: "The crowd and lit bars along Haad Rin beach during the Full Moon Party in March 2015, seen from above the sand",
+    credit: "Per Meistrup / Wikimedia Commons (CC BY-SA 4.0)",
+    href: "https://commons.wikimedia.org/wiki/File:Full-Moon-Party-2015_DSC03148cw.jpg",
+  },
+  longtailSamuiPhangan: {
+    src: "/images/longtail-samui-phangan.webp",
+    alt: "A long-tail boat on the water between Koh Samui and Koh Phangan in 2016, with the Haad Rin headland behind",
+    credit: "Per Meistrup / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Long-tail-boat%2Bkoh-phangan_IMG_5114.jpg",
+  },
 } as const satisfies Record<string, Photo>;

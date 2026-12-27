@@ -124,4 +124,11 @@ export const generalGuides = [
   { href: "/safety/", label: "Safety" },
   { href: "/hua-hin/night-markets-evening/", label: "Hua Hin at night" },
   { href: "/chiang-rai/night-bazaar-clock-tower/", label: "Chiang Rai at night" },
+  { href: "/thailand/bar-closing-times/", label: "What time bars close" },
+  { href: "/thailand/nightlife-dress-code/", label: "Dress codes and ID at the door" },
+  { href: "/thailand/corkage-minimum-spend/", label: "Corkage, minimum spend and ++" },
+  { href: "/koh-phangan/full-moon-party-ferries/", label: "Full Moon Party: ferries to Koh Phangan" },
+  { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },
+  { href: "/koh-phangan/haad-rin-hotels/", label: "Haad Rin hotels for the Full Moon Party" },
+  { href: "/koh-phangan/half-moon-festival/", label: "Half Moon Festival, Koh Phangan" },
 ] as const;

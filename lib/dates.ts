@@ -7,6 +7,13 @@
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
+  "/koh-phangan/half-moon-festival/": "2026-12-27",
+  "/koh-phangan/haad-rin-hotels/": "2026-12-27",
+  "/koh-phangan/full-moon-party-safety-costs/": "2026-12-27",
+  "/koh-phangan/full-moon-party-ferries/": "2026-12-27",
+  "/thailand/corkage-minimum-spend/": "2026-12-27",
+  "/thailand/nightlife-dress-code/": "2026-12-27",
+  "/thailand/bar-closing-times/": "2026-12-27",
   "/chiang-rai/night-bazaar-clock-tower/": "2026-12-27",
   "/hua-hin/night-markets-evening/": "2026-12-27",
   "/chiang-mai/dinner-cruise/": "2026-12-27",
@@ -133,6 +140,13 @@ export const PAGE_MODIFIED: Record<string, string> = {
 
 /** Date each page file was first committed (YYYY-MM-DD), read from git history. Add a line with a new page. */
 export const PAGE_PUBLISHED: Record<string, string> = {
+  "/koh-phangan/half-moon-festival/": "2026-12-27",
+  "/koh-phangan/haad-rin-hotels/": "2026-12-27",
+  "/koh-phangan/full-moon-party-safety-costs/": "2026-12-27",
+  "/koh-phangan/full-moon-party-ferries/": "2026-12-27",
+  "/thailand/corkage-minimum-spend/": "2026-12-27",
+  "/thailand/nightlife-dress-code/": "2026-12-27",
+  "/thailand/bar-closing-times/": "2026-12-27",
   "/chiang-rai/night-bazaar-clock-tower/": "2026-12-27",
   "/hua-hin/night-markets-evening/": "2026-12-27",
   "/chiang-mai/dinner-cruise/": "2026-12-27",

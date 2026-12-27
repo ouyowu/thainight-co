@@ -25,6 +25,8 @@ const AGODA_CHIANG_MAI = agodaCitySearch("7401");
 const AGODA_KOH_SAMUI = agodaCitySearch("17198");
 /** city=17019 from https://www.agoda.com/city/hua-hin-cha-am-th.html defaultSearchURL. Read 27 December 2026. */
 const AGODA_HUA_HIN = agodaCitySearch("17019");
+/** city=17402 from https://www.agoda.com/city/ko-pha-ngan-th.html defaultSearchURL. Read 27 December 2026. */
+const AGODA_KOH_PHANGAN = agodaCitySearch("17402");
 /** city=4234 from https://www.agoda.com/city/chiang-rai-th.html defaultSearchURL. Read 27 December 2026. */
 const AGODA_CHIANG_RAI = agodaCitySearch("4234");
 
@@ -109,6 +111,7 @@ export const affiliates = {
   hotelKohSamui: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_KOH_SAMUI, AGODA_KOH_SAMUI),
   hotelPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_PHUKET, AGODA_PHUKET),
   hotelHuaHin: AGODA_HUA_HIN,
+  hotelKohPhangan: AGODA_KOH_PHANGAN,
   hotelChiangRai: AGODA_CHIANG_RAI,
   cabaretPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_CABARET_PHUKET, KLOOK.cabaretPhuket),
   muayThaiPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_MUAY_THAI_PHUKET, KLOOK.muayThaiPhuket),

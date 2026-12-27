@@ -175,6 +175,7 @@ export default function AlcoholBanDaysPage() {
 
       <Related
         links={[
+          { href: "/thailand/bar-closing-times/", label: "What time bars close" },
           { href: "/bangkok/songkran/", label: "Songkran nightlife 2027" },
           { href: "/thailand/esim-for-tourists/", label: "Tourist eSIM" },
           { href: "/bangkok/faq/", label: "Bangkok FAQ" },

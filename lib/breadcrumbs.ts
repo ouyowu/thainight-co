@@ -8,6 +8,7 @@ const LABELS: Record<string, string> = {
   thailand: "Thailand",
   "koh-samui": "Koh Samui",
   "hua-hin": "Hua Hin",
+  "koh-phangan": "Koh Phangan",
   "chiang-rai": "Chiang Rai",
   "soi-11-rooftop-bars": "Soi 11 rooftop bars",
   "sky-bar": "Sky Bar",
@@ -95,6 +96,13 @@ const LABELS: Record<string, string> = {
   "nimman-hotels": "Nimman hotels",
   "night-markets-evening": "Hua Hin at night",
   "night-bazaar-clock-tower": "Chiang Rai at night",
+  "bar-closing-times": "Bar closing times",
+  "nightlife-dress-code": "Dress codes and ID",
+  "corkage-minimum-spend": "Corkage and minimum spend",
+  "full-moon-party-ferries": "Ferries to the Full Moon Party",
+  "full-moon-party-safety-costs": "Full Moon Party safety and costs",
+  "haad-rin-hotels": "Haad Rin hotels",
+  "half-moon-festival": "Half Moon Festival",
 };
 
 export type Crumb = { name: string; url: string };

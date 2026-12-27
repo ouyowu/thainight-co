@@ -87,6 +87,7 @@ export default function SkyBarPage() {
         links={[
           { href: "/bangkok/silom-sathorn-hotels/", label: "Silom and Sathorn hotels" },
           { href: "/bangkok/rooftop-bars/", label: "All rooftop bars" },
+          { href: "/thailand/nightlife-dress-code/", label: "Dress codes at other rooftops and clubs" },
           { href: "/bangkok/mahanakhon-skywalk/", label: "Mahanakhon SkyWalk tickets" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },
           { href: "/bangkok/one-night-plan/", label: "One-night plans" },
