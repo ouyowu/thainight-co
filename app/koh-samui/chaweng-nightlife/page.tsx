@@ -148,6 +148,7 @@ export default function ChawengNightlifePage() {
         links={[
           { href: "/koh-samui/chaweng-hotels/", label: "Chaweng hotels" },
           { href: "/koh-samui/where-to-stay/", label: "Koh Samui where to stay" },
+          { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui" },
           { href: "/thailand/bar-closing-times/", label: "What time bars close" },
           { href: "/koh-phangan/full-moon-party-ferries/", label: "Samui to the Full Moon Party" },
         ]}

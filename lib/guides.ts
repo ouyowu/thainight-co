@@ -35,6 +35,7 @@ export const bangkokGuides = [
   { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
   { href: "/bangkok/getting-around/", label: "Getting around at night" },
   { href: "/bangkok/last-train-getting-back/", label: "Last BTS train and getting back" },
+  { href: "/bangkok/bangkok-to-ayutthaya-evening/", label: "Ayutthaya for the evening" },
   { href: "/bangkok/taxi-fare/", label: "Taxi fares & scams" },
   { href: "/bangkok/airport/", label: "Airport to city" },
   { href: "/bangkok/airport-to-sukhumvit-taxi-price/", label: "Suvarnabhumi → Sukhumvit taxi price" },
@@ -145,6 +146,7 @@ export const generalGuides = [
   { href: "/koh-phangan/haad-rin-hotels/", label: "Haad Rin hotels for the Full Moon Party" },
   { href: "/koh-phangan/half-moon-festival/", label: "Half Moon Festival, Koh Phangan" },
   { href: "/koh-samui/chaweng-nightlife/", label: "Chaweng nightlife, Koh Samui" },
+  { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui" },
   { href: "/koh-samui/chaweng-hotels/", label: "Chaweng hotels, Koh Samui" },
   { href: "/koh-samui/bophut-fishermans-village-hotels/", label: "Fisherman’s Village hotels, Bophut" },
 ] as const;

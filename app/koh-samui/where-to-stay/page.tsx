@@ -147,6 +147,7 @@ export default function KohSamuiWhereToStayPage() {
         links={[
           { href: "/koh-phangan/full-moon-party-ferries/", label: "Samui to the Full Moon Party by ferry" },
           { href: "/koh-phangan/half-moon-festival/", label: "Half Moon Festival, with a boat from Samui" },
+          { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui" },
           { href: "/phuket/where-to-stay/", label: "Where to stay in Phuket" },
           { href: "/thailand/esim-for-tourists/", label: "Tourist eSIM" },
           { href: "/cash/", label: "Cash" },

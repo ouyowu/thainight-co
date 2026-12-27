@@ -111,6 +111,7 @@ export default function LastTrainPage() {
           { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels and the last MRT" },
           { href: "/bangkok/taxi-fare/", label: "Taxi fares" },
           { href: "/bangkok/getting-around/", label: "Getting around at night" },
+          { href: "/bangkok/bangkok-to-ayutthaya-evening/", label: "Ayutthaya for the evening by train" },
           { href: "/bangkok/new-years-eve/", label: "New Year’s Eve late trains" },
           { href: "/bangkok/hotels-nana-asok/", label: "Sukhumvit hotels for nightlife" },
           { href: "/scams/", label: "Scams" },

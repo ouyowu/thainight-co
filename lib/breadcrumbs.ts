@@ -109,6 +109,8 @@ const LABELS: Record<string, string> = {
   "full-moon-party-dates-2027": "Full Moon Party dates 2027",
   "airport-late-arrival": "Late arrival at Chiang Mai airport",
   "bangkok-to-hua-hin-train": "Bangkok to Hua Hin train",
+  "bangkok-to-ayutthaya-evening": "Ayutthaya for the evening",
+  "last-ferry-to-samui": "Last ferry to Koh Samui",
   "full-moon-party-ferries": "Ferries to the Full Moon Party",
   "full-moon-party-safety-costs": "Full Moon Party safety and costs",
   "haad-rin-hotels": "Haad Rin hotels",
