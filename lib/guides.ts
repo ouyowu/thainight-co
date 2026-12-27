@@ -39,6 +39,7 @@ export const bangkokGuides = [
   { href: "/bangkok/don-mueang-to-sukhumvit-taxi-price/", label: "Don Mueang → Sukhumvit taxi price" },
   { href: "/bangkok/faq/", label: "FAQ" },
   { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels: which run a boat" },
+  { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels" },
 ] as const;
 
 export const bangkokAreas = [
@@ -108,6 +109,8 @@ export const phuketGuides = [
   { href: "/phuket/muay-thai/", label: "Muay Thai: Bangla & Patong stadiums" },
   { href: "/phuket/night-markets/", label: "Night markets" },
   { href: "/phuket/airport-to-patong-taxi-price/", label: "Airport → Patong taxi price" },
+  { href: "/phuket/bang-tao-hotels/", label: "Bang Tao hotels" },
+  { href: "/phuket/kata-karon-hotels/", label: "Kata and Karon hotels" },
 ] as const;
 
 export const generalGuides = [

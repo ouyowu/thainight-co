@@ -73,7 +73,8 @@ export default function PhuketFirstTimerPage() {
       <Section title="Where to stay">
         <p>
           A Patong hotel keeps Bangla Road, Simon Cabaret and the stadiums on foot or a short ride.
-          Kata and Karon are quieter and add a car to every night out. See{" "}
+          Kata and Karon are quieter and add a car to every night out; four hotels there and their
+          own Patong times are on <A href="/phuket/kata-karon-hotels/">Kata and Karon hotels</A>. See{" "}
           <A href="/phuket/where-to-stay/">where to stay in Phuket</A>. The hotel button searches
           Agoda for the whole island.
         </p>

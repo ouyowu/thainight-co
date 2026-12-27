@@ -225,4 +225,22 @@ export const photos = {
     credit: "Ralf Schmidt / Wikimedia Commons (CC BY-SA 3.0), cropped",
     href: "https://commons.wikimedia.org/wiki/File:Fishermen%60s_village_-_panoramio.jpg",
   },
+  yaowaratNight: {
+    src: "/images/yaowarat-night.webp",
+    alt: "Neon shop and hotel signs over the traffic on Yaowarat Road, Bangkok’s Chinatown, at night in May 2018",
+    credit: "Christophe95 / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Yaowarat_Road_at_night.jpg",
+  },
+  bangTaoSunset: {
+    src: "/images/bang-tao-sunset.webp",
+    alt: "Sunset over the south end of Bang Tao Beach, Phuket, at low tide in October 2017",
+    credit: "Anton Zelenov / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Sunset_at_Bang_Tao_beach_-_01.jpg",
+  },
+  karonBeach: {
+    src: "/images/karon-beach.webp",
+    alt: "Karon Beach, Phuket, on a hazy morning in 2015: a long empty stretch of sand with red and yellow flags",
+    credit: "HutheMeow / Wikimedia Commons (CC BY-SA 4.0), cropped",
+    href: "https://commons.wikimedia.org/wiki/File:Karon_beach_7.jpg",
+  },
 } as const satisfies Record<string, Photo>;

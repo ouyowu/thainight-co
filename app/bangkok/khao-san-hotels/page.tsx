@@ -89,6 +89,7 @@ export default function KhaoSanHotelsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels" },
           { href: "/bangkok/areas/khao-san/", label: "Khao San Road at night" },
           { href: "/bangkok/muay-thai/", label: "Muay Thai tickets" },
           { href: "/bangkok/where-to-stay/", label: "Where to stay in Bangkok" },

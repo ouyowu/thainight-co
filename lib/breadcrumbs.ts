@@ -106,6 +106,9 @@ const LABELS: Record<string, string> = {
   "chaweng-nightlife": "Chaweng nightlife",
   "chaweng-hotels": "Chaweng hotels",
   "bophut-fishermans-village-hotels": "Fisherman’s Village hotels",
+  "chinatown-hotels": "Chinatown hotels",
+  "bang-tao-hotels": "Bang Tao hotels",
+  "kata-karon-hotels": "Kata and Karon hotels",
 };
 
 export type Crumb = { name: string; url: string };

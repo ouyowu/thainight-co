@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { StayNearby } from "@/components/StayNearby";
 import { pageMeta } from "@/lib/seo";
 
@@ -58,7 +58,10 @@ export default function PhuketBeachClubsPage() {
       />
 
       <StayNearby label="Hotels in Phuket" link="hotelPhuket">
-        <p className="mt-2">Staying in Bang Tao or Kamala puts the big beach clubs close by.</p>
+        <p className="mt-2">
+          Staying in Bang Tao or Kamala puts the big beach clubs close by. Four hotels on the beach:{" "}
+          <A href="/phuket/bang-tao-hotels/">Bang Tao hotels</A>.
+        </p>
       </StayNearby>
     </PageShell>
   );

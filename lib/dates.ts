@@ -7,6 +7,9 @@
  */
 
 export const PAGE_MODIFIED: Record<string, string> = {
+  "/phuket/kata-karon-hotels/": "2026-12-27",
+  "/phuket/bang-tao-hotels/": "2026-12-27",
+  "/bangkok/chinatown-hotels/": "2026-12-27",
   "/koh-samui/bophut-fishermans-village-hotels/": "2026-12-27",
   "/koh-samui/chaweng-hotels/": "2026-12-27",
   "/koh-samui/chaweng-nightlife/": "2026-12-27",
@@ -143,6 +146,9 @@ export const PAGE_MODIFIED: Record<string, string> = {
 
 /** Date each page file was first committed (YYYY-MM-DD), read from git history. Add a line with a new page. */
 export const PAGE_PUBLISHED: Record<string, string> = {
+  "/phuket/kata-karon-hotels/": "2026-12-27",
+  "/phuket/bang-tao-hotels/": "2026-12-27",
+  "/bangkok/chinatown-hotels/": "2026-12-27",
   "/koh-samui/bophut-fishermans-village-hotels/": "2026-12-27",
   "/koh-samui/chaweng-hotels/": "2026-12-27",
   "/koh-samui/chaweng-nightlife/": "2026-12-27",
