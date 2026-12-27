@@ -28,11 +28,11 @@ export default function ChiangMaiDinnerCruisePage() {
           caption="Chiang Mai dinner cruises, as each operator describes its own"
           headers={["", "The Riverside Bar & Restaurant", "Mae Ping River Cruise"]}
           rows={[
-            ["Price", "“฿200 per person” for the boat; “Food and drinks ordered separately”", "Not on its dinner cruise page"],
+            ["Price", "“฿200 per person” for the boat, ฿100 for children under 10; food and drinks are separate", "Not on its dinner cruise page"],
             ["Time on the water", "“90-minute cruise”", "Leaves 18:30, returns “at around 8.00 pm”"],
             ["Departure time", "Not on the page read", "“only 1 time 6.30 pm”, every evening"],
-            ["Boat", "“Two boats”, “About 40 to 50 guests per boat”", "“the special 48-seater craft”"],
-            ["Food", "Chosen from the restaurant’s menu and served during the cruise; beer and drinks from an onboard bar", "“Thai and Northern dinner”; “Set menu or your own choice of Thai dinner”"],
+            ["Boat", "Two: a 50-person dinner boat and a 40-person cocktail boat", "“the special 48-seater craft”"],
+            ["Food", "Pre-ordered from the restaurant’s menu when you book, served on board; beer and drinks from a small bar", "“Thai and Northern dinner”; “Set menu or your own choice of Thai dinner”"],
             ["Booking", "Individuals and groups; an enquiry form on the site", "Book before 17:00 on the day"],
             ["Hotel pick-up", "Not mentioned; free guarded parking across the street", "“Free pick up at hotel”, for hotels in the Chiang Mai city area"],
             ["Where it starts", "9-11 Charoenrat Road, Chang Moi", "133 Charoenprathet Road, Chang Khlan"],
@@ -46,10 +46,10 @@ export default function ChiangMaiDinnerCruisePage() {
 
       <Section title="What the 200 THB does and does not cover">
         <p>
-          At The Riverside the 200 THB is the fare for the boat. Dinner is whatever you order from the
+          At The Riverside the 200 THB is the fare for the boat, or 100 THB for a child under 10. Dinner is whatever you order from the
           restaurant’s Thai and Western menu, at menu prices, so the evening costs 200 THB plus your
-          meal and drinks. The site calls it “one of Chiang Mai’s most affordable ways to enjoy food
-          and drinks on the Ping River”. It does not publish menu prices on the page we read.
+          meal and drinks. Food is ordered in advance, when you
+          book. The cruise page does not print menu prices.
         </p>
         <p className="mt-3">
           Mae Ping River Cruise sells dinner and boat together, and its page shows no figure at all.
@@ -79,8 +79,8 @@ export default function ChiangMaiDinnerCruisePage() {
         <Bullets>
           <li>Tonight’s departure time, and how early to arrive.</li>
           <li>Mae Ping: the price per person and what it includes; whether your hotel is inside its pick-up area.</li>
-          <li>The Riverside: whether your seat is reserved on the boat or only at the restaurant.</li>
-          <li>Either boat: what happens in heavy rain or when the river is high.</li>
+          <li>The Riverside: which of its two boats you are on. The larger is set up for dinner, the smaller for drinks.</li>
+          <li>Either boat: what happens in heavy rain or when the river is high. The Riverside says staff will confirm its bad-weather policy before you book.</li>
         </Bullets>
       </Section>
 
@@ -94,23 +94,23 @@ export default function ChiangMaiDinnerCruisePage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://www.theriversidechiangmai.com/river-cruises", label: "The Riverside Bar & Restaurant: river cruises", note: "“฿200 per person”; “90-minute cruise”; “Two boats”; “About 40 to 50 guests per boat”; “Food and drinks ordered separately”; “Music begins at 8:00 PM and continues until approximately 1:00 AM”; the address." },
+          { href: "https://riverside1984.com/river-cruises", label: "The Riverside Bar & Restaurant: river cruises and live music pages", note: "“฿200 per person”; “฿100 for children under 10.”; “90-minute cruise”; the two boats; pre-ordering; “Music begins at 8:00 PM and continues until approximately 1:00 AM”; the address." },
           { href: "https://maepingrivercruise.com/dinnercruise-90minutes/", label: "Mae Ping River Cruise: dinner cruise (page dated 19 May 2017)", note: "“Dinner Cruise at 6.30 pm. Each evening”; “the special 48-seater craft”; “Set menu or your own choice of Thai dinner”; “Return to the jetty at around 8.00 pm”; booking before 5.00 pm; “Free pick up at hotel”." },
           { href: "https://maepingrivercruise.com/contact-us/", label: "Mae Ping River Cruise: contact", note: "“133 Charoenprathet Rd.”" },
         ]}
       >
         <p>
-          Not found on either site: a route, a dress code, child prices, or a wet-weather policy. The
+          Not found on either site: a route or a dress code. Mae Ping prints no child price or wet-weather policy. The
           photo shows Nawarat Bridge on the same river, not either boat.
         </p>
       </Sources>
 
       <FaqList
         items={[
-          { q: "How much is a dinner cruise in Chiang Mai?", a: "The Riverside Bar & Restaurant charges 200 THB per person for the 90-minute boat, with food and drinks ordered separately from its menu. Mae Ping River Cruise does not publish a price on its dinner cruise page." },
+          { q: "How much is a dinner cruise in Chiang Mai?", a: "The Riverside Bar & Restaurant charges 200 THB per person for the 90-minute boat, 100 THB for children under 10, with food and drinks ordered separately from its menu. Mae Ping River Cruise does not publish a price on its dinner cruise page." },
           { q: "What time does the Chiang Mai dinner cruise leave?", a: "Mae Ping River Cruise states one departure each evening at 18:30, returning at about 20:00, on a page dated 2017. The Riverside does not print a departure time on the page we read; ask when you reserve." },
           { q: "Is hotel pick-up included?", a: "Mae Ping River Cruise says it offers free pick-up from hotels in the Chiang Mai city area. The Riverside does not mention pick-up." },
-          { q: "How big are the boats?", a: "Small. Mae Ping describes a 48-seater. The Riverside has two boats of about 40 to 50 guests each." },
+          { q: "How big are the boats?", a: "Small. Mae Ping describes a 48-seater. The Riverside has two boats, for 50 and 40 people." },
         ]}
       />
 

@@ -94,7 +94,7 @@ export default function ChiangRaiNightPage() {
         checked="27 December 2026"
         items={[
           { href: "https://chiangrai.airportthai.co.th/explore/attration/detail/617", label: "Mae Fah Luang – Chiang Rai International Airport: three walking streets (9 November 2021)", note: "“Location: Prasopsuk Road, Chiang Rai Open: Every day, 6:30 p.m. – 11:00 p.m.”; “Thanalai Road, Chiang Rai Open: Every Saturday from 5:30 p.m. onwards”; “San Khong Noi Road Soi 1 … Open: Every Sunday 16.00 – 23.30”." },
-          { href: "https://www.tatnews.org/2017/03/northern-delights-three-days-in-chiang-mai-and-chiang-rai/", label: "TAT Newsroom: three days in Chiang Mai and Chiang Rai (2 March 2017)", note: "“Shows take place at 19:00, 20:00, 21:00 and 24:00 when for several minutes the clock is illuminated changing colour while music plays”; the designer; the bars’ tables." },
+          { href: "https://www.tatnews.org/2017/03/northern-delights-three-days-in-chiang-mai-and-chiang-rai/", label: "TAT Newsroom: three days in Chiang Mai and Chiang Rai (2 March 2017)", note: "“Shows take place at 19:00, 20:00, 21:00 and 24:00”, lasting several minutes, with music; the designer; the bars’ tables." },
           { href: "https://www.nationthailand.com/thai-destination/30174400", label: "The Nation (24 January 2012)", note: "The show “is held from 7 to 9pm at the new clock tower”." },
           { href: "https://www.chivitthammada.com/", label: "Chivit Thamma Da (venue’s own site)", note: "“Monday - Sunday”, “09:00 - 22:00”; the address in Rim Kok." },
           { href: "https://commons.wikimedia.org/wiki/File:New_clock_tower_of_Chiang_Rai_at_night.jpg", label: "Wikimedia Commons: photo record", note: "Taken on 10 April 2023, 19:58:06." },

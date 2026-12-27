@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bangkok Riverside Hotels: Which Ones Run a Boat to the BTS",
-  "What four Bangkok riverside hotels say about their shuttle boats: where each goes, how often, and what none of them publishes, the time of the last boat.",
+  "What four Bangkok riverside hotels say about their shuttle boats: where each goes, how often, and the last boat times for the one hotel that publishes a timetable.",
   "/bangkok/riverside-hotels-boat-shuttle/",
 );
 
@@ -19,13 +19,13 @@ export default function RiversideHotelsBoatShuttlePage() {
     <PageShell
       path="/bangkok/riverside-hotels-boat-shuttle/"
       title="Bangkok Riverside Hotels: Which Ones Run a Boat to the BTS"
-      opening="A river hotel trades a train station at the door for a boat. What matters at night is where that boat goes and when it stops. Royal Orchid Sheraton Riverside says its free shuttle boat runs to the BTS at Saphan Taksin and to ICONSIAM. Mandarin Oriental runs a free boat to ICONSIAM every 30 minutes, and a boat to Sathorn Pier only on request. Chatrium Bangkok Riverside says it has “a private boat shuttle to BTS” without naming the station. Millennium Hilton’s location page does not mention a boat at all, but puts the hotel 0.20 km from ICONSIAM."
-      lead="None of the four publishes the time of its last boat on the pages read. Ask the hotel before you book if you plan to come back late, because after the last boat the way home is a taxi."
+      opening="A river hotel trades a train station at the door for a boat. What matters at night is where that boat goes and when it stops. Royal Orchid Sheraton Riverside says its free shuttle boat runs to the BTS at Saphan Taksin and to ICONSIAM. Chatrium Bangkok Riverside is the only one here that publishes a timetable: its free boat goes to Sathorn Pier, for BTS Saphan Taksin, and the last one back leaves the pier at 22:05. Mandarin Oriental runs a free boat to ICONSIAM every 30 minutes, and a boat to Sathorn Pier only on request. Millennium Hilton says it is next to ICONSIAM and a few minutes’ walk from the Gold Line."
+      lead="So a hotel boat is an evening service, not a late-night one. Ask the other hotels for their last boat before you book, because after it the way home is a taxi."
     >
       <GuidePhoto {...photos.chaoPhrayaNight} />
 
       <p>
-        The trains have a clock even if the boats do not. From Saphan Taksin the last BTS train towards
+        The trains run later than the one boat timetable we found. From Saphan Taksin the last BTS train towards
         the city centre leaves at about 23:46, with one more at 00:01. From Charoen Nakhon, the Gold Line
         station at ICONSIAM, you need the 23:33 train to connect to the rest of the BTS.
       </p>
@@ -37,13 +37,13 @@ export default function RiversideHotelsBoatShuttlePage() {
           rows={[
             ["Royal Orchid Sheraton Riverside Hotel Bangkok", "2 Charoen Krung Road Soi 30", "Free shuttle boat to “Taksin skytrain (BTS) station” and ICONSIAM; “a total of ten-minute ride journey”", "Not stated", "Not stated"],
             ["Mandarin Oriental, Bangkok", "48 Oriental Avenue", "Free shuttle boat between the hotel and ICONSIAM. A one-way boat to Sathorn Pier is “upon request”", "Every 30 minutes for ICONSIAM", "Not stated"],
-            ["Chatrium Bangkok Riverside", "Not on the page read", "“a private boat shuttle to BTS”", "Not stated", "Not stated"],
-            ["Millennium Hilton Bangkok", "Not on the page read", "The location page does not mention a boat", "—", "—"],
+            ["Chatrium Bangkok Riverside", "28 Charoenkrung Soi 70, Bangkholame", "Free boat to Sathorn Pier (BTS Saphan Taksin); four a day also stop at ICONSIAM", "Weekends hourly from 09:00; weekdays from 06:30, more often at the start and end of the working day", "Leaves the hotel 22:00, leaves Sathorn Pier 22:05"],
+            ["Millennium Hilton Bangkok", "123 Charoennakorn Road, Klongsan", "“accessible by boat and Skytrain”, with no boat service of its own described", "—", "—"],
           ]}
         />
         <p className="mt-3">
-          Chatrium’s group FAQ adds that shuttle arrangements differ from hotel to hotel and should be
-          confirmed with the property.
+          Chatrium’s timetable was updated on 20 April 2026. Its ICONSIAM stops are at 12:15, 15:15, 18:15
+          and 21:15, and the boat is suspended in heavy rain.
         </p>
       </Section>
 
@@ -72,20 +72,21 @@ export default function RiversideHotelsBoatShuttlePage() {
         <p>
           ICONSIAM’s “Hotel Service Boat” section names The Siam Hotel, Royal Orchid Sheraton, The
           Peninsula Bangkok, Mandarin Oriental, Baan Chao Praya and Banyan Tree Residences. It gives no
-          times. Millennium Hilton and Chatrium are not on that list, which is not the same as having no
-          boat.
+          times. Chatrium is not on that list, although its own timetable shows four stops there a day.
+          Millennium Hilton is not on it either.
         </p>
         <p className="mt-3">
-          Only Royal Orchid Sheraton Riverside states a regular boat to the Saphan Taksin side; Mandarin
-          Oriental’s is on request.
+          Two of the four state a regular boat to the Saphan Taksin side: Royal Orchid Sheraton Riverside
+          and Chatrium. Mandarin Oriental’s is on request. If your hotel’s boat has stopped, ICONSIAM also
+          lists a paid shuttle boat to Sathorn Pier and to Si Phraya Pier, every day from 09:00 to 23:00.
         </p>
       </Section>
 
       <Section title="Distances Millennium Hilton gives">
         <p>
           Its location page lists: ICONSIAM 0.20 km, Wat Arun 4 km, Asiatique 6.10 km, the Grand Palace
-          7.30 km. It also says there is no airport shuttle. Not mentioning a boat on that page does not
-          mean there is none; ask.
+          7.30 km. It also says there is no airport shuttle. Its home page puts the Gold Line station a
+          few minutes’ walk away, so you do not need a boat to reach the BTS.
         </p>
       </Section>
 
@@ -106,7 +107,7 @@ export default function RiversideHotelsBoatShuttlePage() {
         <Bullets>
           <li><strong>Ask two questions before booking:</strong> where does the boat go, and what time is the last one in each direction?</li>
           <li><strong>Dinner cruise night:</strong> most cruises on <A href="/bangkok/dinner-cruise/">the dinner cruise page</A> leave from Asiatique, ICONSIAM or River City between 18:00 and 20:00. A hotel with a boat to ICONSIAM makes that easy.</li>
-          <li><strong>Sukhumvit night:</strong> you need a BTS connection. Sathorn Pier puts you at Saphan Taksin; ICONSIAM puts you at Charoen Nakhon on the Gold Line. Coming back, the trains above are the deadline, and no hotel here publishes a last boat, so have a taxi in mind.</li>
+          <li><strong>Sukhumvit night:</strong> you need a BTS connection. Sathorn Pier puts you at Saphan Taksin; ICONSIAM puts you at Charoen Nakhon on the Gold Line. Coming back, Chatrium’s last boat from Sathorn Pier is at 22:05, well before the last train, so have a taxi in mind.</li>
           <li><strong>Sky Bar:</strong> it is on Silom Road. See <A href="/bangkok/sky-bar/">the Sky Bar page</A> for its rules, and <A href="/bangkok/silom-sathorn-hotels/">Silom and Sathorn hotels</A> if you would rather sleep on that side.</li>
         </Bullets>
       </Section>
@@ -114,7 +115,7 @@ export default function RiversideHotelsBoatShuttlePage() {
       <Section title="What we left out, and why">
         <Bullets>
           <li>Room prices and which rooms face the river. We did not check.</li>
-          <li>Last-boat times. We could not find any.</li>
+          <li>Last-boat times for the hotels other than Chatrium. We could not find any.</li>
           <li>A ranking. The four are here because their sites say something concrete about getting across the river.</li>
         </Bullets>
       </Section>
@@ -128,16 +129,15 @@ export default function RiversideHotelsBoatShuttlePage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/", label: "Royal Orchid Sheraton Riverside Hotel Bangkok (hotel’s own page)", note: "Free shuttle boat to “Taksin skytrain (BTS) station” and ICONSIAM; “a total of ten-minute ride journey”; the address." },
+          { href: "https://www.marriott.com/en-us/hotels/bkksi-royal-orchid-sheraton-riverside-hotel-bangkok/overview/", label: "Royal Orchid Sheraton Riverside Hotel Bangkok (hotel’s own page)", note: "Read earlier on 27 December 2026; the page refused to open for a second check, though ICONSIAM still lists the hotel’s boat. Free shuttle boat to “Taksin skytrain (BTS) station” and ICONSIAM; “a total of ten-minute ride journey”; the address." },
           { href: "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river", label: "Mandarin Oriental, Bangkok (questions at the foot of the page)", note: "Boat to ICONSIAM every 30 minutes; a one-way boat to Sathorn Pier “upon request”; the address." },
-          { href: "https://www.chatrium.com/chatriumbangkokriverside", label: "Chatrium Bangkok Riverside (hotel’s own page)", note: "“a private boat shuttle to BTS”." },
-          { href: "https://www.chatrium.com/faq", label: "Chatrium Hospitality: FAQ", note: "“Schedules, routes and availability vary by property. Please check your chosen hotel's transportation information or contact the property for current details.”" },
-          { href: "https://www.hilton.com/en/hotels/bkkhitw-millennium-hilton-bangkok/hotel-location/", label: "Millennium Hilton Bangkok: location", note: "The four distances; no airport shuttle; no mention of a boat on this page." },
+          { href: "https://www.chatrium.com/chatriumbangkokriverside/facilities/shuttle-boat-service", label: "Chatrium Bangkok Riverside: shuttle boat service and timetable", note: "The timetable, updated 20 April 2026: weekday and weekend departures, the four ICONSIAM stops, last boats 22:00 and 22:05, suspended in heavy rain." },
+          { href: "https://www.hilton.com/en/hotels/bkkhitw-millennium-hilton-bangkok/hotel-location/", label: "Millennium Hilton Bangkok: location and home pages", note: "The four distances; no airport shuttle; “accessible by boat and Skytrain”; the address." },
           { href: "https://www.shangri-la.com/bangkok/shangrila/about/", label: "Shangri-La Bangkok: about", note: "“located by the Chao Phraya River”; “89 Soi Wat Suan Plu, New Road, Bangrak”." },
           { href: "https://www.peninsula.com/en/bangkok/5-star-luxury-hotel-riverside", label: "The Peninsula Bangkok", note: "“333 Charoennakorn Road, Klongsan”; “39 km (24 miles), 45 minutes from Suvarnabhumi Airport”." },
           { href: "https://www.rivasuryabangkok.com/en/", label: "Riva Surya Bangkok", note: "“along the banks of the Chao Phraya River”; “well connected via Chao Phraya Express boats, MRT and Skytrain”." },
           { href: "https://www.asiatiquethailand.com/contact-us", label: "Asiatique The Riverfront: contact and directions", note: "“BTS (SAPHAN TAKSIN STATION)… Exit 2 and take the Free Shuttle Boat at Sathorn Pier.”" },
-          { href: "https://iconsiam.com/en/getting-here", label: "ICONSIAM: getting here", note: "“Everyday 10:00 AM - 10.00 PM”; “Charoennakorn Station (Sky Train Gold Line)”; the change at BTS Krung Thon Buri, Exit 3; the Hotel Service Boat list, which gives no times." },
+          { href: "https://iconsiam.com/en/getting-here", label: "ICONSIAM: getting here", note: "“Everyday 10:00 AM - 10.00 PM”; “Charoennakorn Station (Sky Train Gold Line)”; the change at BTS Krung Thon Buri, Exit 3; the Hotel Service Boat list, which gives no times; the paid shuttle boat to Sathorn and Si Phraya piers, 09:00 to 23:00." },
           { href: "https://www.bts.co.th/traintime-frequency/", label: "BTS: train times and frequency", note: "Last trains from Saphan Taksin and Charoen Nakhon, all marked approximate." },
         ]}
       >
@@ -149,10 +149,10 @@ export default function RiversideHotelsBoatShuttlePage() {
 
       <FaqList
         items={[
-          { q: "Which riverside hotel has a boat to the BTS?", a: "Royal Orchid Sheraton states a free shuttle boat to the BTS at Saphan Taksin. Chatrium Bangkok Riverside says it has a private boat shuttle “to BTS” without naming the station. Mandarin Oriental offers a boat to Sathorn Pier on request." },
-          { q: "How late do the hotel boats run?", a: "We could not find a last-boat time for any of them. Ask the hotel." },
+          { q: "Which riverside hotel has a boat to the BTS?", a: "Royal Orchid Sheraton states a free shuttle boat to the BTS at Saphan Taksin. Chatrium Bangkok Riverside runs a free boat to Sathorn Pier for the same station, on a published timetable. Mandarin Oriental offers a boat to Sathorn Pier on request." },
+          { q: "How late do the hotel boats run?", a: "Chatrium’s last boat leaves the hotel at 22:00 and Sathorn Pier at 22:05. We found no last-boat time for the others; ask the hotel." },
           { q: "Is a boat to ICONSIAM the same as a boat to the BTS?", a: "Not the same stop, but both reach the BTS. Sathorn Pier is the pier for BTS Saphan Taksin. ICONSIAM is at Charoen Nakhon on the Gold Line, one change at Krung Thon Buri from the main BTS lines." },
-          { q: "Does Millennium Hilton have a shuttle boat?", a: "Its location page does not mention one. That is all we can say; ask the hotel." },
+          { q: "Does Millennium Hilton have a shuttle boat?", a: "Its pages say it is “accessible by boat and Skytrain” but describe no shuttle of its own. It is next to ICONSIAM and a few minutes’ walk from the Gold Line station." },
         ]}
       />
 

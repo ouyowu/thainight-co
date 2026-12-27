@@ -19,7 +19,7 @@ export default function NimmanHotelsPage() {
       path="/chiang-mai/nimman-hotels/"
       title="Nimman Hotels in Chiang Mai: Four by Where They Sit"
       opening="Nimman is small enough to walk, so the question is which part of it your hotel is on. U Nimman Chiang Mai is on Nimmanhaemin Road itself. Art Mai Gallery Hotel is at 21 Soi 3 and The Craft Nimman is on Soi 9, both in the side streets where the bars are. Eastin Tan is on the main Huay Kaew Road, which it describes as opposite the Nimman area."
-      lead="Three of the four state a pool: on the roof at Art Mai, on the second floor at Eastin Tan, and with a bar at U Nimman. None of the four says how far it is from any particular bar or from Maya mall, so we do not either."
+      lead="Three of the four state a pool: on the roof at Art Mai, on the second floor at Eastin Tan, and with a bar at U Nimman. The Craft Nimman says it is within walking distance of Maya mall. None of the four says how far it is from any particular bar, so we do not either."
     >
       <GuidePhoto {...photos.nimmanRoad} />
 
@@ -29,8 +29,8 @@ export default function NimmanHotelsPage() {
           headers={["Hotel", "Where, in its own words", "Pool", "Other things it states", "What its page does not say"]}
           rows={[
             ["U Nimman Chiang Mai", "“on Nimmanhaemin Road, just minutes away from the city’s trendiest shopping, dining and nightlife district”", "“a swimming pool and bar”", "147 rooms and suites; a wine bar; check in whenever you arrive and keep the room for 24 hours; breakfast “whenever/wherever”", "Distances to anything by name"],
-            ["Art Mai Gallery Hotel", "“21 Soi 3 Nimmanhaemin Road in Suthep”", "“a rooftop swimming pool”", "Rooms featuring work by Thai artists", "Number of rooms; whether the rooftop has a bar"],
-            ["The Craft Nimman", "“Located on Nimmanhaemin Road soi 9”", "Not mentioned", "Airport pick-up and drop-off service; Thai spa and massage", "Any pool; number of rooms"],
+            ["Art Mai Gallery Hotel", "“21 Soi 3 Nimmanhaemin Road in Suthep”", "“a rooftop swimming pool”, with a pool bar that lists a happy hour from 4 to 6 pm", "Surr Bar on the 8th floor, 11 am to midnight; rooms featuring work by Thai artists", "Number of rooms"],
+            ["The Craft Nimman", "“Located on Nimmanhaemin Road soi 9”", "Not mentioned", "22 rooms; “within a walking distance” of Maya mall; airport pick-up and drop-off service; Thai spa and massage", "Any pool"],
             ["Eastin Tan Hotel Chiang Mai", "“on the main Huay Kaew Road… opposite to… Nimmanhaemintra Road”", "“on the second floor”, with snacks and drinks", "“only 15 minutes to Chiang Mai International Airport”; fitness centre with steam and sauna", "How you cross to the Nimman side"],
           ]}
         />
@@ -56,7 +56,7 @@ export default function NimmanHotelsPage() {
       <Section title="What we left out, and why">
         <Bullets>
           <li>Room prices. We did not check them.</li>
-          <li>Walking times to named bars, clubs or Maya mall. No hotel here states any.</li>
+          <li>Walking times to named bars, clubs or Maya mall. No hotel here gives minutes or metres.</li>
           <li>How loud each street is at night. No hotel page says, and nobody here has slept in them.</li>
           <li>A ranking. Four hotels are here because their sites state where they are, not because they are the best four.</li>
         </Bullets>
@@ -73,8 +73,8 @@ export default function NimmanHotelsPage() {
         checked="27 December 2026"
         items={[
           { href: "https://www.uhotelsresorts.com/unimmanchiangmai/", label: "U Nimman Chiang Mai (hotel’s own site)", note: "“on Nimmanhaemin Road, just minutes away from the city’s trendiest shopping, dining and nightlife district”; “147 rooms and suites”; “a swimming pool and bar, a wine bar with library”; “check in at your convenience and stay in your room for 24 hours”; “complimentary breakfast whenever/wherever”" },
-          { href: "https://www.artmaigalleryhotel.com/", label: "Art Mai Gallery Hotel (hotel’s own site)", note: "“The hotel is at 21 Soi 3 Nimmanhaemin Road in Suthep”; “Yes. The hotel has a rooftop swimming pool.”" },
-          { href: "https://www.thecraftnimman.com/", label: "The Craft Nimman (hotel’s own site)", note: "“Located on Nimmanhaemin Road soi 9”; “airport pick up and drop off service as well as Thai Spa”" },
+          { href: "https://www.artmaigalleryhotel.com/", label: "Art Mai Gallery Hotel (hotel’s own site)", note: "“The hotel is at 21 Soi 3 Nimmanhaemin Road in Suthep”; “Yes. The hotel has a rooftop swimming pool.”; the Surr Bar and Rooftop Pool Bar pages" },
+          { href: "https://www.thecraftnimman.com/", label: "The Craft Nimman (hotel’s own site)", note: "“Located on Nimmanhaemin Road soi 9”; “airport pick up and drop off service as well as Thai Spa”; 22 rooms; Maya mall" },
           { href: "https://www.eastinhotelsresidences.com/eastintanchiangmai/", label: "Eastin Tan Hotel Chiang Mai (hotel’s own site)", note: "“Located on the main Huay Kaew Road… situated opposite to… Nimmanhaemintra Road”; “only 15 minutes to Chiang Mai International Airport”; “swimming pool is located on the second floor”" },
         ]}
       >
