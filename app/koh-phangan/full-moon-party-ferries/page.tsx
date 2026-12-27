@@ -74,7 +74,7 @@ export default function FullMoonPartyFerriesPage() {
         />
         <Bullets>
           <li>Lomprayah’s rows are what its booking search returned for travel on 21 January 2027, pier to pier. Tickets that include a hotel transfer on Koh Phangan cost more. Its printed timetable is still the 2026 edition.</li>
-          <li>Raja Ferry says extra sailings are added in high season, from 30 December to 30 April, “as deemed necessary”.</li>
+          <li>Raja Ferry’s schedule page says, in Thai, that it lays on extra sailings when many vehicles are waiting to cross. It does not publish when.</li>
           <li>The overnight bus from Bangkok lands you on the island the morning of the party with no bed. If you take it, book a room for that day as well as that night.</li>
         </Bullets>
       </Section>
@@ -126,7 +126,7 @@ export default function FullMoonPartyFerriesPage() {
           { href: "https://www.seatrandiscovery.com/how-to-get-from-koh-samui-to-koh-phangan-seatran-discovery", label: "Seatran Discovery: Koh Samui to Koh Phangan (28 October 2026)", note: "“takes only around 30 to 45 minutes”; “just a 10-minute drive from Samui International Airport”; songthaews at Thong Sala; advance booking around Full Moon." },
           { href: "https://www.seatrandiscovery.com/how-to-get-from-koh-phangan-to-koh-samui-seatran-discovery", label: "Seatran Discovery: Koh Phangan to Koh Samui (8 November 2026)", note: "“Ferries fill up quickly, especially on the days immediately following the Full Moon Party.”; arrive 30 to 45 minutes early." },
           { href: "https://songserm.com/discover/787/koh-samui-to-koh-phangan-ferry-with-songserm-timetable-boat-types-and-departure-piers", label: "Songserm: Koh Samui to Koh Phangan (9 December 2026)", note: "“The sample timetable for early December 2026 lists six departures”; the piers and crossing times." },
-          { href: "https://www.rajaferryport.com/sailing-schedule?route=sailing-schedule-donsak-koh-phangan", label: "Raja Ferry: Donsak to Koh Phangan schedule and fare pages", note: "The five sailings; about 2 hours 30 minutes; adult 270.00 and child 135.00 baht; the high-season note." },
+          { href: "https://www.rajaferryport.com/sailing-schedule?route=sailing-schedule-donsak-koh-phangan", label: "Raja Ferry: Donsak to Koh Phangan schedule and fare pages", note: "The five sailings; about 2 hours 30 minutes; adult 270.00 and child 135.00 baht; extra sailings when many vehicles are waiting (Thai text)." },
           { href: "https://www.haadrinqueen.com/", label: "Haad Rin Queen", note: "Pier addresses in Ban Tai and Bo Phut; office hours “08:00 AM - 06:00 PM”." },
           { href: "https://tommyresort.net/full-moon-festival", label: "Tommy Resort: Full Moon guide", note: "“approximately 11 km and normally takes around 20–30 minutes”; a “2026 SCHEDULE” ending 31 December 2026." },
           { href: "https://www.sunrisephangan.com/", label: "Sunrise Resort", note: "“a 5-minute drive to Haad rin pier and a 30 minutes drive to Thong Sala pier”." },

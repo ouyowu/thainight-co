@@ -96,7 +96,7 @@ export default function RiversideHotelsBoatShuttlePage() {
           headers={["Hotel", "Address it gives", "What its page says", "What it does not say"]}
           rows={[
             ["Shangri-La Bangkok", "89 Soi Wat Suan Plu, New Road, Bangrak", "“located by the Chao Phraya River”; about 40 minutes by road from both airports", "Any boat, pier or station distance"],
-            ["The Peninsula Bangkok", "333 Charoennakorn Road, Klongsan", "“panoramic Chao Phraya River views”; 39 km and 45 minutes from Suvarnabhumi", "Its own page does not mention a boat, but ICONSIAM’s list of hotel service boats includes it"],
+            ["The Peninsula Bangkok", "333 Charoennakorn Road, Klongsan", "39 km and 45 minutes from Suvarnabhumi", "Its own page does not mention a boat, but ICONSIAM’s list of hotel service boats includes it"],
             ["Riva Surya Bangkok", "Not on the page read", "“along the banks of the Chao Phraya River”; 68 rooms; “well connected via Chao Phraya Express boats, MRT and Skytrain”", "Distances or times"],
           ]}
         />

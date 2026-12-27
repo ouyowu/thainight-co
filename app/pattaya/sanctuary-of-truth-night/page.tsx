@@ -61,11 +61,11 @@ export default function SanctuaryOfTruthNightPage() {
 
       <BookingBox
         title="See what tickets are on sale"
-        items={[{ label: "Sanctuary of Truth tickets (choose “Night Session”)", link: "sanctuaryOfTruth" }]}
+        items={[{ label: "Sanctuary of Truth tickets (choose the night session)", link: "sanctuaryOfTruth" }]}
       />
       <p className="text-sm text-muted">
         That page sells day tickets and combination tickets as well. For the evening, pick the
-        option marked Night Session, 18:20–20:30.
+        evening option, 18:20–20:30.
       </p>
 
       <Section title="Rules to know before you go">

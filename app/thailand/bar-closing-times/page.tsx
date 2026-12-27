@@ -18,7 +18,7 @@ export default function BarClosingTimesPage() {
       path="/thailand/bar-closing-times/"
       title="What Time Do Bars Close in Thailand? 2 am, 4 am and the Midnight Rule"
       opening="Three clocks matter. Licensed entertainment venues in Bangkok, Phuket, Chon Buri (which includes Pattaya), Chiang Mai and Koh Samui, and bars inside hotels anywhere in the country, have been allowed to stay open until 4 am since 15 December 2023. Elsewhere the older 2 am limit was left in place. And shops and ordinary restaurants may sell alcohol only from 11:00 to midnight, a rule the tourism authority restated on 29 May 2026."
-      lead="“Allowed until 4 am” is a ceiling for venues that hold an entertainment licence, not a promise. Plenty of bars close earlier, and a restaurant without that licence stops serving at midnight."
+      lead="Being allowed to open until 4 am is a ceiling for venues that hold an entertainment licence, not a promise. Plenty of bars close earlier, and a restaurant without that licence stops serving at midnight."
     >
       <GuidePhoto {...photos.rca} />
 

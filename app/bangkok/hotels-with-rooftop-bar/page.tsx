@@ -29,7 +29,7 @@ export default function HotelsWithRooftopBarPage() {
           headers={["Hotel", "Rooftop", "Where", "Hours the hotel gives", "Dress code", "Children"]}
           rows={[
             ["lebua at State Tower", "Sky Bar", "64th floor, 1055 Silom Road, Bangrak; “247 metres above Bangkok”", "Not stated on the page we read", "Smart casual. Not permitted: athletic wear, swimwear, sleeveless shirts for men, flip-flops, beach slippers", "Aged 7 and above, with an adult. Several other lebua bars are 20+"],
-            ["Banyan Tree Bangkok", "Vertigo, with Moon Bar beside it", "61st floor, 21/100 South Sathon Road", "Dinner 6:00 pm to 10:30 pm; drinks and snacks 11:00 pm to 1:00 am", "“Smart Casual”", "Not stated"],
+            ["Banyan Tree Bangkok", "Vertigo, with Moon Bar beside it", "61st floor, 21/100 South Sathon Road", "Dinner 6:00 pm to 10:30 pm; drinks and snacks 11:00 pm to 1:00 am (as read on 26 December; not re-verified)", "Smart casual", "Not stated"],
             ["Sofitel Bangkok Sukhumvit", "Belga Rooftop Bar & Brasserie", "32nd floor of the hotel", "“Every days from 5 PM – 1 AM”", "“Casual (Kindly refrain from wearing singlets and flip flops.)”", "Not stated"],
             ["Novotel Bangkok Sukhumvit 20", "Sky On 20", "26th floor", "“Open every day: from 17.00-01.00 hrs.” DJ on Fridays and Saturdays from 8 pm to 11 pm", "Not stated", "Not stated"],
             ["Bangkok Marriott Hotel Sukhumvit", "Octave Rooftop Lounge & Bar", "“in the heart of Thonglor”", "Every day, 5:00 PM to 2:00 AM", "Not stated on the page we read", "Not stated"],
@@ -73,7 +73,7 @@ export default function HotelsWithRooftopBarPage() {
         checked="26 December 2026"
         items={[
           { href: "https://lebua.com/restaurants/sky/", label: "lebua: Sky Bar", note: "“Set 247 metres above Bangkok on the 64th floor of The Dome at lebua”; “64th Floor, State Tower Bangkok, 1055 Silom Road, Bangrak”" },
-          { href: "https://www.banyantree.com/thailand/bangkok/dining/vertigo", label: "Banyan Tree Bangkok: Vertigo", note: "“on the 61st floor of Banyan Tree Bangkok in Sathorn”; “Smart Casual”; “Dinner: 6:00 pm - 10:30 pm”; “Drinks & Snacks: 11:00 pm - 1:00 am”; “Beside the restaurant, Moon Bar offers cocktails”" },
+          { href: "https://www.banyantree.com/thailand/bangkok/dining/vertigo", label: "Banyan Tree Bangkok: Vertigo", note: "Read on 26 December 2026: Vertigo is on the 61st floor, with Moon Bar beside it; smart casual; dinner 6:00 pm to 10:30 pm, drinks and snacks 11:00 pm to 1:00 am. Not verified again on 27 December 2026: the page refused our request, so confirm the hours with the hotel." },
           { href: "https://www.sofitel-bangkok-sukhumvit.com/restaurants-bars/rooftop-bar-bangkok/", label: "Sofitel Bangkok Sukhumvit: Belga Rooftop Bar", note: "“On the 32nd Floor of the hotel”; “Every days from 5 PM – 1 AM”; “Casual (Kindly refrain from wearing singlets and flip flops.)”" },
           { href: "https://www.novotelbangkoksukhumvit20.com/bangkok-restaurants/sky-on-20/", label: "Novotel Bangkok Sukhumvit 20: Sky On 20", note: "“its very own sky bar located on the 26th floor, with a DJ every Friday and Saturday from 8 pm until 11 pm”; “Open every day: from 17.00-01.00 hrs.”; “HAPPY HOUR MENU 17.00-19.00 HRS”" },
           { href: "https://www.marriott.com/en-us/hotels/bkkms-bangkok-marriott-hotel-sukhumvit/dining/", label: "Bangkok Marriott Hotel Sukhumvit: dining", note: "“Octave Rooftop Lounge & Bar… in the heart of Thonglor”; “Everyday 5:00 PM-2:00 AM”" },

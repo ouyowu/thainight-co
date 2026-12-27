@@ -82,7 +82,7 @@ export default function LastTrainPage() {
 
       <Section title="Plan it before the first drink">
         <Bullets>
-          <li>Look at the row for your station, not “around midnight”. Northbound from Thong Lo the last full-line train is at 23:49.</li>
+          <li>Look at the row for your station, not a rule of thumb about midnight. Northbound from Thong Lo the last full-line train is at 23:49.</li>
           <li>If you are changing lines, use the Siam note above.</li>
           <li>Staying one or two stops from where you drink turns a missed train into a short taxi.</li>
         </Bullets>
