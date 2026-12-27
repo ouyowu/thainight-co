@@ -16,7 +16,7 @@ export default function HalfMoonFestivalPage() {
     <PageShell
       path="/koh-phangan/half-moon-festival/"
       title="Half Moon Festival, Koh Phangan: Dates, Ticket Prices and How It Differs"
-      opening="The Half Moon Festival is a ticketed party in the forest at Ban Tai, held two weeks before and two weeks after each Full Moon Party. Its organiser has published four dates so far for 2027: 3–4 January, 15–16 January, 30–31 January and 13–14 February. Each is two days, a beach club party from the afternoon and the main forest party the following night. Tickets are 1,500 THB for the day party, 2,700 THB for the night party and 3,500 THB for both, with free drinks included."
+      opening="The Half Moon Festival is a ticketed party in the forest at Ban Tai, held two weeks before and two weeks after each Full Moon Party. Its organiser has published four dates so far for 2027: 3–4 January, 15–16 January, 30–31 January and 13–14 February. Each is two days, a beach club party from the afternoon and the main forest party the following night. Entrance prices are 1,500 THB for the day party, 3,500 THB for the night party and 4,500 THB for both, with free drinks included."
       lead="The Full Moon Party is an open beach with many bars. This is one site with a gate, a wristband, a search on entry and a medical booth, run by one organiser who publishes its prices."
     >
       <Section title="Dates published for 2027">
@@ -41,15 +41,17 @@ export default function HalfMoonFestivalPage() {
           caption="Half Moon Festival ticket prices, from the organiser’s ticket page"
           headers={["Ticket", "Price", "Covers", "Free drinks"]}
           rows={[
-            ["1 day pass, day party", "1,500 THB", "Harmony Beach Club", "2"],
-            ["1 day pass, night party (main event)", "2,700 THB", "Halfmoon Magic Forest", "4"],
-            ["2 days pass", "3,500 THB", "Both", "5"],
-            ["Samui boat package", "3,500 THB online", "Night party entry, plus taxi from your Samui hotel and a return speedboat from Bangrak", "—"],
+            ["1 day pass, day party", "1,500 THB", "Harmony Beach Club", "1"],
+            ["1 day pass, night party (main event)", "3,500 THB", "Halfmoon Magic Forest", "4"],
+            ["2 days pass", "4,500 THB", "Both", "5"],
+            ["Samui boat package, day party", "2,700 THB online", "Day party entry, plus taxi from your Samui hotel and a return speedboat from Bangrak", "1"],
+            ["Samui boat package, night party", "4,500 THB online", "Night party entry, with the same taxi and speedboat", "4"],
           ]}
         />
         <Bullets>
           <li>The free drinks are a vodka mixer or a beer.</li>
-          <li>The organiser offers lower prices for booking two weeks ahead. Early-bird tickets cannot be refunded, and its general rule is that all tickets are non-refundable and non-transferable.</li>
+          <li>The passes are the printed entrance prices. The organiser promises lower rates for booking two weeks ahead, without printing them on that page.</li>
+          <li> Early-bird tickets cannot be refunded, and its general rule is that all tickets are non-refundable and non-transferable.</li>
           <li>Bring the ticket and photo ID to check-in: passport, national ID card or driving licence. The name must match.</li>
           <li>There is no re-entry once you leave.</li>
         </Bullets>
@@ -70,7 +72,7 @@ export default function HalfMoonFestivalPage() {
 
       <Section title="Door rules">
         <Bullets>
-          <li><strong>Age.</strong> “Only persons 20+ or older are permitted to enter our events unless accompanied by an adult.”</li>
+          <li><strong>Age.</strong> Only people aged 20 or older are admitted “unless accompanied by an adult”.</li>
           <li><strong>Search.</strong> Everyone entering may be searched, and the organiser states a zero-tolerance policy on drugs.</li>
           <li><strong>Not allowed in.</strong> Outside food and drinks, glass bottles, weapons of any kind including pocket knives and pepper spray, and pets.</li>
           <li><strong>Medicine.</strong> Prescription medicine is allowed with a valid medical certificate.</li>
@@ -81,9 +83,10 @@ export default function HalfMoonFestivalPage() {
 
       <Section title="Coming from Koh Samui for the night">
         <p>
-          The boat package times, as the organiser prints them: hotel pick-up 21:00 to 21:30, boat
+          The night-party boat times, as the organiser prints them: hotel pick-up 21:00 to 21:30, boat
           leaves at 22:00, meet for the return at 03:45, and the last van to the pier leaves at
-          04:00 sharp. Two conditions are worth reading twice. Boats run subject to weather and sea
+          04:00 sharp. The day-party boat leaves at 18:00 and you meet at 00:30 to return. Pick-ups in Laem
+          Sor, Taling Ngam and Lipa Noi cost 500 THB a person extra. Two conditions are worth reading twice. Boats run subject to weather and sea
           conditions, and a missed return is at your own expense.
         </p>
         <p className="mt-3">
@@ -99,8 +102,8 @@ export default function HalfMoonFestivalPage() {
           rows={[
             ["When", "Two weeks before and after the full moon", "“1 day before the Full Moon Party”", "The full moon night"],
             ["Where", "A forest site and a beach club, both in Ban Tai", "A jungle location", "Haad Rin beach"],
-            ["Ticket", "1,500 to 3,500 THB with free drinks", "1,000 THB online, 1,200 THB at the gate, one free drink (November 2026 event)", "We found no current official entry fee"],
-            ["Gates", "Night party from 21:00 or 22:00", "10 PM", "No gate times published"],
+            ["Ticket", "1,500 to 4,500 THB with free drinks", "1,000 THB online, 1,200 THB at the gate, one free drink (November 2026 event)", "We found no current official entry fee"],
+            ["Gates", "Night party from 21:00 or 22:00", "10 PM for the November event; its about page says 9pm", "No gate times published"],
             ["Age", "20+ unless accompanied by an adult", "20+ events, with valid ID", "No published rule found"],
             ["Published dates", "Four for early 2027", "One for 2027 so far: 21 January", "None for 2027 found"],
           ]}
@@ -124,13 +127,13 @@ export default function HalfMoonFestivalPage() {
         checked="27 December 2026"
         items={[
           { href: "https://www.halfmoonfestival.com/2027-dates", label: "Half Moon Festival: 2027 dates", note: "“3rd JAN:Harmony beach (3pm till midnight) // 4th JAN: Halfmoon magic forest (9pm till sunrise)”, and the same pattern for 15–16 January, 30–31 January and 13–14 February." },
-          { href: "https://www.halfmoonfestival.com/halfmoon-festival-ticketdetails", label: "Half Moon Festival: ticket details", note: "“Entrance Price: 1500฿”, “2700฿”, “3500฿” and the drinks with each; the Samui package and its times; “we recommend arriving before midnight for check-in”; ID at check-in; no re-entry." },
-          { href: "https://www.halfmoonfestival.com/ticketing-faq", label: "Half Moon Festival: FAQ", note: "“a bi-weekly music event. Held 2 weeks before, and 2 weeks after the famous Full Moon Party.”; festival times; banned items; the medical booth; shelter." },
+          { href: "https://www.halfmoonfestival.com/halfmoon-festival-ticketdetails", label: "Half Moon Festival: ticket details", note: "“Entrance Price: 1500฿”, “3500฿” and “4500฿” for the passes, and the drinks with each; Samui packages at 2700฿ and 4500฿ and their times; “we recommend arriving before midnight for check-in”; ID at check-in; no re-entry." },
+          { href: "https://www.halfmoonfestival.com/ticketing-faq", label: "Half Moon Festival: FAQ", note: "“Held 2 weeks before, and 2 weeks after the famous Full Moon Party.”; festival times; banned items; the medical booth; shelter." },
           { href: "https://www.halfmoonfestival.com/copy-of-privacy-policy", label: "Half Moon Festival: terms of entry", note: "The age policy; search on entry; zero tolerance towards drug use." },
           { href: "https://www.halfmoonfestival.com/", label: "Half Moon Festival: home", note: "The two venue addresses in Ban Tai." },
           { href: "https://jungle-experience.com/about/", label: "Jungle Experience: about", note: "“this open air party takes place 1 day before the Full Moon Party”; the stages." },
           { href: "https://jungle-experience.com/jungle-experience-festival-23rd-november-2026/", label: "Jungle Experience: 23 November 2026 event", note: "Online and agencies ฿1,000, at the gate ฿1,200; one free drink; gates open 10 PM; 20+ with valid ID; the Muay Thai arena; the advice on valuables." },
-          { href: "https://jungle-experience.com/tickets/", label: "Jungle Experience: tickets", note: "Dates on sale: 23 December, 30 December, 21 January." },
+          { href: "https://jungle-experience.com/tickets/", label: "Jungle Experience: tickets", note: "Dates on sale: 30 December and 21 January." },
         ]}
       >
         <p>
@@ -142,7 +145,7 @@ export default function HalfMoonFestivalPage() {
       <FaqList
         items={[
           { q: "When is the Half Moon Festival in 2027?", a: "The organiser lists 3–4 January, 15–16 January, 30–31 January and 13–14 February 2027. The first date of each pair is the beach day party and the second is the main forest night party." },
-          { q: "How much are Half Moon Festival tickets?", a: "1,500 THB for the day party with 2 free drinks, 2,700 THB for the night party with 4, and 3,500 THB for both days with 5." },
+          { q: "How much are Half Moon Festival tickets?", a: "The printed entrance prices are 1,500 THB for the day party with 1 free drink, 3,500 THB for the night party with 4, and 4,500 THB for both days with 5. The organiser says booking two weeks ahead is cheaper." },
           { q: "What is the difference between the Half Moon and Full Moon parties?", a: "The Half Moon Festival is a ticketed event in the forest at Ban Tai, two weeks either side of the full moon. The Full Moon Party is on Haad Rin beach on the full moon night." },
           { q: "Is there an age limit?", a: "The organiser admits only people aged 20 or older unless accompanied by an adult, and asks for photo ID at check-in." },
         ]}

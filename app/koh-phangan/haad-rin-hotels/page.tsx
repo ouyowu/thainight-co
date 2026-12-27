@@ -19,7 +19,7 @@ export default function HaadRinHotelsPage() {
       path="/koh-phangan/haad-rin-hotels/"
       title="Where to Stay for the Full Moon Party: Five Haad Rin Hotels by Distance to the Sand"
       opening="Staying in Haad Rin means walking home from the Full Moon Party, and the choice is between sleeping on the party beach and sleeping a few minutes from it. Tommy Resort and Phangan Bayshore are on Haad Rin beach itself, and Tommy says it hosts a sound stage every full moon. Sunrise Resort says it is within 50 metres of the beach, and that its beach restaurant becomes a club on party night. Cocohut is on Leela Beach, five minutes’ walk away, and describes itself as peaceful and secluded. Palita Lodge is on Haad Rin beach, 1 km from the pier."
-      lead="None of the five states a minimum number of nights for full moon dates on its own site. That does not mean there is none: ask when you book."
+      lead="Book the nights before the bed: Cocohut’s own site sets a full moon minimum of 5 nights in high season and 3 in low season, with no check-in or check-out on the party date or the day either side. The other four print no rule that we found, so ask."
     >
       <GuidePhoto {...photos.haadRinAerial} />
 
@@ -29,10 +29,10 @@ export default function HaadRinHotelsPage() {
           headers={["Hotel", "Where it says it is", "On party night", "Pool", "Getting from the pier", "How current its site looks"]}
           rows={[
             ["Tommy Resort", "“Nestled on the iconic Haad Rin beach”; a short walk from Haad Rin pier", "“we host the best Sound Stage on the beach every Full Moon party”", "Large outdoor salt-water pool with a children’s section", "Pick-up and drop-off at both Thong Sala and Haad Rin piers", "Footer dated 2026"],
-            ["Sunrise Resort", "“within 50 metres from Haad Rin”", "Its beach restaurant “turns into the lively club/bar during the night of the Full Moon Party”", "Beachfront swimming pool", "5 minutes’ drive to Haad Rin pier, 30 to Thong Sala; a chargeable shuttle on request", "Undated; mentions a 2017 renovation"],
-            ["Phangan Bayshore Resort", "141 Moo 6, Haad Rin; calls Haad Rin beach its home", "Not stated", "“expansive swimming pool”", "Not stated", "Footer dated 2025"],
-            ["Palita Lodge", "“on Haad Rin Beach, 1 km from Haad Rin Pier”", "Not stated", "Swimming pool; rooms with private balconies", "5 minutes by car from Haad Rin pier; it lists paid transfers from both piers", "Footer dated 2014"],
-            ["Cocohut Beach Resort", "“located on Leela Beach … just 5 minutes’ walk from Haad Rin Beach”", "Not stated; it describes a “peaceful, secluded setting”", "Two bars, by the pool and the beach", "Free pick-up from Haad Rin pier; a shuttle for every boat arrival", "Undated"],
+            ["Sunrise Resort", "“within 50 metres from Haad Rin”", "Its beach restaurant “turns into the lively club/bar during the night of the Full Moon Party”", "Beachfront swimming pool", "5 minutes’ drive to Haad Rin pier, 30 to Thong Sala; a chargeable shuttle on request", "Footer dated 2026; mentions a 2017 renovation"],
+            ["Phangan Bayshore Resort", "141 Moo 6, Haad Rin; a beachfront resort with its bistro on Haad Rin beach", "Not stated", "“expansive swimming pool”", "Not stated", "Footer dated 2025"],
+            ["Palita Lodge", "“on Haad Rin Beach, 1 km from Haad Rin Pier”", "Not stated", "Swimming pool; rooms with private balconies", "5 minutes by car from Haad Rin pier; it lists paid transfers from both piers", "Footer dated 2014, but it carries a notice about pool works in April and May 2025"],
+            ["Cocohut Beach Resort", "“located on Leela Beach … just 5 minutes’ walk from Haad Rin Beach”", "Not stated; it describes a “peaceful, secluded setting”", "Two bars, by the pool and the beach", "Free pick-up from Haad Rin pier; a shuttle for every boat arrival", "Footer dated 2026"],
           ]}
         />
       </Section>
@@ -40,9 +40,10 @@ export default function HaadRinHotelsPage() {
       <Section title="How to choose">
         <Bullets>
           <li><strong>You want to be in it:</strong> Tommy Resort or Sunrise Resort. Both say, in their own words, that part of the party happens on their frontage. Do not expect to sleep before it ends.</li>
+          <li><strong>You only want one or two nights:</strong> not Cocohut at full moon, given its 5-night and 3-night minimums.</li>
           <li><strong>You want to walk to it and walk away from it:</strong> Cocohut, on the next beach. It is the only one of the five that uses the word secluded.</li>
           <li><strong>You are arriving with luggage at Thong Sala:</strong> Tommy Resort says it collects from both piers. Sunrise will arrange a shuttle for a charge. Cocohut’s free pick-up is from Haad Rin pier, not Thong Sala.</li>
-          <li><strong>You want the most recent information:</strong> Tommy Resort’s site is the only one dated this year. Palita Lodge’s is from 2014, so treat its transfer prices (100 THB a person from Haad Rin pier, 500 THB for one or two people from Thong Sala) as history until the hotel confirms them.</li>
+          <li><strong>You want the most recent information:</strong> Tommy, Sunrise and Cocohut have sites dated this year. Palita Lodge’s footer says 2014, though it was edited in 2025, so treat its transfer prices (100 THB a person from Haad Rin pier, 500 THB for one or two people from Thong Sala) as old until the hotel confirms them.</li>
         </Bullets>
       </Section>
 
@@ -50,7 +51,7 @@ export default function HaadRinHotelsPage() {
         <p>
           Scheduled ferries from Koh Samui and the mainland land at Thong Sala, which Sunrise Resort
           puts 30 minutes’ drive from Haad Rin. Haad Rin has its own pier, which Sunrise and Palita put five
-          minutes’ drive away; Palita’s old page describes a boat to it from Bangrak on Samui. Which boats run when is on{" "}
+          minutes’ drive away. Haad Rin Queen runs a boat between it and Bo Phut on Samui, and Tommy Resort recommends the direct boat to its guests. Which boats run when is on{" "}
           <A href="/koh-phangan/full-moon-party-ferries/">the ferries page</A>.
         </p>
         <p className="mt-3">
@@ -71,7 +72,7 @@ export default function HaadRinHotelsPage() {
       <Section title="What we left out, and why">
         <Bullets>
           <li>Room prices. We did not check them.</li>
-          <li>Minimum-stay rules. No hotel here prints one on its own site, and we do not repeat what booking sites say.</li>
+          <li>Minimum-stay rules for the other four. We found none on their own sites, and we do not repeat what booking sites say.</li>
           <li>Other Haad Rin hotels. Several sites would not open; these five are here because theirs did.</li>
         </Bullets>
       </Section>
@@ -87,11 +88,11 @@ export default function HaadRinHotelsPage() {
       <Sources
         checked="27 December 2026"
         items={[
-          { href: "https://tommyresort.net/", label: "Tommy Resort (home, about and services pages)", note: "“Nestled on the iconic Haad Rin beach, Tommy Resort has been welcoming travelers from around the world for over four decades.”; “we host the best Sound Stage on the beach every Full Moon party”; “pickup and drop-off services at both Thongsala and Haad Rin piers”; “Swimming Pool (100% Salt Pool)”." },
-          { href: "https://www.sunrisephangan.com/", label: "Sunrise Resort (home, facilities and contact pages)", note: "“within 50 metres from Haad Rin”; “a 5-minute drive to Haad rin pier and a 30 minutes drive to Thong Sala pier”; the restaurant “which turns into the lively club/bar during the night of the Full Moon Party”; “A chargeable shuttle service can be arranged upon request.”" },
-          { href: "https://www.phanganbayshore.com/", label: "Phangan Bayshore Resort", note: "“Resort Address: 141 Moo 6, Haad Rin, Baan Tai, Koh Phangan”; “Haad Rin Beach, home to the iconic Phangan Bayshore Resort”; the pool." },
-          { href: "https://www.palitalodge.com/", label: "Palita Lodge (home and how-to-get-there pages; footer 2014)", note: "“Palita Lodge is located on Haad Rin Beach, 1 km from Haad Rin Pier, only 5 minutes from Haad Rin Pier by car.”; the pool and balconies; the transfer prices." },
-          { href: "https://www.cocohutkohphangan.com/", label: "Cocohut Beach Resort (home, location and offers pages)", note: "“located on Leela Beach, Koh Phangan, offers a private beach, comfortable rooms, and a peaceful, secluded setting, just 5 minutes’ walk from Haad Rin Beach”; “a free pick-up from Haad Rin Pier”; “The rate may not be used on the full moon party date.”" },
+          { href: "https://tommyresort.net/", label: "Tommy Resort (home, about and services pages)", note: "“Nestled on the iconic Haad Rin beach”; “we host the best Sound Stage on the beach every Full Moon party”; “pickup and drop-off services at both Thongsala and Haad Rin piers”; “Swimming Pool (100% Salt Pool)”." },
+          { href: "https://www.sunrisephangan.com/", label: "Sunrise Resort (home, facilities and contact pages)", note: "“within 50 metres from Haad Rin”; “a 5-minute drive to Haad rin pier”; the restaurant “which turns into the lively club/bar during the night of the Full Moon Party”; “A chargeable shuttle service can be arranged upon request.”" },
+          { href: "https://www.phanganbayshore.com/", label: "Phangan Bayshore Resort", note: "“Resort Address: 141 Moo 6, Haad Rin, Baan Tai, Koh Phangan”; “the beauty of Haad Rin beach with the bistro right at the very heart”; the pool." },
+          { href: "https://www.palitalodge.com/", label: "Palita Lodge (home and how-to-get-there pages)", note: "“located on Haad Rin Beach, 1 km from Haad Rin Pier”; 5 minutes by car; the pool and balconies; the transfer prices." },
+          { href: "https://www.cocohutkohphangan.com/", label: "Cocohut Beach Resort (home, location and offers pages)", note: "“just 5 minutes’ walk from Haad Rin Beach”; “a free pick-up from Haad Rin Pier”; the FAQ answer on full moon stays: “High Season minimum 5 nights and Low Season minimum 3 nights”; “The rate may not be used on the full moon party date.”" },
           { href: "https://www.haadrinqueen.com/", label: "Haad Rin Queen", note: "The Koh Samui to Koh Phangan boat and its piers." },
         ]}
       >
@@ -106,7 +107,7 @@ export default function HaadRinHotelsPage() {
         items={[
           { q: "Which hotels are on the Full Moon Party beach?", a: "Tommy Resort and Phangan Bayshore Resort place themselves on Haad Rin beach, and Palita Lodge says the same. Sunrise Resort says it is within 50 metres of it." },
           { q: "Where can I stay near the party but away from the noise?", a: "Of these five, Cocohut Beach Resort on Leela Beach is the one that describes itself as peaceful and secluded, five minutes’ walk from Haad Rin beach. We have not slept there." },
-          { q: "Do Haad Rin hotels require a minimum stay at full moon?", a: "None of the five states one on its own website. Ask the hotel directly before booking party dates." },
+          { q: "Do Haad Rin hotels require a minimum stay at full moon?", a: "Cocohut Beach Resort does: 5 nights in high season, 3 in low season, with no arrivals or departures on the full moon date or the day before and after. The other four state none that we found on their own sites, so ask before booking party dates." },
           { q: "How do I get from the ferry to Haad Rin?", a: "Ferries land at Thong Sala, about 30 minutes’ drive away. Tommy Resort collects from both piers; otherwise take a shared taxi and agree the fare first." },
         ]}
       />

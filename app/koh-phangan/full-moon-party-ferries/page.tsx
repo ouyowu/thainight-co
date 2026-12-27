@@ -18,7 +18,7 @@ export default function FullMoonPartyFerriesPage() {
     <PageShell
       path="/koh-phangan/full-moon-party-ferries/"
       title="Getting to the Full Moon Party: Ferries to Koh Phangan and On to Haad Rin"
-      opening="Koh Phangan has no airport, so every route ends on a boat to Thong Sala pier, and the party is at Haad Rin, a 20 to 30 minute drive beyond it. From Koh Samui, Lomprayah lists ten crossings a day from Bangrak, 30 minutes, 350 THB on most sailings. From the mainland at Donsak its boats cost 550 THB and the Raja car ferry 270 THB. The catch is the way back: Lomprayah’s booking search showed us no boat to Samui after 18:30."
+      opening="Koh Phangan has no airport, so every route ends on a boat. The big ferries land at Thong Sala pier, and the party is at Haad Rin, a 20 to 30 minute drive beyond it; smaller boats from Samui go straight to Haad Rin’s own pier. From Koh Samui to Thong Sala, Lomprayah lists ten crossings a day from Bangrak, 30 minutes, 350 THB on most sailings. From the mainland at Donsak its boats cost 550 THB and the Raja car ferry 270 THB. The catch is the way back: Lomprayah’s booking search showed us no boat to Samui after 18:30."
       lead="So do not count on a scheduled ferry back to Samui the same night. Either sleep on Koh Phangan or buy a party-night speedboat, and book the ferry out early, because the boats fill up on the days after the party."
     >
       <GuidePhoto {...photos.longtailSamuiPhangan} />
@@ -50,7 +50,7 @@ export default function FullMoonPartyFerriesPage() {
         </p>
         <Bullets>
           <li>Seatran’s booking menu lists a “Full Moon Party (Koh Phangan Speed Boat Round Trip)” product, with no times or prices in the page text.</li>
-          <li>Haad Rin Queen runs between a pier in Bo Phut on Samui and one in Ban Tai on Koh Phangan. Its times and fares appear only after you search a date; its office answers from 08:00 to 18:00.</li>
+          <li>Haad Rin Queen runs between Bo Phut on Samui and Haad Rin’s own pier, the short way to the party. Its schedule search returned no sailings for any date we tried, including 22 January 2027, so get times and fares from the office (077-375-113, open 08:00 to 18:00).</li>
           <li>For comparison, the Half Moon Festival sells its own Samui boat: out at 22:00, last van to the pier at 04:00. See <A href="/koh-phangan/half-moon-festival/">the Half Moon page</A>.</li>
         </Bullets>
         <p className="mt-3">
@@ -69,11 +69,12 @@ export default function FullMoonPartyFerriesPage() {
             ["Surat Thani Airport", "Lomprayah, bus and boat", "09:30, 12:30", "The 09:30 arrives 12:45", "950 THB"],
             ["Surat Thani railway station", "Lomprayah, bus and boat", "09:30", "—", "850 THB"],
             ["Chumphon railway station", "Lomprayah, bus and boat", "06:00, 12:00", "10:30, 16:45", "1,250 THB"],
-            ["Bangkok, Khao San", "Lomprayah, overnight bus and boat", "06:00, 21:30, 22:00", "The 21:30 arrives 10:30 next morning", "1,150 to 1,350 THB"],
+            ["Bangkok, Khao San", "Lomprayah, bus and boat", "06:00, 21:30, 22:00", "16:45 the same day; the two night buses 10:30 next morning", "1,150 to 1,350 THB"],
           ]}
         />
         <Bullets>
           <li>Lomprayah’s rows are what its booking search returned for travel on 21 January 2027, pier to pier. Tickets that include a hotel transfer on Koh Phangan cost more. Its printed timetable is still the 2026 edition.</li>
+          <li>Lomprayah moved its Pralarn Pier boats to Bangrak from 5 November to 5 December 2026. The pier on your ticket is the one to trust.</li>
           <li>Raja Ferry’s schedule page says, in Thai, that it lays on extra sailings when many vehicles are waiting to cross. It does not publish when.</li>
           <li>The overnight bus from Bangkok lands you on the island the morning of the party with no bed. If you take it, book a room for that day as well as that night.</li>
         </Bullets>
@@ -81,6 +82,7 @@ export default function FullMoonPartyFerriesPage() {
 
       <Section title="Thong Sala to Haad Rin">
         <Bullets>
+          <li><strong>Skipping the drive.</strong> Tommy Resort recommends that its own guests coming from Samui Airport take a boat directly to Haad Rin pier, about 30 minutes, rather than land at Thong Sala.</li>
           <li><strong>Distance.</strong> Tommy Resort, on Haad Rin beach, gives about 11 km and “around 20–30 minutes” by road. Sunrise Resort says a 30 minute drive.</li>
           <li><strong>What runs.</strong> Seatran says shared taxis (songthaews), motorbike rentals and private transfers wait at Thong Sala pier.</li>
           <li><strong>Fares.</strong> We found no official songthaew fare. Agree the price per person before you get in.</li>
@@ -123,13 +125,14 @@ export default function FullMoonPartyFerriesPage() {
         checked="27 December 2026"
         items={[
           { href: "https://www.lomprayah.com/time-table", label: "Lomprayah: timetable and booking search", note: "Departure times and adult one-way fares returned by the site’s booking search for 21 and 23 January 2027; the printed timetable is headed “TIME TABLE LOMPRAYAH 2026”." },
+          { href: "https://lomprayah.com/news/temporary-pier-change-th?lang=en", label: "Lomprayah: temporary pier change (5 November 2026)", note: "Pralarn Pier departures moved to Bangrak from 5 November to 5 December 2026." },
           { href: "https://www.seatrandiscovery.com/how-to-get-from-koh-samui-to-koh-phangan-seatran-discovery", label: "Seatran Discovery: Koh Samui to Koh Phangan (28 October 2026)", note: "“takes only around 30 to 45 minutes”; “just a 10-minute drive from Samui International Airport”; songthaews at Thong Sala; advance booking around Full Moon." },
-          { href: "https://www.seatrandiscovery.com/how-to-get-from-koh-phangan-to-koh-samui-seatran-discovery", label: "Seatran Discovery: Koh Phangan to Koh Samui (8 November 2026)", note: "“Ferries fill up quickly, especially on the days immediately following the Full Moon Party.”; arrive 30 to 45 minutes early." },
+          { href: "https://www.seatrandiscovery.com/how-to-get-from-koh-phangan-to-koh-samui-seatran-discovery", label: "Seatran Discovery: Koh Phangan to Koh Samui (8 November 2026)", note: "“Ferries fill up quickly”, especially just after the party; arrive 30 to 45 minutes early." },
           { href: "https://songserm.com/discover/787/koh-samui-to-koh-phangan-ferry-with-songserm-timetable-boat-types-and-departure-piers", label: "Songserm: Koh Samui to Koh Phangan (9 December 2026)", note: "“The sample timetable for early December 2026 lists six departures”; the piers and crossing times." },
           { href: "https://www.rajaferryport.com/sailing-schedule?route=sailing-schedule-donsak-koh-phangan", label: "Raja Ferry: Donsak to Koh Phangan schedule and fare pages", note: "The five sailings; about 2 hours 30 minutes; adult 270.00 and child 135.00 baht; extra sailings when many vehicles are waiting (Thai text)." },
-          { href: "https://www.haadrinqueen.com/", label: "Haad Rin Queen", note: "Pier addresses in Ban Tai and Bo Phut; office hours “08:00 AM - 06:00 PM”." },
-          { href: "https://tommyresort.net/full-moon-festival", label: "Tommy Resort: Full Moon guide", note: "“approximately 11 km and normally takes around 20–30 minutes”; a “2026 SCHEDULE” ending 31 December 2026." },
-          { href: "https://www.sunrisephangan.com/", label: "Sunrise Resort", note: "“a 5-minute drive to Haad rin pier and a 30 minutes drive to Thong Sala pier”." },
+          { href: "https://www.haadrinqueen.com/", label: "Haad Rin Queen", note: "Its Koh Phangan pier, which its map link names Haad Rin Pier, and its Samui pier in Bo Phut; office hours; a schedule search that returned no sailings." },
+          { href: "https://tommyresort.net/full-moon-festival", label: "Tommy Resort: Full Moon guide", note: "“approximately 11 km and normally takes around 20–30 minutes”; the direct boat to Haad Rin pier; a “2026 SCHEDULE” ending 31 December 2026." },
+          { href: "https://www.sunrisephangan.com/", label: "Sunrise Resort", note: "“a 30 minutes drive to Thong Sala pier”." },
           { href: "https://jungle-experience.com/about/", label: "Jungle Experience: about and tickets", note: "“takes place 1 day before the Full Moon Party”; a ticket on sale for “21st january”." },
           { href: "https://www.halfmoonfestival.com/ticketing-faq", label: "Half Moon Festival: FAQ and 2027 dates", note: "“Held 2 weeks before, and 2 weeks after the famous Full Moon Party.”" },
           { href: "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security", label: "UK government travel advice: Thailand (updated 22 December 2026)", note: "“By law, you must wear a helmet when riding a motorcycle.”; do not hand over your passport as a guarantee." },
@@ -143,7 +146,7 @@ export default function FullMoonPartyFerriesPage() {
 
       <FaqList
         items={[
-          { q: "How do you get to the Full Moon Party from Koh Samui?", a: "Take a ferry or speedboat from Bangrak to Thong Sala on Koh Phangan, about 30 minutes and 350 THB on most Lomprayah sailings, then a shared taxi to Haad Rin, about 20 to 30 minutes by road." },
+          { q: "How do you get to the Full Moon Party from Koh Samui?", a: "Take a ferry from Bangrak to Thong Sala on Koh Phangan, about 30 minutes and 350 THB on most Lomprayah sailings, then a shared taxi to Haad Rin, about 20 to 30 minutes by road. Haad Rin Queen sails direct to Haad Rin pier; ask it for times." },
           { q: "Can I go back to Koh Samui the same night?", a: "Do not count on a scheduled ferry: Lomprayah’s booking search showed us no boat to Samui after 18:30 on the date we checked. You need a party-night speedboat, whose times the operators do not print, or a room on Koh Phangan. Confirm the last boat for your date." },
           { q: "What is the cheapest way from the mainland?", a: "The Raja car ferry from Donsak to Thong Sala, 270 THB for an adult and about 2 hours 30 minutes. Lomprayah’s boat on the same route is 550 THB and faster." },
           { q: "When is the Full Moon Party in January 2027?", a: "No official date list was published where we looked. Organisers of two other parties imply about 22 January 2027; confirm with your hotel." },

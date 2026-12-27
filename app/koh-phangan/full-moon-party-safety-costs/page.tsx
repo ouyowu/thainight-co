@@ -27,9 +27,9 @@ export default function FullMoonPartySafetyCostsPage() {
           caption="Government travel advice that names full moon parties"
           headers={["Risk", "United Kingdom (updated 22 December 2026)", "Canada (updated 9 December 2026)"]}
           rows={[
-            ["Assault", "“Attacks are most common during full moon parties or similar events, and near bars late at night.”", "“Robberies and assaults (including sexual assaults) can occur during these events.”"],
+            ["Assault", "Attacks “are most common during full moon parties or similar events”, and near bars late at night", "“Robberies and assaults (including sexual assaults) can occur during these events.”"],
             ["Drinks", "Drink spiking “does happen in tourist areas around Thailand, with male and female victims”; drinks in bars “are often stronger than those in the UK”", "“Never leave food or drinks unattended or in the care of strangers.”"],
-            ["Methanol", "“There have been deaths and cases of serious illness caused by alcoholic drinks containing methanol in Thailand.”", "—"],
+            ["Methanol", "“Even small amounts of methanol can kill.” It reports deaths in Thailand", "—"],
             ["Passport", "Do not hand it over as a guarantee to a motorcycle or jet-ski rental business", "“Passport thefts and losses are common.”"],
             ["Getting home", "“Pre-arrange your transport home so you do not have to accept lifts in unlicensed vehicles.”", "—"],
             ["Drugs", "Possessing small quantities “can lead to heavy fines or imprisonment”", "—"],
@@ -37,8 +37,10 @@ export default function FullMoonPartySafetyCostsPage() {
           ]}
         />
         <p className="mt-3">
-          Canada’s overall level for Thailand is “Exercise a high degree of caution”. The Australian
-          and US advisories would not open for us, so they are not quoted here.
+          Canada’s overall level for Thailand is “Exercise a high degree of caution”, and Australia’s is
+          the same. Australia’s page, updated 4 December 2026, does not name full moon parties, but it
+          warns of drink spiking and methanol and says to stay with people you trust at bars and in
+          taxis. The US advisory would not open for us.
         </p>
       </Section>
 
@@ -57,7 +59,7 @@ export default function FullMoonPartySafetyCostsPage() {
         <Bullets>
           <li><strong>Hospital:</strong> Phangan International Hospital, part of the Bangkok Hospital group, at 1/17 Moo 1 Baan Tai. It states “Open 24 hours” and gives the number 077-429-559. Haad Rin hotels give their addresses in the same subdistrict, Baan Tai.</li>
           <li><strong>Police on the night:</strong> in May 2023 Bangkok Post reported police, immigration officers and local officials deployed at the beach from about 8 pm for a party of about 20,000 people.</li>
-          <li><strong>A place to lie down:</strong> in 2014 The Nation reported a guarded sleep area set up on the beach for partygoers. We could not confirm it still exists.</li>
+          <li><strong>A place to lie down:</strong> in 2014 The Nation reported a sleep area set up on the beach for partygoers. We could not confirm it still exists.</li>
         </Bullets>
         <p className="mt-3">General emergency numbers and insurance notes are on <A href="/safety/">the safety page</A>.</p>
       </Section>
@@ -71,7 +73,7 @@ export default function FullMoonPartySafetyCostsPage() {
             ["Ferry, Donsak to Koh Phangan", "270 THB by car ferry; 550 THB by Lomprayah", "Raja Ferry and Lomprayah"],
             ["Entry fee at Haad Rin", "100 THB in 2014; no current official figure", "Bangkok Post, October 2014"],
             ["Jungle Experience, the night before", "1,000 THB online, 1,200 THB at the gate, one drink included", "Organiser’s page for its November 2026 event"],
-            ["Half Moon Festival night party", "2,700 THB with 4 drinks", "Organiser’s ticket page"],
+            ["Half Moon Festival night party", "3,500 THB with 4 drinks; cheaper two weeks ahead, the organiser says", "Organiser’s ticket page"],
             ["Shared taxi, Thong Sala to Haad Rin", "No official fare", "—"],
           ]}
         />
@@ -94,19 +96,20 @@ export default function FullMoonPartySafetyCostsPage() {
         checked="27 December 2026"
         items={[
           { href: "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security", label: "UK government travel advice: Thailand, safety and security (updated 22 December 2026)", note: "Every UK quotation in the table; the helmet law." },
-          { href: "https://travel.gc.ca/destinations/thailand", label: "Government of Canada travel advice: Thailand (updated 9 December 2026)", note: "“Be careful at night in entertainment areas throughout the country, including in Koh Pha Ngan and Koh Tao, particularly during full moon parties”; the other Canadian quotations." },
+          { href: "https://travel.gc.ca/destinations/thailand", label: "Government of Canada travel advice: Thailand (updated 9 December 2026)", note: "“Be careful at night in entertainment areas”, naming Koh Pha Ngan and full moon parties; the other Canadian quotations." },
+          { href: "https://www.smartraveller.gov.au/destinations/asia/thailand", label: "Australian government travel advice: Thailand (updated 4 December 2026)", note: "The overall level; “Don't leave food or drinks unattended.”; the methanol warning." },
           { href: "https://www.bangkokhospital.com/en/samui/branch/phangan-international-hospital", label: "Bangkok Hospital Samui: Phangan International Hospital", note: "“1/17 Moo 1 Baan Tai, Koh Phangan”; “Open 24 hours”; the telephone number." },
           { href: "https://www.bangkokpost.com/thailand/general/2564109/full-moon-party-draws-20-000-tourists-to-koh-phangan", label: "Bangkok Post (5 May 2023)", note: "About 20,000 people; officers deployed at Rin Beach around 8 pm." },
           { href: "https://www.bangkokpost.com/thailand/special-reports/437180/on-koh-phangan-the-party-continues", label: "Bangkok Post (12 October 2014)", note: "A 100-baht entry fee and what it paid for." },
-          { href: "https://www.nationthailand.com/thai-destination/30242879", label: "The Nation (9 September 2014)", note: "“A sleep area has also been set up on the beach to provide a safe resting spot for partygoers.”" },
+          { href: "https://www.nationthailand.com/thai-destination/30242879", label: "The Nation (9 September 2014)", note: "“A sleep area has also been set up on the beach”." },
           { href: "https://www.lomprayah.com/time-table", label: "Lomprayah: booking search", note: "Adult one-way fares for 21 January 2027." },
           { href: "https://www.rajaferryport.com/fare?route=donsak-koh-phangan", label: "Raja Ferry: fares, Donsak to Koh Phangan", note: "Adult 270.00 baht." },
           { href: "https://jungle-experience.com/jungle-experience-festival-23rd-november-2026/", label: "Jungle Experience: 23 November 2026 event", note: "Ticket prices; “Please leave bank cards and unnecessary valuables securely locked at your accommodation.”" },
-          { href: "https://www.halfmoonfestival.com/halfmoon-festival-ticketdetails", label: "Half Moon Festival: ticket details", note: "“Entrance Price: 2700฿”." },
+          { href: "https://www.halfmoonfestival.com/halfmoon-festival-ticketdetails", label: "Half Moon Festival: ticket details", note: "“Entrance Price: 3500฿” for the night party." },
         ]}
       >
         <p>
-          The plan in the second section is our reading of the two advisories, not their wording. The
+          The plan in the second section is our reading of the advisories, not their wording. The
           photo is from March 2015.
         </p>
       </Sources>
