@@ -151,6 +151,7 @@ export default function ChiangMaiFirstNightPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/airport-late-arrival/", label: "Landing at Chiang Mai airport late" },
           { href: "/chiang-mai/night-markets/", label: "All Chiang Mai night markets" },
           { href: "/chiang-mai/first-timer/", label: "Chiang Mai first-timer guide" },
           { href: "/chiang-mai/where-to-stay/", label: "Where to stay" },
