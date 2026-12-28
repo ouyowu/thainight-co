@@ -99,6 +99,7 @@ export default function RooftopBarsPage() {
           { href: "/bangkok/areas/soi-11/", label: "Soi 11" },
           { href: "/bangkok/areas/rca-thonglor/", label: "Thonglor" },
           { href: "/bangkok/prices/", label: "Bangkok prices" },
+          { href: "/bangkok/live-jazz-bars/", label: "Live jazz bars by night of the week" },
         ]}
       />
 

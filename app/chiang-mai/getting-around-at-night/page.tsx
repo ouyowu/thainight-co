@@ -113,6 +113,7 @@ export default function ChiangMaiNightTransportPage() {
           { href: "/chiang-mai/where-to-stay/", label: "Where to stay for nightlife" },
           { href: "/chiang-mai/airport-late-arrival/", label: "Late arrival at the airport" },
           { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Night train from Bangkok" },
+          { href: "/chiang-mai/songkran-2027/", label: "Songkran in Chiang Mai 2027" },
         ]}
       />
     </PageShell>

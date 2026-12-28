@@ -111,6 +111,7 @@ export default function TouristEsimPage() {
           { href: "/bangkok/airport/", label: "Bangkok airport" },
           { href: "/phuket/getting-around/", label: "Getting around Phuket" },
           { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days 2026" },
+          { href: "/thailand/emergency-numbers-at-night/", label: "Emergency numbers: who to call at night" },
         ]}
       />
     </PageShell>

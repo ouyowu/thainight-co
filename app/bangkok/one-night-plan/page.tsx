@@ -76,6 +76,8 @@ export default function OneNightPlanPage() {
           { href: "/bangkok/first-timer/", label: "First-timer guide" },
           { href: "/prices/", label: "Prices" },
           { href: "/scams/", label: "Scams" },
+          { href: "/bangkok/live-jazz-bars/", label: "Live jazz bars by night of the week" },
+          { href: "/bangkok/luggage-storage-last-night/", label: "Luggage storage for your last night" },
         ]}
       />
 

@@ -108,6 +108,7 @@ export default function BangkokBarTypesPage() {
           { href: "/bangkok/prices/", label: "Bangkok prices" },
           { href: "/bangkok/one-night-plan/", label: "One night in Bangkok" },
           { href: "/bangkok/rooftop-bars/", label: "Rooftop bars" },
+          { href: "/bangkok/live-jazz-bars/", label: "Live jazz bars by night of the week" },
         ]}
       />
     </PageShell>

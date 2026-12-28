@@ -117,6 +117,7 @@ export default function RiverBoatsLastBoatPage() {
           { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },
           { href: "/bangkok/iconsiam-evening/", label: "ICONSIAM in the evening" },
           { href: "/bangkok/taxi-fare/", label: "Taxi fares" },
+          { href: "/bangkok/khao-san-getting-home/", label: "Khao San Road: getting home at night" },
         ]}
       />
     </PageShell>

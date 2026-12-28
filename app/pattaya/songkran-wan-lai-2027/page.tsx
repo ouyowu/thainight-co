@@ -128,6 +128,7 @@ export default function WanLaiPage() {
           { href: "/pattaya/baht-bus/", label: "Baht buses" },
           { href: "/pattaya/areas/walking-street/", label: "Walking Street" },
           { href: "/thailand/alcohol-ban-days-2027/", label: "Alcohol-ban days 2027" },
+          { href: "/chiang-mai/songkran-2027/", label: "Songkran in Chiang Mai 2027" },
         ]}
       />
     </PageShell>

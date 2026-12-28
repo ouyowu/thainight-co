@@ -119,6 +119,7 @@ export default function LastTrainPage() {
           { href: "/bangkok/new-years-eve/", label: "New Year’s Eve late trains" },
           { href: "/bangkok/hotels-nana-asok/", label: "Sukhumvit hotels for nightlife" },
           { href: "/scams/", label: "Scams" },
+          { href: "/bangkok/motorbike-taxi-at-night/", label: "Motorbike taxis at night" },
         ]}
       />
     </PageShell>

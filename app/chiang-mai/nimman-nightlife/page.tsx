@@ -61,6 +61,7 @@ export default function NimmanPage() {
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
           { href: "/chiang-mai/old-city-nightlife/", label: "Old City bars" },
           { href: "/chiang-mai/night-markets/", label: "Night markets" },
+          { href: "/chiang-mai/songkran-2027/", label: "Songkran in Chiang Mai 2027" },
         ]}
       />
 

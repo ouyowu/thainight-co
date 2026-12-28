@@ -129,6 +129,7 @@ export default function ScooterLawPage() {
           { href: "/chiang-mai/getting-around-at-night/", label: "Getting around Chiang Mai at night" },
           { href: "/bangkok/last-train-getting-back/", label: "Bangkok: last trains" },
           { href: "/thailand/bar-closing-times/", label: "What time bars close" },
+          { href: "/bangkok/motorbike-taxi-at-night/", label: "Motorbike taxis at night" },
         ]}
       />
     </PageShell>
