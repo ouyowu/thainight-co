@@ -129,6 +129,7 @@ export default function BangkokAirportPage() {
 
       <Related
         links={[
+          { href: "/bangkok/airport-after-midnight/", label: "Landing after midnight" },
           { href: "/bangkok/getting-around/", label: "Getting around" },
           { href: "/bangkok/airport-to-sukhumvit-taxi-price/", label: "BKK to Sukhumvit price" },
           { href: "/bangkok/don-mueang-to-sukhumvit-taxi-price/", label: "DMK to Sukhumvit price" },

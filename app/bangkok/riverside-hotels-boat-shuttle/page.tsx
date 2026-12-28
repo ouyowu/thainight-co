@@ -158,6 +158,7 @@ export default function RiversideHotelsBoatShuttlePage() {
 
       <Related
         links={[
+          { href: "/bangkok/river-boats-last-boat/", label: "Last public river boat" },
           { href: "/bangkok/where-to-stay/", label: "Where to stay in Bangkok" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },
           { href: "/bangkok/last-train-getting-back/", label: "Last train and getting back" },

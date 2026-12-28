@@ -137,6 +137,7 @@ export default function CarryPassportPage() {
 
       <Related
         links={[
+          { href: "/thailand/vaping-law-tourists/", label: "Vaping law for tourists" },
           { href: "/safety/", label: "Nightlife safety" },
           { href: "/scams/", label: "Scams" },
           { href: "/bangkok/faq/", label: "Bangkok FAQ" },

@@ -27,7 +27,7 @@ export default function AlcoholBanDays2027Page() {
             ["Visakha Bucha", "Thursday 20 May", "Bank of Thailand 2027 calendar"],
             ["Asalha Bucha", "Sunday 18 July", "Bank of Thailand 2027 calendar"],
             ["Start of Buddhist Lent (Khao Phansa)", "Monday 19 July", "Always the day after Asalha Bucha; the calendar does not name it"],
-            ["End of Buddhist Lent (Ok Phansa)", "October, date not confirmed", "Not a bank holiday, so not on the calendar"],
+            ["End of Buddhist Lent (Ok Phansa)", "Friday 15 October, by the Thai lunar calendar", "Not a bank holiday, so not on the bank calendar; no official notice yet"],
           ]}
         />
         <Bullets>
@@ -87,19 +87,20 @@ export default function AlcoholBanDays2027Page() {
       <Sources
         checked="28 December 2026"
         items={[
+          { href: "https://mondeedee.com/buddhist-calendar/2570/", label: "Thai lunar calendar for 2027 (in Thai)", note: "End of Buddhist Lent on Friday 15 October 2027. Read on 28 December 2026." },
           { href: "https://www.bot.or.th/en/financial-institutions-holiday.html", label: "Bank of Thailand: Financial Institutions Holiday", note: "The page opens on 2026; use the arrow for 2027. The Buddhist dates above are in brackets beside the substitute holidays." },
           { href: "https://www.nationthailand.com/news/policy/40073217", label: "The Nation, 7 November 2026: five exemptions on Buddhist holidays", note: "The five ban days and the five kinds of exempt venue." },
         ]}
       >
         <p>
-          Not confirmed: the October 2027 date for the end of Lent, any 2027 election dates, and which tourist
+          Not confirmed: an official notice for the end of Lent, which the Thai lunar calendar puts on Friday 15 October 2027, any 2027 election dates, and which tourist
           areas or events are on the ministers’ lists.
         </p>
       </Sources>
 
       <FaqList
         items={[
-          { q: "When are the alcohol-free days in Thailand in 2027?", a: "Makha Bucha on 21 February, Visakha Bucha on 20 May, Asalha Bucha on 18 July and the start of Buddhist Lent on 19 July. The end of Lent falls in October; we have not found an official 2027 date for it yet." },
+          { q: "When are the alcohol-free days in Thailand in 2027?", a: "Makha Bucha on 21 February, Visakha Bucha on 20 May, Asalha Bucha on 18 July and the start of Buddhist Lent on 19 July. The end of Lent is Friday 15 October by the Thai lunar calendar; we have not found an official notice for it yet." },
           { q: "Can I buy beer at 7-Eleven on Makha Bucha 2027?", a: "No. Shops are not among the exempt places. Buy it before midnight on Saturday 20 February, inside normal sale hours." },
           { q: "Are bars open on Buddhist holidays in Thailand?", a: "Licensed entertainment venues and licensed hotels are allowed to sell. Some still choose to close, so ask the venue." },
           { q: "Is alcohol banned during Songkran 2027?", a: "Songkran is not one of the five Buddhist ban days. Local rules for particular streets or events can still apply." },
