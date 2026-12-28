@@ -1,7 +1,9 @@
 import { Suspense } from "react";
 import { GuideMedia } from "@/components/demo/GuideMedia";
-import { HomeInteractive } from "@/components/site/HomeInteractive";
+import { HomeCities, HomeLatest, HomeProducts } from "@/components/site/HomeSections";
+import { HomeFilter, HomeInteractive } from "@/components/site/HomeInteractive";
 import { demoGuides } from "@/lib/demo-guides";
+import { HERO_PHOTO, homeGuides } from "@/lib/home-guides";
 import {
   bangkokAreas,
   bangkokGuides,
@@ -16,7 +18,8 @@ import {
  * Every published guide as a plain link in the page's own HTML. The cards further up are drawn in the browser, so
  * without this list the home page links to the city hubs and little else.
  */
-const allGuides: { city: string; href: string; links: readonly { href: string; label: string }[] }[] = [
+const AWAY = /^\/(koh-|hua-hin|chiang-rai)/;
+const allGuides: { city: string; href?: string; links: readonly { href: string; label: string }[] }[] = [
   {
     city: "Bangkok",
     href: "/bangkok/",
@@ -41,7 +44,12 @@ const allGuides: { city: string; href: string; links: readonly { href: string; l
   },
   { city: "Phuket", href: "/phuket/", links: phuketGuides },
   { city: "Chiang Mai", href: "/chiang-mai/", links: chiangMaiGuides },
-  { city: "Thailand", href: "/thailand/", links: generalGuides },
+  { city: "Islands, Hua Hin and Chiang Rai", links: generalGuides.filter((guide) => AWAY.test(guide.href)) },
+  {
+    city: "Thailand",
+    href: "/thailand/",
+    links: generalGuides.filter((guide) => !AWAY.test(guide.href) && guide.href !== "/bangkok/songkran/"),
+  },
 ];
 
 
@@ -68,10 +76,11 @@ const cityIntros = [
   },
 ] as const;
 
-const firstNight = demoGuides.find((guide) => guide.href === "/chiang-mai/first-night/")!;
+const firstNight = { ...demoGuides.find((guide) => guide.href === "/chiang-mai/first-night/")!, image: HERO_PHOTO };
 const citySign = ["sign-green", "sign-cream", "sign-red", "sign-yellow"] as const;
 
 export function HomeView() {
+  const products = <HomeProducts />;
   return (
     <div>
       <section className="relative overflow-hidden">
@@ -128,18 +137,25 @@ export function HomeView() {
           </ul>
         </div>
       </section>
-      <Suspense fallback={null}>
-        <HomeInteractive />
+      {/* The search reads the address bar, so only the browser draws it; the fallback is the same page in the HTML. */}
+      <Suspense fallback={<HomeFilter guides={homeGuides}>{products}</HomeFilter>}>
+        <HomeInteractive guides={homeGuides}>{products}</HomeInteractive>
       </Suspense>
-      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <HomeLatest />
+      <HomeCities />
+      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <h2 className="font-sign text-center text-4xl sm:text-5xl">All guides</h2>
-        <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {allGuides.map((group) => (
             <div key={group.city}>
               <h3 className="font-sign text-2xl">
-                <a href={group.href} className="hover:underline">
-                  {group.city}
-                </a>
+                {group.href ? (
+                  <a href={group.href} className="hover:underline">
+                    {group.city}
+                  </a>
+                ) : (
+                  group.city
+                )}
               </h3>
               <ul className="mt-3 space-y-2 text-sm leading-5">
                 {group.links.map((link) => (
