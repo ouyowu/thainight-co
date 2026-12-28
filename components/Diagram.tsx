@@ -19,7 +19,7 @@ export function Diagram({
 }) {
   const id = useId();
   return (
-    <figure className="rounded-lg border border-line bg-card p-2 sm:p-4">
+    <figure className="rounded-lg border border-line bg-card py-2 sm:p-4">
       <svg
         viewBox={`0 0 360 ${height}`}
         role="img"
@@ -31,7 +31,7 @@ export function Diagram({
         <desc id={`${id}-d`}>{desc}</desc>
         {children}
       </svg>
-      <figcaption className="mt-2 px-1 text-xs text-muted">{caption} Drawing: Thai Night.</figcaption>
+      <figcaption className="mt-2 px-3 text-xs sm:px-1 text-muted">{caption} Drawing: Thai Night.</figcaption>
     </figure>
   );
 }

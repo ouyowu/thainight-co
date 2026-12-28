@@ -42,7 +42,7 @@ export default function LostPassportPage() {
               <circle cx={36} cy={y + 38} r={16} fill={step.tone === "yellow" ? "var(--accent-ink)" : "var(--accent)"} />
               <T x={36} y={y + 44} lines={String(i + 1)} bold size={17} anchor="middle" ink={step.tone === "yellow" ? "yellow" : "dark"} />
               <T x={66} y={y + 21} lines={step.title} bold size={15} ink={ink} />
-              <T x={342} y={y + 21} lines={step.when} size={12} anchor="end" ink={step.tone === "yellow" ? "dark" : "muted"} />
+              <T x={342} y={y + 21} lines={step.when} anchor="end" ink={step.tone === "yellow" ? "dark" : "muted"} />
               <T x={66} y={y + 42} lines={step.note} size={13} ink={ink} />
               {i < steps.length - 1 ? <Down x={36} y1={y + 78} y2={y + 92} /> : null}
             </g>

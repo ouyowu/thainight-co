@@ -32,7 +32,7 @@ export default function LuggageStoragePage() {
         {[0, 6, 12, 18, 24].map((h) => (
           <g key={h}>
             <path d={`M${at(h)} 28V214`} stroke="var(--line)" strokeWidth={1} />
-            <T x={at(h)} y={20} lines={`${String(h).padStart(2, "0")}:00`} size={12} ink="muted" anchor="middle" />
+            <T x={at(h)} y={20} lines={`${String(h).padStart(2, "0")}:00`} ink="muted" anchor="middle" />
           </g>
         ))}
         <T x={20} y={48} lines="Airport counters" bold />
