@@ -118,7 +118,7 @@ export default function TreeTownPage() {
           },
           {
             q: "Where is Tree Town in Pattaya?",
-            a: "On and around Soi Buakhao in central Pattaya, inland between Second and Third Road, about ten minutes' walk from Walking Street.",
+            a: "On and around Soi Buakhao in central Pattaya, inland between Second and Third Road, about 1.7 km from Walking Street, roughly 20 minutes on foot.",
           },
         ]}
       />

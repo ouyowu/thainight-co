@@ -31,21 +31,21 @@ export default function ChiangMaiSongkranPage() {
         <path d="M104 112H254V187" fill="none" stroke="var(--accent)" strokeWidth={9} strokeLinejoin="miter" />
         <T x={179} y={98} lines="Busiest water circuit, 2026" ink="yellow" bold anchor="middle" />
         <T x={179} y={148} lines="OLD CITY" bold size={14} anchor="middle" />
-        <T x={179} y={166} lines="Zoe in Yellow area" size={12} ink="muted" anchor="middle" />
+        <T x={179} y={166} lines="Zoe in Yellow area" ink="muted" anchor="middle" />
         <path d="M130 187H254" stroke="var(--line)" strokeWidth={5} />
         <circle cx={130} cy={187} r={6} fill="var(--foreground)" />
-        <T x={116} y={210} lines="Wat Phra Singh" size={12} />
-        <T x={179} y={248} lines="Moat" size={12} ink="muted" anchor="middle" />
+        <T x={116} y={210} lines="Wat Phra Singh" />
+        <T x={179} y={248} lines="Moat" ink="muted" anchor="middle" />
         <path d="M258 187H368" stroke="var(--tarp)" strokeWidth={9} />
         <circle cx={256} cy={187} r={8} fill="var(--tarp)" stroke="var(--foreground)" strokeWidth={2} />
-        <T x={266} y={158} lines={["Tha Phae Road", "evening tunnel"]} size={12.5} bold />
-        <T x={250} y={284} lines="Tha Phae Gate" size={12.5} anchor="end" />
+        <T x={261} y={158} lines={["Tha Phae Road", "evening tunnel"]} size={13} bold />
+        <T x={250} y={284} lines="Tha Phae Gate" size={13} anchor="end" />
         <path d="M252 279C262 270 262 220 258 198" stroke="var(--muted)" strokeWidth={1.5} fill="none" />
         </g>
         <path d="M350 112C344 160 354 220 346 300" stroke="#5b8fa8" strokeWidth={8} fill="none" />
-        <T x={352} y={104} lines="Ping River" size={12} ink="muted" anchor="end" />
+        <T x={352} y={104} lines="Ping River" ink="muted" anchor="end" />
         <rect x={258} y={214} width={54} height={40} rx={5} fill="var(--card)" stroke="var(--muted)" strokeWidth={1.5} />
-        <T x={285} y={231} lines={["Night", "Bazaar"]} size={12} anchor="middle" />
+        <T x={285} y={231} lines={["Night", "Bazaar"]} anchor="middle" />
         <rect x={10} y={34} width={106} height={44} rx={6} fill="var(--tarp)" />
         <T x={63} y={52} lines={["NIMMAN", "Evening stages"]} size={13} bold anchor="middle" />
         <path d="M60 80L76 106" stroke="var(--muted)" strokeWidth={2} strokeDasharray="4 5" />

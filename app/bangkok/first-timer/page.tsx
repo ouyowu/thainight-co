@@ -1,8 +1,10 @@
 import { BookingBox } from "@/components/BookingBox";
 import { FaqList } from "@/components/FaqList";
+import { Diagram } from "@/components/Diagram";
+import { Evening, eveningHeight, type EveningStep } from "@/components/DiagramParts";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, LinkList, Section } from "@/components/Prose";
+import { A, Bullets, LinkList, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -10,6 +12,16 @@ export const metadata = pageMeta(
   "Step-by-step first night in Bangkok: rooftop sunset, Soi 11 bars or Thonglor, clubs, current prices and practical tips for 2026.",
   "/bangkok/first-timer/",
 );
+
+const evening: EveningStep[] = [
+  { time: "17:30", title: "Rooftop for sunset", note: ["The sun sets between about 17:45", "and 18:50, depending on the month"], tone: "yellow" },
+  { time: "19:30", title: "Dinner", note: ["Near your hotel or on Sukhumvit"] },
+  { time: "21:00", title: "Walk Soi 11 once, then choose", note: ["A short walk from BTS Nana"] },
+  { time: "23:55", title: "Last BTS north from Nana", note: ["Through train to Siam and Mo Chit"], tone: "green" },
+  { time: "00:00", title: "Shops and restaurants stop", note: ["selling alcohol"], tone: "red" },
+  { time: "00:07", title: "Last BTS south from Nana", note: ["Through train to Asok, Thong Lo, Ekkamai"], tone: "green" },
+  { time: "02:00", title: "Bars on Soi 11 close by now", note: ["Still going? Licensed clubs in RCA may", "stay open until 04:00. Take a car."], tone: "red" },
+];
 
 export default function BangkokFirstTimerPage() {
   return (
@@ -49,11 +61,19 @@ export default function BangkokFirstTimerPage() {
       </Section>
 
       <Section title="Recommended first night plan">
+        <Diagram
+          title="Your first night in Bangkok, hour by hour"
+          desc="17:30: Rooftop for sunset. The sun sets between about 17:45 and 18:50, depending on the month. 19:30: Dinner. Near your hotel or on Sukhumvit. 21:00: Walk Soi 11 once, then choose. A short walk from BTS Nana. 23:55: Last BTS north from Nana. Through train to Siam and Mo Chit. 00:00: Shops and restaurants stop. selling alcohol. 00:07: Last BTS south from Nana. Through train to Asok, Thong Lo, Ekkamai. 02:00: Bars on Soi 11 close by now. Still going? Licensed clubs in RCA may stay open until 04:00. Take a car."
+          height={eveningHeight(evening)}
+          caption="The start times are our suggestion. Train and closing times were read on 29 December 2026."
+        >
+          <Evening steps={evening} />
+        </Diagram>
         <ol className="list-decimal space-y-1 pl-5">
           <li>17:30–19:00 — sunset drink on a <A href="/bangkok/rooftop-bars/">rooftop</A> (dress smart casual)</li>
           <li>19:30 — dinner near your hotel or on Sukhumvit</li>
           <li>21:00 — walk <A href="/bangkok/areas/soi-11/">Soi 11</A> once before choosing a bar</li>
-          <li>23:00 onward — stay on Soi 11 or Grab to a club strip</li>
+          <li>23:00 onward — stay on Soi 11, or Grab to RCA, where licensed clubs may open until 04:00</li>
           <li>Home by Grab or Bolt</li>
         </ol>
         <p>
@@ -130,6 +150,17 @@ export default function BangkokFirstTimerPage() {
           },
         ]}
       />
+
+      <Sources
+        checked="29 December 2026"
+        items={[
+          { href: "https://www.bts.co.th/eng/traintime-frequency/", label: "BTS: train times", note: "Last through trains from Nana, marked as approximate." },
+          { href: "https://nationthailand.com/thailand/general/40032589", label: "The Nation, 6 November 2023", note: "The three Bangkok zones that may open until 4 am: Silom and Patpong, RCA and New Phetchaburi Road, and Ratchadaphisek. Elsewhere, 2 am." },
+          { href: "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand/", label: "Tourism Authority of Thailand, 29 May 2026", note: "General alcohol sales from 11:00 to 24:00; some venues have their own conditions." },
+        ]}
+      >
+        <p>Sunset times are our own calculation for Bangkok. Prices on this page were last checked in October 2026.</p>
+      </Sources>
 
       <Section title="Next steps">
         <LinkList

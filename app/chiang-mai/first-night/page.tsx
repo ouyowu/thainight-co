@@ -1,11 +1,14 @@
 import Link from "next/link";
+import { Diagram, T } from "@/components/Diagram";
+import { MapSketch } from "@/components/DiagramParts";
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Related, Section } from "@/components/Prose";
+import { Related, Section, Sources } from "@/components/Prose";
 import { RouteSigns, type RouteStop } from "@/components/RouteSigns";
 import { StickyBookBar } from "@/components/StickyBookBar";
 import { affiliates } from "@/lib/affiliates";
+import { chiangMaiMoat, pingRiver, type Point } from "@/lib/mapLines";
 import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
@@ -17,6 +20,10 @@ export const metadata = pageMeta(
   "Your first night in Chiang Mai: 17:30 at Tha Phae Gate, then the night market, then dinner by the Ping River. About ฿400–800 on foot; guided from about US$21.",
   PATH,
 );
+
+const GATE: Point = [18.7878, 98.9935];
+const BAZAAR: Point = [18.7867, 99.0007];
+const BRIDGE: Point = [18.7876, 99.0044];
 
 const gate: RouteStop = {
   time: "17:30",
@@ -116,6 +123,37 @@ export default function ChiangMaiFirstNightPage() {
       />
 
       <Section title="The evening">
+        <Diagram
+          title="The two routes from Tha Phae Gate, on a map"
+          desc="Tha Phae Gate is on the east side of the Old City moat. On Sunday walk west from the gate along Ratchadamnoen Road, where the Sunday Walking Street runs from about 16:00 to 22:00. On other nights walk east about 1.1 kilometres, 15 minutes, to the Night Bazaar, open from about 17:00 to 23:00. From the Night Bazaar it is about 500 metres, 7 minutes, to Nawarat Bridge on the Ping River. Straight from the gate to the bridge is about 1.3 kilometres, 18 minutes."
+          height={330}
+          caption="Map to scale; the blue square is the Old City moat. Walking times are from OpenStreetMap routing, read 29 December 2026."
+        >
+          <MapSketch
+            south={18.778}
+            north={18.798}
+            west={98.974}
+            east={99.0095}
+            height={204}
+            scaleKm={0.5}
+            lines={[
+              { points: pingRiver, kind: "water" },
+              { points: chiangMaiMoat, kind: "coast" },
+              { points: [GATE, [18.7881, 98.982]], kind: "strip" },
+              { points: [GATE, BAZAAR, BRIDGE], kind: "rail" },
+            ]}
+            spots={[
+              { at: GATE, n: 1, label: "Tha Phae Gate", anchor: "middle", dy: -16 },
+              { at: BAZAAR, n: 2, label: "Night Bazaar", anchor: "middle", dy: 26 },
+              { at: BRIDGE, n: 3, label: "Ping River", anchor: "middle", dy: -16 },
+              { at: [18.7857, 98.9865], label: "Sunday market", anchor: "middle", dy: 18 },
+            ]}
+          />
+          <T x={10} y={236} lines="Sunday" size={15} bold ink="yellow" />
+          <T x={10} y={255} lines={["From the gate, walk west through the", "market. Stalls about 16:00 to 22:00."]} />
+          <T x={10} y={296} lines="Monday to Saturday" size={15} bold ink="yellow" />
+          <T x={10} y={315} lines="1 to 2: 15 minutes on foot. 2 to 3: 7 minutes." />
+        </Diagram>
         <RouteSigns versions={versions} />
       </Section>
 
@@ -131,6 +169,16 @@ export default function ChiangMaiFirstNightPage() {
           </p>
         </div>
       </Section>
+
+      <Sources
+        checked="29 December 2026"
+        items={[
+          { href: "https://www.timeout.com/chiang-mai/travel/the-best-weekend-markets-in-chiang-mai", label: "Time Out Chiang Mai: weekend markets", note: "Sunday market on Ratchadamnoen Road, 16:00 to 22:00, starting at the gate." },
+          { href: "https://www.visitthailandtoday.com/markets-shopping/chiang-mai/chiang-mai-night-bazaar", label: "Visit Thailand Today: Night Bazaar", note: "Open every night on Chang Klan Road, about 17:00 to 23:00." },
+          { href: "https://en.wikipedia.org/wiki/Thai_National_Anthem", label: "Wikipedia: Thai National Anthem", note: "Played every day at 08:00 and 18:00, when people stand." },
+          { href: "https://www.openstreetmap.org/copyright", label: "OpenStreetMap contributors", note: "The map and the walking distances." },
+        ]}
+      />
 
       <FaqList
         items={[
