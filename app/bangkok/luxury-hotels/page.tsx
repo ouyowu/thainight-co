@@ -112,10 +112,12 @@ export default function BangkokLuxuryHotelsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
           { href: "/bangkok/where-to-stay/", label: "Where to stay" },
           { href: "/bangkok/design-hotels/", label: "Sukhumvit design hotels" },
           { href: "/bangkok/couples-hotels/", label: "Hotels for couples" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise" },
+          { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels: which run a boat" },
         ]}
       />
     </PageShell>

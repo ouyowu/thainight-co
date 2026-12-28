@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { SisterTour } from "@/components/SisterTour";
 import { pageMeta } from "@/lib/seo";
 
@@ -32,6 +32,10 @@ export default function ChiangMaiNightMarketsPage() {
           ]}
         />
         <CheckedNote what="Days and hours" />
+        <p className="mt-3">
+          Going on to Chiang Rai? Its bazaar, weekend streets and clock tower show are on{" "}
+          <A href="/chiang-rai/night-bazaar-clock-tower/">Chiang Rai at night</A>.
+        </p>
       </Section>
 
       <Section title="What things cost">
@@ -64,6 +68,7 @@ export default function ChiangMaiNightMarketsPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
           { href: "/chiang-mai/old-city-nightlife/", label: "Old City bars" },
           { href: "/cash/", label: "Cash & ATMs" },

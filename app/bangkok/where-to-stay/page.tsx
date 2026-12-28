@@ -134,7 +134,8 @@ export default function BangkokWhereToStayPage() {
         <p>
           This suits a dinner-cruise night and anyone who wants the boat more than the BTS. You
           trade doorstep trains for pier access. Many hotels run a shuttle boat to Sathorn Pier;
-          check the timetable before you book an early flight.
+          check the timetable before you book an early flight. What four of them say about their boats
+          is on <A href="/bangkok/riverside-hotels-boat-shuttle/">riverside hotels and their boats</A>.
         </p>
         <p>
           The evening on this site is the <A href="/bangkok/dinner-cruise/">Chao Phraya dinner
@@ -195,6 +196,10 @@ export default function BangkokWhereToStayPage() {
 
       <Related
         links={[
+          { href: "/bangkok/thonglor-hotels/", label: "Thonglor hotels" },
+          { href: "/bangkok/silom-sathorn-hotels/", label: "Silom and Sathorn hotels" },
+          { href: "/bangkok/khao-san-hotels/", label: "Khao San Road hotels" },
+          { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels" },
           { href: "/bangkok/hotels-nana-asok/", label: "Sukhumvit hotels (Nana–Asok)" },
           { href: "/bangkok/luxury-hotels/", label: "Luxury hotels" },
           { href: "/bangkok/design-hotels/", label: "Sukhumvit design hotels" },

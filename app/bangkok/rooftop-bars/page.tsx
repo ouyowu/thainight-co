@@ -67,6 +67,7 @@ export default function RooftopBarsPage() {
       <Section title="What it costs">
         <Bullets>
           <li>Cocktails commonly 400–900 THB+, often with ++ (service charge + VAT) on top.</li>
+          <li>What each bar prints about dress, age and ID: <A href="/thailand/nightlife-dress-code/">rooftop and club dress codes</A>.</li>
           <li>Beer usually from about 250–400 THB at hotel rooftops.</li>
           <li>Some rooftops charge entry that includes a drink; others need a minimum spend at peak.</li>
           <li>Happy hours and sunset deals are the cheapest way in — check before you go.</li>
@@ -92,6 +93,7 @@ export default function RooftopBarsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
           { href: "/bangkok/first-timer/", label: "First-timer guide" },
           { href: "/bangkok/areas/soi-11/", label: "Soi 11" },
           { href: "/bangkok/areas/rca-thonglor/", label: "Thonglor" },

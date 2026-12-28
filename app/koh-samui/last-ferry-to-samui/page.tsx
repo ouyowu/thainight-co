@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, Related, Section, Sources } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -98,7 +98,8 @@ export default function LastFerryToSamuiPage() {
           with a bus that reaches Surat Thani airport at 10:00, 540 THB, so do not book anything that departs before noon.
         </p>
         <p>
-          Going on to Koh Phangan instead? That is a different set of boats, so check them separately.
+          Going on to Koh Phangan instead? Those boats and the last one back are on{" "}
+          <A href="/koh-phangan/full-moon-party-ferries/">Full Moon Party ferries</A>.
         </p>
       </Section>
 
@@ -127,8 +128,9 @@ export default function LastFerryToSamuiPage() {
       />
       <Related
         links={[
+          { href: "/koh-samui/chaweng-nightlife/", label: "Chaweng nightlife" },
           { href: "/koh-samui/where-to-stay/", label: "Where to stay on Koh Samui" },
-          { href: "/koh-phangan/full-moon-party-dates-2027/", label: "Full Moon Party dates 2027" },
+          { href: "/koh-phangan/full-moon-party-ferries/", label: "Full Moon Party ferries" },
         ]}
       />
     </PageShell>

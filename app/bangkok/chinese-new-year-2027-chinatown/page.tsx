@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, Related, Section, Sources } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -76,7 +76,8 @@ export default function ChineseNewYearChinatown2027Page() {
         <p>
           Two backups help. Walk to Hua Lamphong station, where the same last train stops two minutes later, at 23:30.
           Or walk away from Yaowarat before you open a taxi app: a driver cannot reach you on a closed road, and the pin
-          will land in the crowd.
+          will land in the crowd. See <A href="/bangkok/last-train-getting-back/">last trains and getting back</A> for
+          the other lines.
         </p>
       </Section>
       <Section title="A plan for the evening">
@@ -89,7 +90,8 @@ export default function ChineseNewYearChinatown2027Page() {
         </Bullets>
         <p>
           Carry cash in small notes; many stalls do not take foreign cards. Leave the big bag and the pushchair at the
-          hotel. If you would like to walk home instead of racing the train, stay near Yaowarat. Rooms for
+          hotel. If you would like to walk home instead of racing the train, the{" "}
+          <A href="/bangkok/chinatown-hotels/">Chinatown hotels</A> page compares five places near Yaowarat. Rooms for
           that weekend are worth booking before the programme comes out.
         </p>
       </Section>
@@ -113,6 +115,8 @@ export default function ChineseNewYearChinatown2027Page() {
       />
       <Related
         links={[
+          { href: "/bangkok/chinatown-hotels/", label: "Hotels in Chinatown" },
+          { href: "/bangkok/last-train-getting-back/", label: "Last trains in Bangkok" },
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },
         ]}
       />

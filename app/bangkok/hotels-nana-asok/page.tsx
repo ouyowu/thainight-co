@@ -39,7 +39,7 @@ export function WhereToStayGuide({ path }: { path: string }) {
           <li><strong>Nana</strong> — walk to Soi 11; liveliest and noisiest. Best for a bar-hopping trip.</li>
           <li><strong>Asok</strong> — the all-rounder. BTS + MRT, malls, short ride to everything.</li>
           <li><strong>Phrom Phong</strong> — calmer nights, still one or two stops from the action.</li>
-          <li><strong>Thong Lo / Ekkamai</strong> — if cocktails and live music are the plan.</li>
+          <li><strong>Thong Lo / Ekkamai</strong> — if cocktails and live music are the plan. Four hotels near the station: <A href="/bangkok/thonglor-hotels/">Thonglor hotels</A>.</li>
         </Bullets>
         <p>Silom / Sathorn is a good alternative base for the river and the famous sky bars.</p>
       </Section>
@@ -48,7 +48,7 @@ export function WhereToStayGuide({ path }: { path: string }) {
         <Bullets>
           <li><strong>Mid hotel on Sukhumvit.</strong> 24-hour front desk, short walk to the BTS. Default for most visitors.</li>
           <li><strong>Quieter room one soi back.</strong> Same BTS, less street noise.</li>
-          <li><strong>Hotel with its own rooftop bar.</strong> Saves a Grab ride on the first night.</li>
+          <li><strong>Hotel with its own rooftop bar.</strong> Saves a Grab ride on the first night. Five of them, by their own descriptions: <A href="/bangkok/hotels-with-rooftop-bar/">hotels with their own rooftop bar</A>.</li>
           <li><strong>Hostel near the BTS.</strong> Fine for budget trips; lockers matter more than décor.</li>
         </Bullets>
         <p>Names and nightly rates move. Check live listings and recent reviews for noise.</p>

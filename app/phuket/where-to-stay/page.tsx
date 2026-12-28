@@ -155,6 +155,8 @@ export default function PhuketWhereToStayPage() {
 
       <Related
         links={[
+          { href: "/phuket/bang-tao-hotels/", label: "Bang Tao hotels" },
+          { href: "/phuket/kata-karon-hotels/", label: "Kata and Karon hotels" },
           { href: "/phuket/luxury-hotels/", label: "Luxury hotels" },
           { href: "/phuket/pool-villas/", label: "Pool villas" },
           { href: "/phuket/couples-hotels/", label: "Hotels for couples" },

@@ -116,6 +116,7 @@ export default function PhuketSmartBusLastBusPage() {
         links={[
           { href: "/phuket/getting-around/", label: "Getting around Phuket at night" },
           { href: "/phuket/airport-to-patong-taxi-price/", label: "Airport to Patong prices" },
+          { href: "/phuket/kata-karon-hotels/", label: "Kata and Karon hotels" },
         ]}
       />
     </PageShell>

@@ -23,6 +23,12 @@ const AGODA_PHUKET = agodaCitySearch("16056");
 const AGODA_CHIANG_MAI = agodaCitySearch("7401");
 /** city=17198 from https://www.agoda.com/city/koh-samui-th.html defaultSearchURL. geoName "Koh Samui", objectId 17198. Checked 15 October 2026. */
 const AGODA_KOH_SAMUI = agodaCitySearch("17198");
+/** city=17019 from https://www.agoda.com/city/hua-hin-cha-am-th.html defaultSearchURL. Read 27 December 2026. */
+const AGODA_HUA_HIN = agodaCitySearch("17019");
+/** city=17402 from https://www.agoda.com/city/ko-pha-ngan-th.html defaultSearchURL. Read 27 December 2026. */
+const AGODA_KOH_PHANGAN = agodaCitySearch("17402");
+/** city=4234 from https://www.agoda.com/city/chiang-rai-th.html defaultSearchURL. Read 27 December 2026. */
+const AGODA_CHIANG_RAI = agodaCitySearch("4234");
 
 /** Agoda partner hotel link: opens the city search with this hotel pinned first. */
 function agodaHotel(hotelId: string): string {
@@ -90,6 +96,10 @@ const KLOOK = {
   transferBangkokPattaya: klook("/activity/30353-private-city-transfers-bangkok-pattaya-ayutthaya-hua-hin/"),
   airportTransfers: klook("/airport-transfers/"),
   esim: klook("/activity/110438-thailand-esim-high-speed-internet-qr-code-in-the-voucher/"),
+  // Checked on klook.com, 26 December 2026. The Sanctuary of Truth page also sells day tickets and combos:
+  // the night session is one option on it. The khantoke page names Old Chiangmai Cultural Center as the venue.
+  sanctuaryOfTruth: klook("/activity/1109-the-sanctuary-of-truth-pattaya/"),
+  khantokeChiangMai: klook("/activity/155539-chiang-mai-khantoke-dinner-with-traditional-performance/"),
 };
 
 export const affiliates = {
@@ -100,6 +110,9 @@ export const affiliates = {
   hotelChiangMai: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_CHIANG_MAI, AGODA_CHIANG_MAI),
   hotelKohSamui: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_KOH_SAMUI, AGODA_KOH_SAMUI),
   hotelPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_HOTEL_PHUKET, AGODA_PHUKET),
+  hotelHuaHin: AGODA_HUA_HIN,
+  hotelKohPhangan: AGODA_KOH_PHANGAN,
+  hotelChiangRai: AGODA_CHIANG_RAI,
   cabaretPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_CABARET_PHUKET, KLOOK.cabaretPhuket),
   muayThaiPhuket: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_MUAY_THAI_PHUKET, KLOOK.muayThaiPhuket),
   transferPhuketAirport: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_TRANSFER_PHUKET_AIRPORT, KLOOK.airportTransfers),
@@ -114,6 +127,8 @@ export const affiliates = {
   rooftopBangkok: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_ROOFTOP_BANGKOK, KLOOK.rooftopBangkok),
   transferBangkokPattaya: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_TRANSFER_BKK_PATTAYA, KLOOK.transferBangkokPattaya),
   esim: affiliateHref(process.env.NEXT_PUBLIC_AFFILIATE_ESIM, KLOOK.esim),
+  sanctuaryOfTruth: KLOOK.sanctuaryOfTruth,
+  khantokeChiangMai: KLOOK.khantokeChiangMai,
   gygChiangMaiNightTour: GYG.chiangMaiNightTour,
   // GetYourGuide alternatives, shown next to the Klook button so readers can compare.
   gygMuayThaiBangkok: GYG.muayThaiBangkok,

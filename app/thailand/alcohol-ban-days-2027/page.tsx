@@ -108,6 +108,7 @@ export default function AlcoholBanDays2027Page() {
       <Related
         links={[
           { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days in 2026" },
+          { href: "/thailand/bar-closing-times/", label: "Bar closing times in Thailand" },
         ]}
       />
     </PageShell>

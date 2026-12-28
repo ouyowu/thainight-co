@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, CheckedNote, Related, Section } from "@/components/Prose";
+import { A, Bullets, CheckedNote, Related, Section } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -41,7 +41,7 @@ export default function OldCityPage() {
       <Section title="Pair it with">
         <Bullets>
           <li>Sunday Walking Street from 16:00, then North Gate jazz.</li>
-          <li>Riverside dinner, then a Grab back to the Old City.</li>
+          <li>Riverside dinner, then a Grab back to the Old City. Two restaurants there also run a boat: <A href="/chiang-mai/dinner-cruise/">Ping River dinner cruise</A>.</li>
         </Bullets>
       </Section>
 
@@ -54,6 +54,7 @@ export default function OldCityPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
           { href: "/chiang-mai/nimman-nightlife/", label: "Nimman" },
           { href: "/chiang-mai/night-markets/", label: "Night markets" },

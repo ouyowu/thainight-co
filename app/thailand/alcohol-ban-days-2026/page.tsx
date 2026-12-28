@@ -31,6 +31,10 @@ const sources = [
     href: "https://www.nationthailand.com/news/general/40062222",
     label: "The Nation, 7 February 2026, Election Commission alcohol ban",
   },
+  {
+    href: "https://www.nationthailand.com/news/policy/40073217",
+    label: "The Nation, 7 November 2026, new notification on Buddhist holidays",
+  },
 ];
 
 export default function AlcoholBanDaysPage() {
@@ -81,6 +85,11 @@ export default function AlcoholBanDaysPage() {
           venues, similar venues in tourist areas designated for this purpose, and certain large
           national or international events. Shops, convenience stores and ordinary restaurants are
           not automatically exempt.
+        </p>
+        <p>
+          That notification has since been replaced. The Nation reports a new one in force from
+          7 November 2026, after every date in the table: the same five Buddhist days, with
+          exemptions again for international airports, licensed entertainment venues and hotels.
         </p>
         <p>
           The February election order is worded more tightly. The Nation reported an Election
@@ -175,6 +184,7 @@ export default function AlcoholBanDaysPage() {
 
       <Related
         links={[
+          { href: "/thailand/bar-closing-times/", label: "What time bars close" },
           { href: "/bangkok/songkran/", label: "Songkran nightlife 2027" },
           { href: "/thailand/esim-for-tourists/", label: "Tourist eSIM" },
           { href: "/bangkok/faq/", label: "Bangkok FAQ" },

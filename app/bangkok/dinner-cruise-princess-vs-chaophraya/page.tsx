@@ -32,7 +32,7 @@ export default function PrincessVsChaophrayaPage() {
             ["Where you check in", "Not stated on the pages we read", "Its counter in Warehouse 3 at Asiatique"],
             ["Food", "International buffet; a separate Indian buffet programme", "Thai and international buffet, desserts, coffee or tea"],
             ["Entertainment", "Not read on the pages we could open", "Live music with singers and a Thai greeting dance"],
-            ["Price on its own site", "1,200 THB, shown as a promotion from 1,900 THB", "None"],
+            ["Price on its own site", "Adult (over 10) 1,200 THB, shown as a promotion from 1,900; child 4–10 950 THB; under 4 free", "None"],
             ["Booking rules", "Non-refundable; cannot be cancelled or changed", "Not stated"],
             ["Boats", "Not stated on the pages we read", "Two: 500 and 290 passengers, an air-conditioned lower deck and an open upper deck"],
           ]}
@@ -53,7 +53,7 @@ export default function PrincessVsChaophrayaPage() {
 
       <Section title="Before you pay">
         <Bullets>
-          <li><strong>The Princess does not refund.</strong> Its reservation page says the booking is non-refundable and cannot be cancelled or changed. Fix your date before you book.</li>
+          <li><strong>The Princess does not refund.</strong> Its reservation page says the booking is non-refundable and cannot be cancelled or changed. Fix your date before you book. Same-day bookings close online at 16:00; after that it is by phone.</li>
           <li><strong>Say which programme you want.</strong> The Princess’s form defaults an international buffet booking to ICONSIAM Pier 4 and an Indian buffet booking to Charoen Nakhon Soi 61. Turning up at the wrong pier is the easy mistake.</li>
           <li><strong>Chaophraya Cruise closes check-in at 18:45.</strong> That is half an hour before it sails, so do not plan to arrive at 19:10.</li>
           <li><strong>Its price is not on its site.</strong> Whatever a ticket site shows you for Chaophraya Cruise, we could not check it against the operator.</li>
@@ -91,7 +91,7 @@ export default function PrincessVsChaophrayaPage() {
           {
             href: "https://www.chaophrayaprincess.com/reservations.php",
             label: "Chao Phraya Princess: reservations",
-            note: "Dinner programme 19.30–21.30; international buffet from ICONSIAM Pier 4, Indian buffet from Charoen Nakhon Pier Soi 61; non-refundable, cannot be cancelled or changed.",
+            note: "Dinner programme 19.30–21.30; international buffet from ICONSIAM Pier 4, Indian buffet from Charoen Nakhon Pier Soi 61; adult, child and under-4 prices on the form; same-day online booking until 16:00; non-refundable, cannot be cancelled or changed.",
           },
           {
             href: "https://www.chaophrayacruise.com/",
@@ -106,8 +106,8 @@ export default function PrincessVsChaophrayaPage() {
         ]}
       >
         <p>
-          Not found on the pages we could open: the Princess’s child price and what its ticket
-          includes to drink, Chaophraya Cruise’s price, and either boat’s route. The link above
+          Not found on the pages we could open: Chaophraya Cruise’s price, and either boat’s
+          route. The link above
           opens a list of cruises on a ticket site, not one of these two boats.
         </p>
       </Sources>
@@ -120,7 +120,7 @@ export default function PrincessVsChaophrayaPage() {
           },
           {
             q: "How much is the Chao Phraya Princess dinner cruise?",
-            a: "Its own site advertises 1,200 THB, shown as a promotion from 1,900 THB. We could not read a child price on the pages we opened.",
+            a: "Its own site advertises 1,200 THB for adults, shown as a promotion from 1,900 THB, and its reservation form lists 950 THB for children aged 4–10, with under-4s free.",
           },
           {
             q: "What time does the Chaophraya Cruise dinner cruise leave?",

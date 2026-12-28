@@ -55,7 +55,8 @@ export default function RcaClubsPage() {
       <Section title="Onyx">
         <p>
           Ordinary entry at Onyx is about 500 THB, and that includes one drink. DJ nights cost
-          more. The club is open until about 04:00.
+          more. The club is open until about 04:00. Why RCA can run that late when other areas
+          cannot: <A href="/thailand/bar-closing-times/">what time bars close in Thailand</A>.
         </p>
       </Section>
 

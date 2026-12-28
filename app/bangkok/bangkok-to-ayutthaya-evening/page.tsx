@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, Related, Section, Sources } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -116,7 +116,8 @@ export default function BangkokAyutthayaEveningPage() {
           <li>A room in Ayutthaya may cost less than the car.</li>
         </Bullets>
         <p>
-          Once you are in Bangkok, the MRT and BTS have their own last trains. Check yours before you leave.
+          Once you are in Bangkok, the MRT and BTS have their own last trains. They are on{" "}
+          <A href="/bangkok/last-train-getting-back/">last trains and getting back</A>.
         </p>
       </Section>
 
@@ -145,6 +146,7 @@ export default function BangkokAyutthayaEveningPage() {
       />
       <Related
         links={[
+          { href: "/bangkok/last-train-getting-back/", label: "Last BTS and MRT trains" },
           { href: "/hua-hin/bangkok-to-hua-hin-train/", label: "Bangkok to Hua Hin train" },
           { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Night train to Chiang Mai" },
         ]}

@@ -45,7 +45,8 @@ export default function IconsiamEveningPage() {
             Nakhon. This is the one to use if you do not want to think about boats.
           </li>
           <li>
-            <strong>Boat:</strong> several river hotels run their own to ICONSIAM. Ask yours for its times.
+            <strong>Boat:</strong> several river hotels run their own to ICONSIAM. Which ones, and how
+            often, is on <A href="/bangkok/riverside-hotels-boat-shuttle/">riverside hotels and their boats</A>.
             ICONSIAM also lists public boats and a paid shuttle, but its page gives no times for either.
           </li>
           <li>
@@ -60,7 +61,7 @@ export default function IconsiamEveningPage() {
           Do not plan on a boat after the last show unless your hotel has told you its last one. The one
           riverside hotel we found with a published timetable, Chatrium, has its last ICONSIAM stop at 21:15.
           The train is safer. A later one leaves Charoen Nakhon at 00:17, but it only goes as far as Krung
-          Thon Buri.
+          Thon Buri. Other lines and stations are on <A href="/bangkok/last-train-getting-back/">the last-train page</A>.
         </p>
       </Section>
 
@@ -98,6 +99,7 @@ export default function IconsiamEveningPage() {
       <Related
         links={[
           { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },
+          { href: "/bangkok/riverside-hotels-boat-shuttle/", label: "Riverside hotels and their boats" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruises" },
           { href: "/bangkok/chinese-new-year-2027-chinatown/", label: "Chinese New Year in Chinatown 2027" },
         ]}

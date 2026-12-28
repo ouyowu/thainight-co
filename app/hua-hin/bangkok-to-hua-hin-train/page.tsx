@@ -1,7 +1,7 @@
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { Bullets, Related, Section, Sources } from "@/components/Prose";
+import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -90,6 +90,9 @@ export default function BangkokHuaHinTrainPage() {
             latest closing time we found on a venue’s own site is midnight.
           </li>
         </Bullets>
+        <p>
+          What is open on each night is on <A href="/hua-hin/night-markets-evening/">Hua Hin in the evening</A>.
+        </p>
       </Section>
 
       <Section title="What the fare buys">
@@ -118,7 +121,7 @@ export default function BangkokHuaHinTrainPage() {
           <li>Pick the train number, not just the time. Trains 37 and 45 leave together as one train and split later, at Hat Yai.</li>
           <li>Read the station name on the ticket before you order a taxi.</li>
           <li>Buy the return at the same time. There are only two useful afternoon trains.</li>
-          <li>If the train is full, Roong Reuang Coach runs from Suvarnabhumi airport.</li>
+          <li>If the train is full, a coach runs from Suvarnabhumi airport. Its times are on <A href="/hua-hin/night-markets-evening/">the Hua Hin evening page</A>.</li>
         </Bullets>
       </Section>
 
@@ -148,6 +151,7 @@ export default function BangkokHuaHinTrainPage() {
       />
       <Related
         links={[
+          { href: "/hua-hin/night-markets-evening/", label: "Hua Hin in the evening" },
           { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Night train to Chiang Mai" },
           { href: "/pattaya/bangkok-to-pattaya/", label: "Bangkok to Pattaya" },
         ]}

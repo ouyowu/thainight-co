@@ -92,7 +92,8 @@ export default function FullMoonPartyDates2027Page() {
         <Bullets>
           <li>
             <strong>Coming from Samui on the day:</strong> possible, but the scheduled boats back stop in the
-            early evening. For 23 January 2027, Lomprayah’s search showed nothing to Samui after 18:30.
+            early evening. For 23 January 2027, Lomprayah’s search showed nothing to Samui after 18:30. See{" "}
+            <A href="/koh-phangan/full-moon-party-ferries/">ferries and the last boat back</A>.
           </li>
           <li>
             <strong>Coming from Bangkok by night bus and boat:</strong> Lomprayah lists arrival at 10:30 the
@@ -101,7 +102,7 @@ export default function FullMoonPartyDates2027Page() {
           <li>
             <strong>Sleeping in Haad Rin:</strong> some hotels will not check you in on the day. Cocohut sets a
             five-night minimum in high season and no arrivals or departures on the party date or the day either
-            side.
+            side. See <A href="/koh-phangan/haad-rin-hotels/">Haad Rin hotels compared</A>.
           </li>
         </Bullets>
       </Section>
@@ -111,7 +112,7 @@ export default function FullMoonPartyDates2027Page() {
           <li><strong>You have a normal working week:</strong> 19 June, 16 October or 13 November. Saturday party, Sunday to recover, though you still need days for the boats.</li>
           <li><strong>You want Songkran too:</strong> 21 April. The national holiday is 13 to 15 April, which leaves five full days between the two.</li>
           <li><strong>You want to avoid dry evenings:</strong> skip February, May, July and October.</li>
-          <li><strong>You missed the date:</strong> the island has other parties in between, such as the Half Moon Festival, which sells tickets and its own Samui boat.</li>
+          <li><strong>You missed the date:</strong> the island has other parties in between, such as the <A href="/koh-phangan/half-moon-festival/">Half Moon Festival</A>, which sells tickets and its own Samui boat.</li>
         </Bullets>
       </Section>
 
@@ -120,7 +121,7 @@ export default function FullMoonPartyDates2027Page() {
           <li>Open the organisers’ date page and match the day and the weekday.</li>
           <li>Ask the hotel for its minimum stay over that date before you book a flight.</li>
           <li>Book the boat out for the day after the party, or later. Those fill first.</li>
-          <li>The organisers’ date page gives no entry fee and no start time.</li>
+          <li>Read <A href="/koh-phangan/full-moon-party-safety-costs/">what governments warn about and what it costs</A>. The organisers’ date page gives no entry fee and no start time.</li>
         </Bullets>
       </Section>
 
@@ -147,8 +148,10 @@ export default function FullMoonPartyDates2027Page() {
       />
       <Related
         links={[
+          { href: "/koh-phangan/full-moon-party-ferries/", label: "Ferries to the Full Moon Party" },
+          { href: "/koh-phangan/haad-rin-hotels/", label: "Haad Rin hotels" },
+          { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Safety and costs" },
           { href: "/thailand/alcohol-ban-days-2027/", label: "Alcohol-ban days 2027" },
-          { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui" },
         ]}
       />
     </PageShell>
