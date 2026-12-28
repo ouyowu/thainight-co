@@ -112,6 +112,7 @@ export default function LastBoatBackPhiPhiPage() {
       />
       <Related
         links={[
+          { href: "/thailand/koh-chang-last-ferry/", label: "Last ferry to Koh Chang" },
           { href: "/phuket/smart-bus-last-bus/", label: "Phuket Smart Bus: last bus" },
           { href: "/phuket/getting-around/", label: "Getting around Phuket" },
           { href: "/phuket/first-timer/", label: "Phuket for first-timers" },

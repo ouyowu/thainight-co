@@ -156,6 +156,7 @@ export default function RcaThonglorPage() {
 
       <Related
         links={[
+          { href: "/bangkok/mrt-last-train/", label: "Last MRT train by station" },
           { href: "/bangkok/last-train-getting-back/", label: "Last train and getting back" },
           { href: "/bangkok/thonglor-hotels/", label: "Thonglor hotels" },
           { href: "/bangkok/", label: "Bangkok" },

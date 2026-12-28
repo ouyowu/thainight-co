@@ -126,6 +126,7 @@ export default function PatpongPage() {
 
       <Related
         links={[
+          { href: "/bangkok/mrt-last-train/", label: "Last MRT train by station" },
           { href: "/bangkok/silom-sathorn-hotels/", label: "Silom and Sathorn hotels" },
           { href: "/bangkok/", label: "Bangkok" },
           { href: "/bangkok/areas/", label: "All Bangkok areas" },
