@@ -124,6 +124,7 @@ export default function KohLarnLastFerryPage() {
 
       <Related
         links={[
+          { href: "/thailand/koh-samet-last-ferry/", label: "Last ferry to Koh Samet" },
           { href: "/pattaya/last-bus-to-bangkok/", label: "Last bus from Pattaya to Bangkok" },
           { href: "/pattaya/areas/walking-street/", label: "Walking Street" },
           { href: "/pattaya/one-night-plan/", label: "Pattaya one-night plans" },

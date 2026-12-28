@@ -77,6 +77,7 @@ export default function BahtBusPage() {
 
       <Related
         links={[
+          { href: "/pattaya/songkran-wan-lai-2027/", label: "Songkran and Wan Lai 2027" },
           { href: "/pattaya/getting-around/", label: "Getting around Pattaya" },
           { href: "/pattaya/bangkok-airport-to-pattaya-taxi-price/", label: "Airport to Pattaya taxi price" },
           { href: "/scams/", label: "Scams" },

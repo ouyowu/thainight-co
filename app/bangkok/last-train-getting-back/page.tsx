@@ -19,7 +19,7 @@ export default function LastTrainPage() {
       path="/bangkok/last-train-getting-back/"
       title="Last BTS Train in Bangkok, and How to Get Back After It"
       opening="On the Sukhumvit line the last through trains leave the nightlife stations just around midnight: from Nana at about 23:55 northbound and 00:07 southbound, from Asok at 23:53 and 00:09, from Thong Lo at 23:49 and 00:13. A few extra trains run later but stop short of the end of the line. BTS calls all of these times approximate, and stations stay open until 01:00."
-      lead="After that it is a taxi or a ride-hailing app. We have no official last-train time for the MRT, so check it at the station before you rely on it."
+      lead="After that it is a taxi or a ride-hailing app. The MRT stops earlier in some directions: its last trains leave Sukhumvit at 23:42 and 23:58."
     >
       <GuidePhoto {...photos.asokDusk} />
 
@@ -91,8 +91,9 @@ export default function LastTrainPage() {
       <BookingBox title="Stay online" items={[{ label: "Thailand eSIM, for booking a ride after the last train", link: "esim" }]} />
 
       <Sources
-        checked="26 December 2026"
+        checked="28 December 2026"
         items={[
+          { href: "https://metro.bemplc.co.th/Fare-Calculation?lang=en", label: "MRT operator: first and last trains", note: "The two Sukhumvit times, shown for 28 December 2026." },
           { href: "https://www.bts.co.th/traintime-frequency/", label: "BTS: train times and frequency", note: "The last-train times by station in the table, station opening hours, how often trains run late at night, and that the times are approximate." },
         ]}
       />
@@ -101,13 +102,14 @@ export default function LastTrainPage() {
         items={[
           { q: "What time is the last BTS train from Nana?", a: "About 23:55 towards Khu Khot and 00:07 towards Kheha. Later trains at about 00:10 and 00:20 go only part of the way." },
           { q: "Does the BTS run all night?", a: "No. Stations are open 05:00 to 01:00." },
-          { q: "What about the MRT?", a: "We could not read an official last-train time: the operator's timetable page returned an error on 26 Dec 2026. Check the board at the station." },
+          { q: "What about the MRT?", a: "The last Blue Line trains leave Sukhumvit at 23:58 towards Si Lom and Hua Lamphong, and at 23:42 towards Phra Ram 9 and Chatuchak Park. The MRT page has every main station." },
           { q: "Do trains run later on New Year's Eve?", a: "Operators have extended hours on New Year's Eve in the past. See the New Year's Eve page for this year's announcements." },
         ]}
       />
 
       <Related
         links={[
+          { href: "/bangkok/mrt-last-train/", label: "Last MRT train" },
           { href: "/bangkok/airport-after-midnight/", label: "Landing after midnight" },
           { href: "/bangkok/river-boats-last-boat/", label: "Last public river boat" },
           { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels and the last MRT" },

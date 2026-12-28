@@ -17,7 +17,7 @@ export default function AirportAfterMidnightPage() {
       path="/bangkok/airport-after-midnight/"
       title="Landing in Bangkok After Midnight: How to Get to Your Hotel"
       opening="After midnight, take a metered taxi or a Grab. Both run 24 hours at Suvarnabhumi. The Airport Rail Link stops at midnight, and the Red Line from Don Mueang stops at about the same time. A taxi to Sukhumvit comes to about 400–700 THB from Suvarnabhumi and about 220–400 THB plus tolls from Don Mueang."
-      lead="To use the train from Suvarnabhumi, land by about 22:00. The last train is not the real limit: the BTS or MRT you change to closes too."
+      lead="To use the train from Suvarnabhumi, land by about 22:00. The last train is not the real limit: the BTS or MRT you change to closes too. From Phetchaburi, the MRT stop beside Makkasan, the last train towards Sukhumvit is at 23:56."
     >
       <Section title="By landing time, at Suvarnabhumi">
         <PriceTable

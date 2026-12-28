@@ -7,6 +7,10 @@ import { pageMeta } from "@/lib/seo";
 
 const sources = [
   {
+    href: "https://www.nationthailand.com/news/general/40074978",
+    label: "The Nation, December 2026, Red Line to run until 2am after the countdown",
+  },
+  {
     href: "https://www.nationthailand.com/news/general/40074922",
     label: "The Nation, 22 December 2026, BTS and Gold Line last trains on New Year’s Eve",
   },
@@ -83,13 +87,15 @@ export default function BangkokNewYearsEvePage() {
             ["Gold Line", "2.25am", "Charoen Nakhon (G2) and Khlong San (G3)"],
             ["MRT Blue Line", "2.02am and 2.05am", "Lak Song, then Tha Phra"],
             ["MRT Purple, Yellow, Pink", "2.00am", "Terminal stations"],
+            ["SRT Red Line", "Runs until 2am", "Don Mueang and Rangsit side; no station times published"],
           ]}
         />
         <p className="text-sm text-muted">
           BTS and Gold Line times are from The Nation’s 22 December report of the operator’s
           timetable. The 2am MRT close is from Thai PBS World’s 25 December report of the MRTA
           announcement. The two Blue Line minutes are from Thaiger’s report of the 24 December
-          Bangkok City Hall meeting. Checked 26 December 2026.
+          Bangkok City Hall meeting. The Red Line’s 2am close is from The Nation, read on 28 December
+          2026. The rest was checked on 26 December 2026.
         </p>
         <Bullets>
           <li>
@@ -107,7 +113,7 @@ export default function BangkokNewYearsEvePage() {
             (THE SKYTRAINs) or a ticket office before you rely on it.
           </li>
           <li>
-            We found no New Year’s Eve announcement for the Airport Rail Link as of 26 December
+            We found no New Year’s Eve announcement for the Airport Rail Link as of 28 December
             2026. Do not plan a late airport run on it without checking.
           </li>
           <li>

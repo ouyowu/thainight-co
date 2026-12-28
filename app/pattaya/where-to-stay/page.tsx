@@ -189,6 +189,7 @@ export default function PattayaWhereToStayPage() {
 
       <Related
         links={[
+          { href: "/pattaya/songkran-wan-lai-2027/", label: "Songkran and Wan Lai 2027" },
           { href: "/pattaya/hotels-walking-street/", label: "Walking Street hotels" },
           { href: "/pattaya/luxury-hotels/", label: "Luxury hotels" },
           { href: "/pattaya/beachfront-resorts/", label: "Beachfront resorts" },

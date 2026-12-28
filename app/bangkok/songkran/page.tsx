@@ -154,6 +154,7 @@ export default function BangkokSongkranPage() {
 
       <Related
         links={[
+          { href: "/pattaya/songkran-wan-lai-2027/", label: "Songkran and Wan Lai in Pattaya" },
           { href: "/bangkok/areas/khao-san/", label: "Khao San Road" },
           { href: "/bangkok/areas/patpong/", label: "Patpong and Silom" },
           { href: "/bangkok/where-to-stay/", label: "Where to stay in Bangkok" },
