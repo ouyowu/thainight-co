@@ -4,8 +4,8 @@ export const demoCities = ["Bangkok", "Pattaya", "Phuket", "Chiang Mai"] as cons
 
 export type DemoCity = (typeof demoCities)[number];
 
-/** Koh Samui is a single guide, not a homepage city tile. */
-export type GuideCity = DemoCity | "Koh Samui";
+/** Places without a hub page of their own, and guides for the whole country. */
+export type GuideCity = DemoCity | "Koh Samui" | "Koh Phangan" | "Hua Hin" | "Chiang Rai" | "Thailand";
 
 export type DemoGuide = {
   href: string;
@@ -178,7 +178,7 @@ export const demoGuides: DemoGuide[] = [
     href: "/bangkok/airport-to-sukhumvit-taxi-price/",
     title: "Airport → Sukhumvit taxi price",
     city: "Bangkok",
-    category: "Taxis",
+    category: "Transport",
     description:
       "Suvarnabhumi to Sukhumvit (Nana, Asok): metered taxi total with the 50 THB surcharge and tolls, Grab, and the Airport Rail Link plus BTS.",
     image: "taxiMeter",
@@ -188,7 +188,7 @@ export const demoGuides: DemoGuide[] = [
     href: "/pattaya/bangkok-airport-to-pattaya-taxi-price/",
     title: "Airport → Pattaya taxi price",
     city: "Pattaya",
-    category: "Taxis",
+    category: "Transport",
     description:
       "Suvarnabhumi to Pattaya: official taxi counter, Grab and Bolt, private transfers and the airport bus compared.",
     image: "taxiMeter",
@@ -198,7 +198,7 @@ export const demoGuides: DemoGuide[] = [
     href: "/phuket/airport-to-patong-taxi-price/",
     title: "Airport → Patong taxi price",
     city: "Phuket",
-    category: "Taxis",
+    category: "Transport",
     description:
       "Phuket airport to Patong: metered taxi with the 100 THB surcharge, Grab, pre-booked transfers and the 100 THB Smart Bus.",
     image: "taxiMeter",
@@ -208,7 +208,7 @@ export const demoGuides: DemoGuide[] = [
     href: "/pattaya/baht-bus/",
     title: "Baht bus prices",
     city: "Pattaya",
-    category: "Taxis",
+    category: "Transport",
     description:
       "Pattaya baht bus fares: 15–20 THB on fixed routes vs private charter, Beach Road and Second Road loops.",
     image: "centralPattaya",
@@ -352,7 +352,7 @@ export const demoGuides: DemoGuide[] = [
     href: "/phuket/getting-around/",
     title: "Getting around Phuket at night",
     city: "Phuket",
-    category: "Taxis",
+    category: "Transport",
     description:
       "How to move around Phuket after dark: walk Patong, use Grab or Bolt, and the songthaew and Smart Bus fares we could confirm.",
     tone: "#16343a",
@@ -466,13 +466,16 @@ export const demoCategories = [
   "Rooftops",
   "Shows",
   "Night markets",
-  "Taxis",
+  "Transport",
   "First-timer",
   "Safety",
   "Areas",
   "Muay Thai",
   "Beach clubs",
   "Prices",
+  "Hotels",
+  "Festivals",
+  "Practical",
 ] as const;
 
 export function guidesIn(city: DemoCity): DemoGuide[] {
@@ -480,8 +483,12 @@ export function guidesIn(city: DemoCity): DemoGuide[] {
 }
 
 export function searchGuides(query: string, city = "All", category = "All"): DemoGuide[] {
+  return filterGuides(demoGuides, query, city, category);
+}
+
+export function filterGuides(guides: DemoGuide[], query: string, city = "All", category = "All"): DemoGuide[] {
   const q = query.trim().toLowerCase();
-  return demoGuides.filter((item) => {
+  return guides.filter((item) => {
     if (city !== "All" && item.city !== city) return false;
     if (category !== "All" && item.category !== category) return false;
     if (!q) return true;

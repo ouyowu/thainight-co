@@ -2,7 +2,7 @@
 
 import { useMemo, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { searchGuides, type DemoGuide } from "@/lib/demo-guides";
+import { filterGuides, type DemoGuide } from "@/lib/demo-guides";
 
 type FilterStart = {
   query?: string;
@@ -16,10 +16,7 @@ export function useGuideFilter(listings: DemoGuide[], initial: FilterStart = {})
   const [city, setCity] = useState(initial.city ?? "All");
   const [category, setCategory] = useState(initial.category ?? "All");
 
-  const filtered = useMemo(() => {
-    const hits = new Set(searchGuides(query, city, category).map((guide) => guide.href));
-    return listings.filter((item) => hits.has(item.href));
-  }, [listings, query, city, category]);
+  const filtered = useMemo(() => filterGuides(listings, query, city, category), [listings, query, city, category]);
 
   function applySearch(event: FormEvent) {
     event.preventDefault();
