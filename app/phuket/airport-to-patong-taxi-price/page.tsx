@@ -72,7 +72,7 @@ export default function PhuketAirportPatongPage() {
         <Bullets>
           <li>Flat 100 THB per person, paid on board: tap a contactless card, scan the QR code with a Thai banking app, or pay cash. There is no ticket counter. The operator also sells a day pass.</li>
           <li>The route runs down the west coast: airport, Thalang, Cherngtalay and Laguna, Surin, Kamala, Patong, Karon, Kata, Phromthep and Rawai.</li>
-          <li>The operator lists the first bus from the airport at 08:15 and the last airport bus to Patong at 23:30. Timetables have changed over the years; check the Phuket Smart Bus site or Phuket OneMap, which shows live bus positions, on the day.</li>
+          <li>The operator lists the first bus from the airport at 08:15 and the last airport bus to Patong at 23:30. Timetables have changed over the years; check the Phuket Smart Bus site or Phuket OneMap, which shows live bus positions, on the day. Every last bus is on <a href="/phuket/smart-bus-last-bus/" className="text-accent hover:underline">the last-bus page</a>.</li>
           <li>About 90 minutes to Patong. It stops on the main road, so add a walk or a short ride to the hotel.</li>
         </Bullets>
         <p>
@@ -118,7 +118,7 @@ export default function PhuketAirportPatongPage() {
         ]}
       >
         <p>
-          No official source found for the 100 THB airport taxi surcharge or the taxi, Grab and transfer ranges on this page. The Smart Bus timetable is published as images, so first and last departures were not rechecked.
+          No official source found for the 100 THB airport taxi surcharge or the taxi, Grab and transfer ranges on this page. The Smart Bus first and last departures were rechecked on 28 December 2026 in the operator’s timetable images.
         </p>
       </Sources>
 

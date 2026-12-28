@@ -141,6 +141,7 @@ export default function KohSamuiWhereToStayPage() {
 
       <Related
         links={[
+          { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui" },
           { href: "/phuket/where-to-stay/", label: "Where to stay in Phuket" },
           { href: "/thailand/esim-for-tourists/", label: "Tourist eSIM" },
           { href: "/cash/", label: "Cash" },

@@ -18,6 +18,7 @@ const LABELS: Record<string, string> = {
   songkran: "Songkran",
   "new-years-eve": "New Year’s Eve",
   "alcohol-ban-days-2026": "Alcohol ban days 2026",
+  "alcohol-ban-days-2027": "Alcohol ban days 2027",
   "esim-for-tourists": "Tourist eSIM",
   "bangla-road": "Bangla Road",
   "beach-clubs": "Beach clubs",
@@ -31,6 +32,10 @@ const LABELS: Record<string, string> = {
   "muay-thai-first-night": "First Muay Thai night",
   "mahanakhon-skywalk": "Mahanakhon SkyWalk",
   "asiatique-evening": "An evening at Asiatique",
+  "iconsiam-evening": "ICONSIAM in the evening",
+  "chinese-new-year-2027-chinatown": "Chinese New Year 2027 in Chinatown",
+  "bangkok-to-chiang-mai-night-train": "Bangkok to Chiang Mai night train",
+  "last-boat-back-phi-phi": "Last boat back from Phi Phi",
   "calypso-vs-golden-dome": "Calypso vs Golden Dome",
   "cabaret-seats": "Cabaret seats",
   "carry-passport-night-out": "Passport on a night out",
@@ -40,6 +45,7 @@ const LABELS: Record<string, string> = {
   "first-timer": "First-timer",
   faq: "FAQ",
   "getting-around": "Getting around",
+  "smart-bus-last-bus": "Smart Bus last bus",
   airport: "Airport",
   "night-activities": "Night activities",
   "rooftop-bars": "Rooftop bars",
@@ -80,6 +86,11 @@ const LABELS: Record<string, string> = {
   about: "About",
   disclaimer: "Disclaimer",
   "affiliate-disclosure": "Affiliate disclosure",
+  "full-moon-party-dates-2027": "Full Moon Party dates 2027",
+  "airport-late-arrival": "Late arrival at Chiang Mai airport",
+  "bangkok-to-hua-hin-train": "Bangkok to Hua Hin train",
+  "bangkok-to-ayutthaya-evening": "Ayutthaya for the evening",
+  "last-ferry-to-samui": "Last ferry to Koh Samui",
 };
 
 export type Crumb = { name: string; url: string };
