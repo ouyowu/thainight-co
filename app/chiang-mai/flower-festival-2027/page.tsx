@@ -114,8 +114,8 @@ export default function FlowerFestivalPage() {
       <Section title="Three evenings around the flowers">
         <Bullets>
           <li><strong>Friday: the park, then the Night Bazaar.</strong> In 2026 the opening evening at the park started at 17:00. Go at dusk, then take a short ride to Chang Klan Road.</li>
-          <li><strong>Saturday: Wualai.</strong> The Saturday Walking Street is a short walk from the park, along the south side of the moat, and runs from about 16:00 to 22:30.</li>
-          <li><strong>Sunday: the Old City.</strong> The Sunday Walking Street starts at Tha Phae Gate and runs from about 16:00 to 23:00. It is the biggest of the three, and very full after 19:00.</li>
+          <li><strong>Saturday: Wualai.</strong> The Saturday Walking Street is a short walk from the park, along the south side of the moat, and runs from about 16:00. Guides give closing times of 22:00 to 22:30.</li>
+          <li><strong>Sunday: the Old City.</strong> The Sunday Walking Street starts at Tha Phae Gate and runs from about 16:00. Guides give closing times between 22:00 and 23:00. It is the biggest of the three, and very full after 19:00.</li>
         </Bullets>
         <p>
           Days and hours for each: <A href="/chiang-mai/night-markets/">Chiang Mai night markets</A>. Saturday 6 February 2027 is also Chinese
