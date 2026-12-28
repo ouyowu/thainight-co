@@ -162,7 +162,7 @@ export default function EarlyFlightPage() {
           { href: "/bangkok/airport-after-midnight/", label: "Landing after midnight" },
           { href: "/bangkok/luggage-storage-last-night/", label: "Luggage storage for your last night" },
           { href: "/bangkok/airport/", label: "Bangkok airports to the city" },
-          { href: "/bangkok/last-train-getting-back/", label: "First and last BTS trains" },
+          { href: "/bangkok/last-train-getting-back/", label: "Last BTS trains" },
           { href: "/bangkok/mrt-last-train/", label: "Last MRT train" },
           { href: "/thailand/bar-closing-times/", label: "What time bars close" },
         ]}
