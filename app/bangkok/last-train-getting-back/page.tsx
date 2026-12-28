@@ -108,6 +108,8 @@ export default function LastTrainPage() {
 
       <Related
         links={[
+          { href: "/bangkok/airport-after-midnight/", label: "Landing after midnight" },
+          { href: "/bangkok/river-boats-last-boat/", label: "Last public river boat" },
           { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels and the last MRT" },
           { href: "/bangkok/taxi-fare/", label: "Taxi fares" },
           { href: "/bangkok/getting-around/", label: "Getting around at night" },

@@ -93,16 +93,16 @@ const CITY: [string, GuideCity, string][] = [
 
 /** First match wins. */
 const CATEGORY: [RegExp, string][] = [
-  [/songkran|new-year|full-moon-party-(dates|safety)|half-moon/, "Festivals"],
+  [/songkran|krathong|new-year|full-moon-party-(dates|safety)|half-moon/, "Festivals"],
   [/rooftop-bars|sky-bar|skywalk/, "Rooftops"],
   [/hotels|resorts|villas|where-to-stay/, "Hotels"],
   [/muay-thai|rajadamnern/, "Muay Thai"],
-  [/airport|taxi|bus|ferr|train|boat-back|getting-around|to-pattaya|ayutthaya/, "Transport"],
+  [/airport|taxi|bus|ferr|train|boat-back|last-boat|getting-around|to-pattaya|ayutthaya/, "Transport"],
   [/market|jodd-fairs|night-bazaar/, "Night markets"],
   [/cabaret|calypso|show|cruise|khantoke|carnival|sanctuary|night-activities/, "Shows"],
   [/first-|one-night/, "First-timer"],
   [/beach-clubs/, "Beach clubs"],
-  [/safety|scams|carry-passport/, "Safety"],
+  [/safety|scams|carry-passport|vaping/, "Safety"],
   [/price|budgets|minimum-spend/, "Prices"],
   [/cash|esim|alcohol|closing-times|dress-code|faq/, "Practical"],
   [/./, "Areas"],

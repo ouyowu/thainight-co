@@ -87,6 +87,7 @@ export default function WalkingStreetPage() {
 
       <Related
         links={[
+          { href: "/pattaya/koh-larn-last-ferry/", label: "Last ferry from Koh Larn" },
           { href: "/pattaya/", label: "Pattaya" },
           { href: "/pattaya/first-timer/", label: "First-timer" },
           { href: "/pattaya/areas/tree-town/", label: "Tree Town" },

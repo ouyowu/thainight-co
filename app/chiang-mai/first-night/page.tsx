@@ -151,6 +151,7 @@ export default function ChiangMaiFirstNightPage() {
 
       <Related
         links={[
+          { href: "/thailand/loy-krathong-yi-peng-2027/", label: "Loy Krathong and Yi Peng 2027" },
           { href: "/chiang-mai/airport-late-arrival/", label: "Landing at Chiang Mai airport late" },
           { href: "/chiang-mai/night-markets/", label: "All Chiang Mai night markets" },
           { href: "/chiang-mai/first-timer/", label: "Chiang Mai first-timer guide" },

@@ -107,6 +107,7 @@ export default function SafetyPage() {
 
       <Related
         links={[
+          { href: "/thailand/vaping-law-tourists/", label: "Vaping law for tourists" },
           { href: "/bangkok/last-train-getting-back/", label: "Last BTS train in Bangkok" },
           { href: "/scams/", label: "Common scams" },
           { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },

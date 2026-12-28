@@ -160,6 +160,7 @@ export default function ChiangMaiWhereToStayPage() {
 
       <Related
         links={[
+          { href: "/thailand/loy-krathong-yi-peng-2027/", label: "Loy Krathong and Yi Peng 2027" },
           { href: "/chiang-mai/luxury-hotels/", label: "Luxury hotels" },
           { href: "/chiang-mai/boutique-hotels/", label: "Boutique hotels" },
           { href: "/chiang-mai/couples-hotels/", label: "Hotels for couples" },
