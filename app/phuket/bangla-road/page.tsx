@@ -65,6 +65,7 @@ export default function BanglaRoadPage() {
 
       <Related
         links={[
+          { href: "/thailand/methanol-drink-spiking/", label: "Methanol and spiked drinks" },
           { href: "/phuket/", label: "Phuket nightlife" },
           { href: "/phuket/prices/", label: "Phuket nightlife prices" },
           { href: "/phuket/muay-thai/", label: "Bangla Boxing Stadium" },

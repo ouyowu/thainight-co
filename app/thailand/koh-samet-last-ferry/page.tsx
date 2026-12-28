@@ -109,6 +109,7 @@ export default function KohSametLastFerryPage() {
 
       <Related
         links={[
+          { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving" },
           { href: "/thailand/koh-chang-last-ferry/", label: "Last ferry to Koh Chang" },
           { href: "/pattaya/koh-larn-last-ferry/", label: "Last ferry from Koh Larn" },
           { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui" },

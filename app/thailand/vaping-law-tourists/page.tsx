@@ -99,6 +99,8 @@ export default function VapingLawPage() {
 
       <Related
         links={[
+          { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
+          { href: "/thailand/methanol-drink-spiking/", label: "Methanol and spiked drinks" },
           { href: "/safety/", label: "Night safety in Thailand" },
           { href: "/scams/", label: "Scams to know" },
           { href: "/thailand/carry-passport-night-out/", label: "Passport on a night out" },

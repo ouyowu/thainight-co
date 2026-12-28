@@ -50,7 +50,7 @@ export default function ChiangMaiPage() {
       <Section title="Practical notes">
         <Bullets>
           <li>Most venues close around 01:00–02:00; a few late spots run later.</li>
-          <li>Grab and Bolt work well; red songthaews are shared and negotiated — agree the fare first.</li>
+          <li>Grab and Bolt work well; red songthaews are shared and negotiated — agree the fare first. See <A href="/chiang-mai/getting-around-at-night/">getting around at night</A>.</li>
           <li>Many market stalls are cash only; carry 100 THB notes.</li>
           <li>Burning season (roughly Feb–Apr) brings smoke haze; check air quality before outdoor plans.</li>
           <li>Check bills in small bars around Loi Kroh Road — some pad tabs. Pay per round.</li>

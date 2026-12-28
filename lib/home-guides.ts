@@ -102,9 +102,9 @@ const CATEGORY: [RegExp, string][] = [
   [/cabaret|calypso|show|cruise|khantoke|carnival|sanctuary|night-activities/, "Shows"],
   [/first-|one-night/, "First-timer"],
   [/beach-clubs/, "Beach clubs"],
-  [/safety|scams|carry-passport|vaping/, "Safety"],
+  [/safety|scams|carry-passport|vaping|drink-|beer-photo/, "Safety"],
   [/price|budgets|minimum-spend/, "Prices"],
-  [/cash|esim|alcohol|closing-times|dress-code|faq/, "Practical"],
+  [/cash|esim|tdac|alcohol|closing-times|dress-code|faq/, "Practical"],
   [/./, "Areas"],
 ];
 

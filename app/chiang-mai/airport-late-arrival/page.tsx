@@ -137,6 +137,7 @@ export default function ChiangMaiAirportLateArrivalPage() {
       />
       <Related
         links={[
+          { href: "/thailand/arrival-card-tdac/", label: "Arrival card (TDAC): it is free" },
           { href: "/chiang-mai/first-night/", label: "Your first night in Chiang Mai" },
           { href: "/chiang-mai/where-to-stay/", label: "Where to stay in Chiang Mai" },
           { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Night train from Bangkok" },

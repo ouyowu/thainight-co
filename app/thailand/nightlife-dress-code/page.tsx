@@ -121,6 +121,7 @@ export default function NightlifeDressCodePage() {
 
       <Related
         links={[
+          { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
           { href: "/bangkok/sky-bar/", label: "Sky Bar dress code" },
           { href: "/bangkok/rooftop-bars/", label: "Bangkok rooftop bars" },
           { href: "/thailand/carry-passport-night-out/", label: "Passport on a night out" },

@@ -108,6 +108,7 @@ export default function AirportAfterMidnightPage() {
 
       <Related
         links={[
+          { href: "/thailand/arrival-card-tdac/", label: "Arrival card (TDAC): it is free" },
           { href: "/bangkok/airport/", label: "Bangkok airports to the city" },
           { href: "/bangkok/airport-to-sukhumvit-taxi-price/", label: "Suvarnabhumi taxi price" },
           { href: "/bangkok/don-mueang-to-sukhumvit-taxi-price/", label: "Don Mueang taxi price" },
