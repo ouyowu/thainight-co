@@ -130,11 +130,14 @@ export default function BangkokHuaHinTrainPage() {
         items={[
           { href: "https://www.railway.co.th/SRTTimetable/StationList", label: "State Railway of Thailand: timetable search (in Thai)", note: "Times, train numbers and estimated fares between Hua Hin and Krung Thep Aphiwat, Hua Lamphong and Thon Buri." },
           { href: "https://www.dticket.railway.co.th/", label: "State Railway of Thailand: D-Ticket", note: "The official booking site the timetable points to." },
+          { href: "https://www.cicadamarket.com/", label: "Cicada Market", note: "Days, hours and show times. The site still promotes a 2020 event. Read on 27 December 2026." },
+          { href: "https://airportpattayabus.com/airport-hua-hin/", label: "Roong Reuang Coach: Suvarnabhumi Airport and Hua Hin (in Thai)", note: "Last coach and journey time. Read on 27 December 2026." },
+          { href: "https://www.centarahotelsresorts.com/centaragrand/chbr/restaurants-and-bars", label: "Centara Grand Hua Hin: restaurants and bars", note: "Elephant Bar closes at midnight. Read on 27 December 2026." },
         ]}
       >
         <p>
           The timetable warns that times and carriages can change. Not confirmed: seats left on any date, and how
-          late the night trains usually run. Market hours come from our Hua Hin evening page.
+          late the night trains usually run.
         </p>
       </Sources>
 

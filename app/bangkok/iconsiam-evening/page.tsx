@@ -79,10 +79,12 @@ export default function IconsiamEveningPage() {
         items={[
           { href: "https://iconsiam.com/en/events-activities/the-iconic-multimedia-water-features", label: "ICONSIAM: The ICONIC Multimedia Water Features", note: "Daily at 19:00, 20:00 and 21:00; more than 400 metres." },
           { href: "https://iconsiam.com/en/getting-here", label: "ICONSIAM: Getting Here", note: "Opening hours, parking and the ways to arrive." },
+          { href: "https://www.bts.co.th/traintime-frequency/", label: "BTS: train times and frequency", note: "Last trains from Charoen Nakhon, marked approximate. Read on 27 December 2026." },
+          { href: "https://www.chatrium.com/chatriumbangkokriverside/facilities/shuttle-boat-service", label: "Chatrium Riverside: shuttle boat timetable", note: "Its ICONSIAM stops; updated 20 April 2026. Read on 27 December 2026." },
         ]}
       >
         <p>
-          The train and hotel-boat times come from the sources on our riverside boat page. Not confirmed: whether
+          Not confirmed: whether
           the show runs in heavy rain or keeps these times on event nights such as the New Year countdown.
         </p>
       </Sources>

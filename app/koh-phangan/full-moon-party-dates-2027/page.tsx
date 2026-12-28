@@ -129,11 +129,12 @@ export default function FullMoonPartyDates2027Page() {
         checked="28 December 2026"
         items={[
           { href: "https://www.fullmoonpartythailand.com/dates", label: "Official Full Moon Party: upcoming event dates", note: "All 2027 dates and weekdays, the four holiday notes, the 10 March 2026 decision and the warning that dates may change." },
+          { href: "https://www.lomprayah.com/time-table", label: "Lomprayah: timetable and booking search", note: "Boats back to Samui on 23 January 2027 and the arrival from Bangkok. Read on 27 December 2026." },
+          { href: "https://www.cocohutkohphangan.com/", label: "Cocohut Beach Resort", note: "The minimum stay around the party. Read on 27 December 2026." },
         ]}
       >
         <p>
-          Ferry times, hotel rules and alcohol-ban rules come from our own pages linked above, each with its
-          sources. Not confirmed: the entry fee and start time for 2027.
+          Sources for the alcohol-ban rules are on the 2027 page linked above. Not confirmed: the entry fee and start time for 2027.
         </p>
       </Sources>
 
