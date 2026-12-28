@@ -69,7 +69,7 @@ export default function ChiangMaiFirstTimerPage() {
       <Section title="Simple rules">
         <Bullets>
           <li>Most venues close around 01:00–02:00. Order the ride before the rush.</li>
-          <li>Grab and Bolt work. On a red songthaew, agree the fare before you sit down.</li>
+          <li>Grab and Bolt work. On a red songthaew, agree the fare before you sit down. More in <A href="/chiang-mai/getting-around-at-night/">getting around at night</A>.</li>
           <li>Many market stalls are cash only. Carry 100 THB notes.</li>
           <li>Around Loi Kroh Road, check the bill and pay per round.</li>
           <li>Bring ID. The legal drinking age in Thailand is 20.</li>

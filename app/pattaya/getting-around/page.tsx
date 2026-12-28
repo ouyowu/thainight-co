@@ -115,6 +115,7 @@ export default function PattayaGettingAroundPage() {
 
       <Related
         links={[
+          { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving" },
           { href: "/pattaya/baht-bus/", label: "Baht bus prices" },
           { href: "/pattaya/areas/", label: "Pattaya areas" },
           { href: "/pattaya/first-timer/", label: "First-timer" },

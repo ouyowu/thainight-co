@@ -351,6 +351,7 @@ export default function BangkokNewYearsEvePage() {
 
       <Related
         links={[
+          { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving" },
           { href: "/bangkok/getting-around/", label: "Getting around at night" },
           { href: "/bangkok/rooftop-bars/", label: "Rooftop bars" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise prices" },

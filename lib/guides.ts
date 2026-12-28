@@ -102,6 +102,7 @@ export const chiangMaiGuides = [
   { href: "/chiang-mai/nimman-hotels/", label: "Nimman hotels" },
   { href: "/chiang-mai/dinner-cruise/", label: "Ping River dinner cruise" },
   { href: "/chiang-mai/airport-late-arrival/", label: "Late arrival at Chiang Mai airport" },
+  { href: "/chiang-mai/getting-around-at-night/", label: "Getting around at night" },
   { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Bangkok to Chiang Mai night train" },
 ] as const;
 
@@ -149,6 +150,10 @@ export const generalGuides = [
   { href: "/thailand/koh-chang-last-ferry/", label: "Last ferry to Koh Chang" },
   { href: "/thailand/loy-krathong-yi-peng-2027/", label: "Loy Krathong and Yi Peng 2027" },
   { href: "/thailand/vaping-law-tourists/", label: "Vaping in Thailand: the law for tourists" },
+  { href: "/thailand/arrival-card-tdac/", label: "Thailand arrival card (TDAC): it is free" },
+  { href: "/thailand/scooter-drink-driving-law/", label: "Scooters: licence, helmet, drink-driving" },
+  { href: "/thailand/methanol-drink-spiking/", label: "Methanol and spiked drinks" },
+  { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
   { href: "/koh-phangan/full-moon-party-dates-2027/", label: "Full Moon Party dates 2027" },
   { href: "/koh-phangan/full-moon-party-ferries/", label: "Full Moon Party: ferries to Koh Phangan" },
   { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },

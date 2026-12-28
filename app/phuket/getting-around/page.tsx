@@ -95,6 +95,7 @@ export default function PhuketGettingAroundPage() {
 
       <Related
         links={[
+          { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving" },
           { href: "/phuket/first-timer/", label: "First-timer" },
           { href: "/phuket/last-boat-back-phi-phi/", label: "Last boat back from Phi Phi" },
           { href: "/phuket/airport-to-patong-taxi-price/", label: "Airport to Patong" },

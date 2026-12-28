@@ -107,6 +107,8 @@ export default function SafetyPage() {
 
       <Related
         links={[
+          { href: "/thailand/methanol-drink-spiking/", label: "Methanol and spiked drinks" },
+          { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving" },
           { href: "/thailand/vaping-law-tourists/", label: "Vaping law for tourists" },
           { href: "/bangkok/last-train-getting-back/", label: "Last BTS train in Bangkok" },
           { href: "/scams/", label: "Common scams" },

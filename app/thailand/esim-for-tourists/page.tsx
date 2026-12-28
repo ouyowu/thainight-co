@@ -106,6 +106,7 @@ export default function TouristEsimPage() {
 
       <Related
         links={[
+          { href: "/thailand/arrival-card-tdac/", label: "Arrival card (TDAC): it is free" },
           { href: "/cash/", label: "Cash and payments" },
           { href: "/bangkok/airport/", label: "Bangkok airport" },
           { href: "/phuket/getting-around/", label: "Getting around Phuket" },

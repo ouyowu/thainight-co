@@ -125,6 +125,7 @@ export default function FullMoonPartySafetyCostsPage() {
 
       <Related
         links={[
+          { href: "/thailand/methanol-drink-spiking/", label: "Methanol and spiked drinks" },
           { href: "/koh-phangan/full-moon-party-ferries/", label: "Ferries to Koh Phangan" },
           { href: "/koh-phangan/haad-rin-hotels/", label: "Hotels in Haad Rin" },
           { href: "/safety/", label: "Safety" },

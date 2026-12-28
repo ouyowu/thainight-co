@@ -93,6 +93,7 @@ export default function RooftopBarsPage() {
 
       <Related
         links={[
+          { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
           { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
           { href: "/bangkok/first-timer/", label: "First-timer guide" },
           { href: "/bangkok/areas/soi-11/", label: "Soi 11" },

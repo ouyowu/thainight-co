@@ -57,6 +57,7 @@ export default function NimmanPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/getting-around-at-night/", label: "Getting around Chiang Mai at night" },
           { href: "/chiang-mai/", label: "Chiang Mai nightlife" },
           { href: "/chiang-mai/old-city-nightlife/", label: "Old City bars" },
           { href: "/chiang-mai/night-markets/", label: "Night markets" },
