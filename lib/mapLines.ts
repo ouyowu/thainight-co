@@ -70,3 +70,23 @@ export const btsSilomLine: Line = [
 export const chiangMaiMoat: Line = [
   [18.7955, 98.9782], [18.7957, 98.9937], [18.7812, 98.9932], [18.7814, 98.978], [18.7955, 98.9782],
 ];
+
+/** MRT Pink Line, Yaek Pak Kret to Government Complex, and the two-station branch to Lake Muang Thong Thani. */
+export const mrtPinkLine: Line = [
+  [13.9062, 100.5054], [13.9065, 100.5156], [13.9042, 100.5293], [13.9006, 100.54], [13.8974, 100.5484], [13.8933, 100.5601],
+  [13.8908, 100.5674],
+];
+
+export const mrtPinkBranch: Line = [
+  [13.8974, 100.5484], [13.9104, 100.5443], [13.9184, 100.5456],
+];
+
+/** MRT Yellow Line, Srinagarindra 38 to Si Udom. */
+export const mrtYellowLine: Line = [
+  [13.7011, 100.6465], [13.6909, 100.6471], [13.6766, 100.6462],
+];
+
+/** MRT Blue Line, station to station, Sanam Chai to Sam Yan. */
+export const mrtBlueLineWest: Line = [
+  [13.7443, 100.4946], [13.7422, 100.5099], [13.7376, 100.5171], [13.732, 100.5301],
+];

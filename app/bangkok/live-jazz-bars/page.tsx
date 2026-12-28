@@ -146,6 +146,7 @@ export default function LiveJazzPage() {
 
       <Related
         links={[
+          { href: "/bangkok/design-week-2027/", label: "Bangkok Design Week 2027" },
           { href: "/bangkok/bar-types/", label: "Types of bars" },
           { href: "/bangkok/rooftop-bars/", label: "Rooftop bars" },
           { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels" },

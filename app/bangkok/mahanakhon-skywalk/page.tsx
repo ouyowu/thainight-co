@@ -125,6 +125,7 @@ export default function MahanakhonSkywalkPage() {
 
       <Related
         links={[
+          { href: "/bangkok/sunset-times-rooftops/", label: "Sunset times and rooftop bars" },
           { href: "/bangkok/rooftop-bars/", label: "Rooftop bars" },
           { href: "/bangkok/sky-bar/", label: "Sky Bar dress code" },
           { href: "/bangkok/one-night-plan/", label: "One-night plans" },

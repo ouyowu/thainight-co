@@ -93,6 +93,7 @@ export default function RooftopBarsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/sunset-times-rooftops/", label: "Sunset times and rooftop bars" },
           { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
           { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
           { href: "/bangkok/first-timer/", label: "First-timer guide" },

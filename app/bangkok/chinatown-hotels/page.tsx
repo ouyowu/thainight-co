@@ -111,6 +111,7 @@ export default function ChinatownHotelsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/design-week-2027/", label: "Bangkok Design Week 2027" },
           { href: "/bangkok/mrt-last-train/", label: "Last MRT train by station" },
           { href: "/bangkok/where-to-stay/", label: "Where to stay in Bangkok" },
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },

@@ -139,6 +139,7 @@ export default function JoddFairsVsAsiatiquePage() {
 
       <Related
         links={[
+          { href: "/bangkok/train-night-market/", label: "Train Night Market: Ratchada or Srinakarin" },
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret" },
           { href: "/bangkok/dinner-cruise/", label: "Dinner cruise" },

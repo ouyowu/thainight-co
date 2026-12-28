@@ -199,6 +199,7 @@ export default function ChiangMaiFirstNightPage() {
 
       <Related
         links={[
+          { href: "/chiang-mai/flower-festival-2027/", label: "Chiang Mai Flower Festival 2027" },
           { href: "/chiang-mai/getting-around-at-night/", label: "Getting around Chiang Mai at night" },
           { href: "/thailand/loy-krathong-yi-peng-2027/", label: "Loy Krathong and Yi Peng 2027" },
           { href: "/chiang-mai/airport-late-arrival/", label: "Landing at Chiang Mai airport late" },
