@@ -7,7 +7,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Motorbike Taxis at Night: Fares, Helmets, When to Say No",
+  "Bangkok Motorbike Taxis at Night: Fares, Helmets and Safety",
   "The legal fare limit for a motorbike taxi in Bangkok, how it compares with a metered taxi, how to spot a registered rider, and when to take a car instead.",
   "/bangkok/motorbike-taxi-at-night/",
 );

@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "ICONSIAM at Night: Fountain Show Times and the Last Train Home",
+  "ICONSIAM at Night: Fountain Show Times and the Last Train",
   "ICONSIAM’s fountain show runs at 19:00, 20:00 and 21:00 every day. The mall closes at 22:00 and the last useful train leaves Charoen Nakhon at 23:33.",
   "/bangkok/iconsiam-evening/",
 );

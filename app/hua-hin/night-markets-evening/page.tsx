@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Hua Hin at Night: Cicada Market, Hotel Bars, Airport Bus",
-  "What is open in Hua Hin after dark, from the venues’ own sites: Cicada Market’s days and show times, hotel bars that stay open to 23:00 or midnight, and the 18:30 last bus from Suvarnabhumi.",
+  "Hua Hin after dark, from the venues’ own sites: Cicada Market’s days and show times, hotel bars open to 23:00 or midnight, the 18:30 last bus from BKK.",
   "/hua-hin/night-markets-evening/",
 );
 

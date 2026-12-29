@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Last Ferry to Koh Samet and Back: Plan for 17:00, Not 18:00",
-  "Guides list the last Koh Samet ferry at 18:00, but booking sites stop at 17:00 and boats wait to fill. Which one to plan on, the 50 THB fare, park fee, and night speedboats.",
+  "Guides list the last Koh Samet ferry at 18:00, but booking sites stop at 17:00 and boats wait to fill. Which to plan on, the 50 THB fare and the park fee.",
   "/thailand/koh-samet-last-ferry/",
 );
 

@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bangkok to Chiang Mai Night Train: Times, Beds and Fares",
-  "Four trains with beds run from Bangkok to Chiang Mai. Compare departure times, lower and upper berth fares from the State Railway’s own timetable, and which one to book.",
+  "Four trains with beds run from Bangkok to Chiang Mai. Departure times, lower and upper berth fares from the State Railway’s timetable, and which to book.",
   "/chiang-mai/bangkok-to-chiang-mai-night-train/",
 );
 

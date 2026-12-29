@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Last MRT Train in Bangkok: Blue Line Times by Station",
-  "The last MRT Blue Line trains leave Sukhumvit at 23:42 and 23:58, Si Lom at 23:34 and 00:06. Official times by station and direction, and the earlier Purple Line cut-off.",
+  "Last MRT Blue Line trains leave Sukhumvit at 23:42 and 23:58, Si Lom at 23:34 and 00:06. Official times by station, and the earlier Purple Line cut-off.",
   "/bangkok/mrt-last-train/",
 );
 

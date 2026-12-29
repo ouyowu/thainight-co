@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Last Ferry to Koh Samui From Donsak: Times, Fares, If You Miss It",
+  "Last Ferry to Koh Samui From Donsak: Times and Fares",
   "Raja Ferry’s last boat from Donsak to Koh Samui is 19:00, 200 THB. Seatran gives two times. When your flight must land, and what to do if you miss it.",
   "/koh-samui/last-ferry-to-samui/",
 );

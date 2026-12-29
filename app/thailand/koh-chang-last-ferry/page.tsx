@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Last Ferry to Koh Chang: 18:30, From One Pier Only",
-  "The last car ferry to Koh Chang leaves Ao Thammachat at 18:30, and the last one back is 18:30 too. The 90 THB fare, the pier that has closed, and what to do if you are late.",
+  "The last car ferry to Koh Chang leaves Ao Thammachat at 18:30, and so does the last one back. The 90 THB fare, the closed pier, and what to do if late.",
   "/thailand/koh-chang-last-ferry/",
 );
 

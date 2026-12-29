@@ -50,7 +50,7 @@ export default function ChiangMaiNightMarketsPage() {
       <Section title="Tips">
         <Bullets>
           <li>Arrive before 18:00 on Sunday — by 19:30 the street is shoulder to shoulder.</li>
-          <li>Bring cash in 100 THB notes; foreign-card ATM withdrawals cost about 220 THB each.</li>
+          <li>Bring cash in 100 THB notes; foreign-card ATM withdrawals cost 250 or 350 THB each at SCB. <A href="/cash/">ATM fees</A>.</li>
           <li>Food prices are fixed; bargain only on goods, and smile.</li>
           <li>Grab home: the walking streets close to traffic, so walk to a main road for pickup.</li>
         </Bullets>

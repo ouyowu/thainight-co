@@ -6,8 +6,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Getting Around Chiang Mai at Night: Red Trucks, Grab and Bolt",
-  "There is no metro in Chiang Mai. What a red truck should cost, when Grab or Bolt is the better choice, and how to get home from Nimman, the Old City and the riverside.",
+  "Getting Around Chiang Mai at Night: Red Trucks, Grab, Bolt",
+  "There is no metro in Chiang Mai. What a red truck should cost, when Grab or Bolt is better, and how to get home from Nimman, the Old City and the river.",
   "/chiang-mai/getting-around-at-night/",
 );
 

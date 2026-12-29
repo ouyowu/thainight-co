@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Loy Krathong 2027 and Yi Peng: 13 November, Not 14",
-  "By the Thai lunar calendar, Loy Krathong 2027 is Saturday 13 November. Why many travel sites say the 14th, when to be in Chiang Mai for Yi Peng, and what to book first.",
+  "By the Thai lunar calendar, Loy Krathong 2027 is Saturday 13 November. Why many sites say the 14th, when to be in Chiang Mai for Yi Peng, what to book.",
   "/thailand/loy-krathong-yi-peng-2027/",
 );
 

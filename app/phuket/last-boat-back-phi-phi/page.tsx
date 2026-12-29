@@ -5,8 +5,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Last Boat from Phi Phi to Phuket: 17:00, and What If You Miss It",
-  "The last listed boat from Tonsai Pier to Rassada Pier is a 17:00 speedboat; most ferries finish at 14:30. All afternoon departures, prices and what to do if you miss yours.",
+  "Last Boat from Phi Phi to Phuket: 17:00, and If You Miss It",
+  "The last listed boat from Tonsai Pier to Rassada Pier is a 17:00 speedboat; most ferries finish at 14:30. Departures, prices, and what if you miss yours.",
   "/phuket/last-boat-back-phi-phi/",
 );
 

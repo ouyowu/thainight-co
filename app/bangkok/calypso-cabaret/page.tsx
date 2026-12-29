@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Calypso Cabaret Bangkok – Prices, Show Times & Getting There",
-  "Calypso Cabaret at Asiatique: the three seat prices on the operator’s site, the two nightly show times, dinner combos, the free shuttle boat and the free photos after the show.",
+  "Calypso Cabaret at Asiatique: the operator’s three seat prices, the two nightly show times, dinner combos, the free shuttle boat and photos after the show.",
   "/bangkok/calypso-cabaret/",
 );
 

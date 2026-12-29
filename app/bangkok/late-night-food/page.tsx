@@ -70,7 +70,7 @@ export default function LateNightFoodPage() {
             ["25 Degrees", "Burgers", "Pullman Bangkok Hotel G, 188 Silom Rd", "24 hours"],
             ["Namnam Pasta and Tapas", "Fresh pasta", "Silom Edge, 2 Silom Rd", "24 hours"],
             ["A Ramen", "Ramen you customise", "Samyan Mitrtown 1/F, Rama IV Rd", "24 hours"],
-            ["Malai Restaurant", "Rice soup and side dishes", "Malaysia Hotel, Soi Ngam Duphli", "24 hours"],
+            ["Malai", "Rice soup and side dishes", "Malaysia Hotel, Soi Ngam Duphli", "24 hours"],
             ["Quickie", "Burgers, fried chicken", "Eight Thonglor, Soi Thong Lo", "24 hours"],
             ["Took Lae Dee", "Fried rice, breakfasts", "Foodland Lat Phrao, 2675 Lat Phrao Rd", "24 hours"],
             ["Song Phed Phalo", "Stewed duck", "82 Lad Prao Wanghin Rd", "10:00–05:00"],

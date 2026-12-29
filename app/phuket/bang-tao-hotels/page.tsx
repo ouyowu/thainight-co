@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bang Tao Hotels, Phuket: Four Compared for Evenings Out",
-  "Four Bang Tao Beach hotels compared by what each says on its own site, with the Laguna shuttle that runs to midnight, Catch Beach Club’s hours, and how far Patong really is.",
+  "Four Bang Tao Beach hotels compared from their own sites, with the Laguna shuttle that runs to midnight, Catch Beach Club’s hours and the way to Patong.",
   "/phuket/bang-tao-hotels/",
 );
 

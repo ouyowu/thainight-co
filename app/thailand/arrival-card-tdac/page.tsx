@@ -6,8 +6,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Thailand Arrival Card (TDAC): It Is Free. Avoid the Paid Sites",
-  "Every foreign visitor must fill in the Thailand Digital Arrival Card online before landing. It is free, and you can do it within 3 days of arrival. How to spot the sites that charge.",
+  "Thailand Arrival Card (TDAC): It Is Free, Avoid Paid Sites",
+  "Foreign visitors must fill in the Thailand Digital Arrival Card online before landing. It is free, within 3 days of arrival. How to spot sites that charge.",
   "/thailand/arrival-card-tdac/",
 );
 

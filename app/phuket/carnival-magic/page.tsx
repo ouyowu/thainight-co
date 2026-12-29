@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Carnival Magic Phuket: Tickets, Open Days and How to Plan It",
-  "Carnival Magic’s own prices and timetable: the three open days, the 20:30 parade, tickets with and without the buffet, transfers, and what the two-park ticket includes.",
+  "Carnival Magic’s own prices and timetable: three open days, the 20:30 parade, tickets with and without the buffet, transfers, and the two-park ticket.",
   "/phuket/carnival-magic/",
 );
 

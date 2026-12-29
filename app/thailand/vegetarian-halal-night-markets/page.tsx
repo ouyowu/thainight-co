@@ -36,7 +36,7 @@ export default function VegetarianHalalNightMarketsPage() {
     <PageShell
       path="/thailand/vegetarian-halal-night-markets/"
       title="Vegetarian and Halal Food at Thai Night Markets"
-      opening="At a Thai night market, ask for “jay” if you are vegan and “mangsawirat” if you are vegetarian. Jay leaves out all animal products, including eggs and dairy, and also garlic and onion. Mangsawirat can still contain egg and milk. For halal, look for the certification mark on the stall, or go where halal stalls are the majority: in Bangkok that is the Ramkhamhaeng Night Market."
+      opening="At a Thai night market, ask for “jay” if you are vegan and “mangsawirat” if you are vegetarian. Jay leaves out all animal products, including eggs and dairy, and also garlic and onion. Mangsawirat can still contain egg and milk. For halal, look for the certification mark on the stall, or go where halal stalls are the core of the market: in Bangkok that is Ramkhamhaeng Night Market."
       lead="The hard part is what you cannot see. Fish sauce, shrimp paste and a shared wok matter more than the name of the dish."
     >
       <Diagram

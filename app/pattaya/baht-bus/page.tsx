@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Pattaya Baht Bus Price – Routes, Riding & Overpaying",
-  "Pattaya baht bus (songthaew) fares: 15 THB on fixed routes up to 10 km and 20 THB beyond since April 2026, vs private charter, and how not to pay charter prices.",
+  "Pattaya baht bus (songthaew) fares since April 2026: 15 THB on fixed routes up to 10 km, 20 THB beyond, and how not to pay private charter prices.",
   "/pattaya/baht-bus/",
 );
 

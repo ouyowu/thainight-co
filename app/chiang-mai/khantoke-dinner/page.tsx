@@ -7,8 +7,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Khantoke Dinner Show in Chiang Mai: Prices and How the Evening Runs",
-  "The four ticket levels at Old Chiang Mai Cultural Center, from its own booking page: what each costs for adults and children, the timetable from 18:30 to 20:30, and who each suits.",
+  "Khantoke Dinner Show in Chiang Mai: Prices and Timetable",
+  "The four khantoke tickets at Old Chiang Mai Cultural Center, from its booking page: adult and child prices, the 18:30 to 20:30 timetable, who each suits.",
   "/chiang-mai/khantoke-dinner/",
 );
 

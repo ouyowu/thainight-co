@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Can You Post a Beer Photo in Thailand? The Alcohol Ad Law",
-  "The UK and Canada both warn that posting pictures of alcohol from Thailand can be illegal. What the 2025 law says, who it targets, and how to share a night out without the risk.",
+  "The UK and Canada warn that posting pictures of alcohol from Thailand can be illegal. What the 2025 law says, who it targets, and how to avoid the risk.",
   "/thailand/beer-photo-law/",
 );
 

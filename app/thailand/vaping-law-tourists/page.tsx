@@ -5,8 +5,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Can You Vape in Thailand? The Law for Tourists, and the Fines",
-  "No. Vapes, pods, e-liquid and heat-not-burn devices are illegal in Thailand, for tourists too. The fines the UK government quotes, what to do with a vape, and how to handle a stop.",
+  "Can You Vape in Thailand? The Law and Fines for Tourists",
+  "No. Vapes, pods, e-liquid and heat-not-burn devices are illegal in Thailand, for tourists too. The fines the UK government quotes and handling a stop.",
   "/thailand/vaping-law-tourists/",
 );
 

@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bangkok Cabaret Shows with Kids: What the Theatres Say",
-  "Can children watch Calypso or Golden Dome? What each theatre’s own site says about ages, the earliest show times, seats for small children and photos afterwards.",
+  "Can children watch Calypso or Golden Dome? What each theatre’s own site says about ages, the earliest show times, seats for small children and photos.",
   "/bangkok/cabaret-with-kids/",
 );
 

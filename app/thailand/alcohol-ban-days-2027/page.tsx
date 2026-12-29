@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Thailand Alcohol Ban Days 2027: The Dates",
-  "Thailand’s 2027 alcohol-ban days: Makha Bucha 21 February, Visakha Bucha 20 May, Asalha Bucha 18 July, Buddhist Lent the day after. Which bars and hotels are exempt.",
+  "Thailand’s 2027 alcohol-ban days: Makha Bucha 21 February, Visakha Bucha 20 May, Asalha Bucha 18 July, Buddhist Lent the day after, and who is exempt.",
   "/thailand/alcohol-ban-days-2027/",
 );
 

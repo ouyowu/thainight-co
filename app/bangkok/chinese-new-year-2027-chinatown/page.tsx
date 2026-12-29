@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chinese New Year 2027 in Bangkok’s Chinatown: Date and Last MRT",
+  "Chinese New Year 2027 in Bangkok Chinatown: Date, Last MRT",
   "Chinese New Year is Saturday 6 February 2027. What is known about Yaowarat so far, which evening to go, and why your last MRT home may be 23:28.",
   "/bangkok/chinese-new-year-2027-chinatown/",
 );

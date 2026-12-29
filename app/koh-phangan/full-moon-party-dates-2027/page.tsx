@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Full Moon Party Dates 2027: All 12 Nights and Four Moved Ones",
+  "Full Moon Party Dates 2027: All 12 Nights, Four Moved",
   "The organisers’ list of 2027 Full Moon Party dates on Koh Phangan, with weekdays, the four nights moved for Buddhist holidays, and the day to arrive for each.",
   "/koh-phangan/full-moon-party-dates-2027/",
 );

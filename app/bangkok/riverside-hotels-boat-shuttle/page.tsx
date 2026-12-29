@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bangkok Riverside Hotels: Which Ones Run a Boat to the BTS",
-  "What four Bangkok riverside hotels say about their shuttle boats: where each goes, how often, and the last boat times for the one hotel that publishes a timetable.",
+  "What four Bangkok riverside hotels say about their shuttle boats: where each goes, how often, and last boats for the one that publishes a timetable.",
   "/bangkok/riverside-hotels-boat-shuttle/",
 );
 
