@@ -113,6 +113,7 @@ export default function DinnerCruisePage() {
 
       <Related
         links={[
+          { href: "/bangkok/rainy-season-evenings/", label: "Evenings in the rainy season" },
           { href: "/bangkok/river-boats-last-boat/", label: "Last public river boat" },
           { href: "/bangkok/dinner-cruise-princess-vs-chaophraya/", label: "Chao Phraya Princess vs Chaophraya Cruise" },
           { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique: show or cruise" },

@@ -40,7 +40,7 @@ export default function BangkokNightMarketsPage() {
         </Bullets>
       </Section>
       <FaqList items={[{ q: "Is Jodd Fairs still at Rama 9?", a: "No. Use Jodd Fairs Ratchada by MRT Thailand Cultural Centre. Old pins and videos are leftover." }, { q: "Do I need cash?", a: "Yes as a backup. Many stalls take Thai QR. See the cash guide for ATMs and cards." }, { q: "Which market is best for a first visit?", a: "Jodd Fairs Ratchada for food and simple MRT access; Asiatique if you want river plus a show on another night." }]} />
-      <Related links={[{ href: "/bangkok/night-activities/", label: "Night activities" }, { href: "/bangkok/dinner-cruise/", label: "Dinner cruise" }, { href: "/bangkok/areas/patpong/", label: "Patpong" }, { href: "/cash/", label: "Cash" }]} />
+      <Related links={[{ href: "/thailand/vegetarian-halal-night-markets/", label: "Vegetarian and halal at night markets" }, { href: "/bangkok/late-night-food/", label: "Food open after midnight in Bangkok" }, { href: "/bangkok/night-activities/", label: "Night activities" }, { href: "/bangkok/dinner-cruise/", label: "Dinner cruise" }, { href: "/bangkok/areas/patpong/", label: "Patpong" }, { href: "/cash/", label: "Cash" }]} />
     </PageShell>
   );
 }

@@ -150,6 +150,7 @@ export default function PattayaPricesPage() {
 
       <Related
         links={[
+          { href: "/thailand/tipping-bars-restaurants/", label: "Tipping and service charge" },
           { href: "/prices/", label: "All prices" },
           { href: "/budgets/", label: "Budgets" },
           { href: "/pattaya/first-timer/", label: "First-timer guide" },

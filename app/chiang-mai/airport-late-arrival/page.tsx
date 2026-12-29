@@ -5,8 +5,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Airport Late at Night: Taxi, Grab and the Last Bus",
-  "Landing at Chiang Mai airport in the evening? The city bus stops around 18:00 to 18:30. What a taxi or Grab costs into the Old City and Nimman, and what to do at midnight.",
+  "Chiang Mai Airport Late at Night: Taxi, Grab and Last Bus",
+  "Landing at Chiang Mai airport in the evening? The city bus stops around 18:00 to 18:30. Taxi and Grab costs to the Old City and Nimman, and late options.",
   "/chiang-mai/airport-late-arrival/",
 );
 

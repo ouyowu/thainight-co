@@ -6,8 +6,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Last Boat on the Chao Phraya: Bangkok River Boat Times by Day",
-  "Bangkok’s river boats stop early. The last Chao Phraya Express Boat from Sathorn is 19:05 on weekdays, and weekend boats finish before 18:00. Times, fares, and what to take after.",
+  "Last Boat on the Chao Phraya: Bangkok River Boat Times",
+  "Bangkok’s river boats stop early: the last Chao Phraya Express from Sathorn is 19:05 on weekdays, before 18:00 at weekends. Times, fares and what is next.",
   "/bangkok/river-boats-last-boat/",
 );
 

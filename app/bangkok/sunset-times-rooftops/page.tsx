@@ -202,6 +202,7 @@ export default function SunsetTimesPage() {
 
       <Related
         links={[
+          { href: "/bangkok/rainy-season-evenings/", label: "Evenings in the rainy season" },
           { href: "/bangkok/rooftop-bars/", label: "Bangkok rooftop bars" },
           { href: "/bangkok/mahanakhon-skywalk/", label: "Mahanakhon SkyWalk tickets" },
           { href: "/bangkok/sky-bar/", label: "Sky Bar dress code" },

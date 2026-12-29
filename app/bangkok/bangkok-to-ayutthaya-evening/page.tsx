@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok to Ayutthaya for the Evening: Last Train Back and Lit Temples",
+  "Bangkok to Ayutthaya Evening: Last Train Back, Lit Temples",
   "The last evening train from Ayutthaya to Bangkok is 21:22. Afternoon trains out, fares from 15 THB, when the temples are lit at night, and two plans that work.",
   "/bangkok/bangkok-to-ayutthaya-evening/",
 );

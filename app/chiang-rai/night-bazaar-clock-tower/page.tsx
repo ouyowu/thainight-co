@@ -8,8 +8,8 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Rai at Night: Night Bazaar, Clock Tower, Walking Street",
-  "Chiang Rai after dark by day of the week: the Night Bazaar every evening from 18:30, the Saturday and Sunday walking streets, and the clock tower light show, with how old each source is.",
+  "Chiang Rai at Night: Night Bazaar, Clock Tower, Markets",
+  "Chiang Rai after dark by day of the week: the Night Bazaar every evening from 18:30, Saturday and Sunday walking streets and the clock tower light show.",
   "/chiang-rai/night-bazaar-clock-tower/",
 );
 

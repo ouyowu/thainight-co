@@ -137,6 +137,7 @@ export default function CalypsoVsGoldenDomePage() {
 
       <Related
         links={[
+          { href: "/bangkok/siam-niramit-alternatives/", label: "Siam Niramit has closed: Thai dance shows now" },
           { href: "/bangkok/cabaret-with-kids/", label: "Cabaret shows with kids" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
           { href: "/thailand/cabaret-seats/", label: "Cabaret seats: is VIP worth it?" },

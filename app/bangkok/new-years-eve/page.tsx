@@ -61,8 +61,8 @@ const sources = [
 ];
 
 export const metadata = pageMeta(
-  "Bangkok New Year’s Eve Countdown 2027: Last Trains & Free Entry",
-  "31 December 2026 in Bangkok: BTS and MRT last trains after 2am by station, how ICONSIAM’s 2,800 free walk-in places work, and One Bangkok and centralwOrld times.",
+  "Bangkok New Year’s Eve Countdown 2027: Trains, Free Entry",
+  "31 December 2026 in Bangkok: BTS and MRT last trains after 2am by station, ICONSIAM’s 2,800 free walk-in places, One Bangkok and centralwOrld times.",
   "/bangkok/new-years-eve/",
 );
 

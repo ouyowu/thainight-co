@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Riding a Scooter in Thailand: Licence, Helmet, Drink-Driving",
-  "A car licence alone is not enough for a rental scooter in Thailand. What licence you need, the maximum fines, the drink-driving limit of 50 mg or 20 mg, and what it does to your insurance.",
+  "A car licence alone is not enough for a rental scooter in Thailand. The licence you need, maximum fines, the 50 mg or 20 mg alcohol limit, and insurance.",
   "/thailand/scooter-drink-driving-law/",
 );
 

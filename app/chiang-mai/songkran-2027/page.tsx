@@ -7,8 +7,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Chiang Mai Songkran 2027: Dates, Map and Where to Go at Night",
-  "Songkran 2027 is 13–15 April, Tuesday to Thursday. Where the water is in Chiang Mai, what moves to Nimman and Tha Phae after dark, and what is not announced yet.",
+  "Chiang Mai Songkran 2027: Dates, Map, Where to Go at Night",
+  "Songkran 2027 is 13–15 April, Tuesday to Thursday. Where the water is in Chiang Mai, what moves to Nimman and Tha Phae after dark, and what is unannounced.",
   "/chiang-mai/songkran-2027/",
 );
 

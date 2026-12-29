@@ -7,7 +7,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok Luggage Storage for a Late Flight: Who Is Open at Night",
+  "Bangkok Luggage Storage for a Late Flight: Open at Night",
   "Checked out at noon and flying after midnight? Which Bangkok luggage counters stay open all night, which close at 22:00 and what they charge.",
   "/bangkok/luggage-storage-last-night/",
 );

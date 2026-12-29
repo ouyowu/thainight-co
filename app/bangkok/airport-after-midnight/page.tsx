@@ -6,8 +6,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Landing in Bangkok After Midnight: Taxi, Last Train, What to Do",
-  "Landing late at Suvarnabhumi or Don Mueang? The trains stop at about midnight. When your plane must land to catch one, what a night taxi costs, and when to sleep by the airport.",
+  "Landing in Bangkok After Midnight: Taxi, Last Train, Options",
+  "Landing late at Suvarnabhumi or Don Mueang? Trains stop at about midnight. When you must land to catch one, night taxi costs, and when to sleep nearby.",
   "/bangkok/airport-after-midnight/",
 );
 

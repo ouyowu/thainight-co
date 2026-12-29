@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bangkok Cabaret Shows with Kids: What the Theatres Say",
-  "Can children watch Calypso or Golden Dome? What each theatre’s own site says about ages, the earliest show times, seats for small children and photos afterwards.",
+  "Can children watch Calypso or Golden Dome? What each theatre’s own site says about ages, the earliest show times, seats for small children and photos.",
   "/bangkok/cabaret-with-kids/",
 );
 
@@ -135,6 +135,7 @@ export default function CabaretWithKidsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/siam-niramit-alternatives/", label: "Siam Niramit has closed: Thai dance shows now" },
           { href: "/bangkok/calypso-vs-golden-dome/", label: "Calypso vs Golden Dome" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
           { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },

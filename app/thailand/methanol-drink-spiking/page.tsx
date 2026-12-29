@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Methanol and Spiked Drinks in Thailand: Signs and What to Do",
-  "The UK reports deaths from methanol in Thailand. What to drink and what to skip, the warning signs up to 48 hours later, and what to do if you think a drink was spiked.",
+  "The UK reports deaths from methanol in Thailand. What to drink and what to skip, warning signs up to 48 hours later, and what to do if a drink was spiked.",
   "/thailand/methanol-drink-spiking/",
 );
 

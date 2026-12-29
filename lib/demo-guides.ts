@@ -392,7 +392,7 @@ export const demoGuides: DemoGuide[] = [
     city: "Phuket",
     category: "Beach clubs",
     description:
-      "Phuket beach clubs compared: Catch, Café del Mar, XANA and Bimi — minimum spend, cocktail prices and hours.",
+      "Phuket beach clubs compared: Catch, Café del Mar, Carpe Diem and XANA. Hours, age rules and what a daybed costs.",
     image: "jomtien",
     tone: "#16343a",
   },

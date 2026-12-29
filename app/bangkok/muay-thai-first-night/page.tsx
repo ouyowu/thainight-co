@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Your First Muay Thai Night in Bangkok: What Happens",
-  "A first evening at Rajadamnern Stadium from the gate to the last bout: when to arrive, what you will see besides the fights, and what the stadium says about photos and children.",
+  "A first Muay Thai evening at Rajadamnern Stadium, gate to last bout: when to arrive, what you will see, and the stadium’s rules on photos and children.",
   "/bangkok/muay-thai-first-night/",
 );
 

@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Kata or Karon Hotels: How Far Four of Them Are From Patong",
-  "Four hotels on Karon and Kata Noi compared by what each says on its own site: minutes to Patong, minutes to the airport, and what stays open on the property after dark.",
+  "Four hotels on Karon and Kata Noi compared from their own sites: minutes to Patong, minutes to the airport, and what stays open on the property after dark.",
   "/phuket/kata-karon-hotels/",
 );
 

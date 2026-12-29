@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Corkage, Minimum Spend and “++” in Thailand, With Real Fees",
-  "Real corkage fees, cover charges and minimum spends from venues’ own pages in Bangkok, Chiang Mai, Phuket and Koh Samui, and how “++” turns 1,000 THB into 1,177.",
+  "Real corkage fees, cover charges and minimum spends from venues’ own pages in Bangkok, Chiang Mai, Phuket and Samui, and how “++” makes 1,000 THB 1,177.",
   "/thailand/corkage-minimum-spend/",
 );
 
@@ -161,6 +161,7 @@ export default function CorkageMinimumSpendPage() {
 
       <Related
         links={[
+          { href: "/thailand/tipping-bars-restaurants/", label: "Tipping and service charge" },
           { href: "/prices/", label: "Prices" },
           { href: "/cash/", label: "Cash and payments" },
           { href: "/phuket/beach-clubs/", label: "Phuket beach clubs" },

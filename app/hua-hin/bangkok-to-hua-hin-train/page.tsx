@@ -5,7 +5,7 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Bangkok to Hua Hin Train: Times, Fares and the Last Train Back",
+  "Bangkok to Hua Hin Train: Times, Fares, Last Train Back",
   "Every Bangkok to Hua Hin train with State Railway times and fares, which one reaches the night market, and why the last useful train back leaves before 15:00.",
   "/hua-hin/bangkok-to-hua-hin-train/",
 );

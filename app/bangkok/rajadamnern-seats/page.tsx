@@ -8,7 +8,7 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Rajadamnern Stadium Seats: Which Tier for a First Fight Night",
+  "Rajadamnern Stadium Seats: Which Tier for a First Fight",
   "The six seat tiers at Rajadamnern Stadium as the stadium describes them, who each one suits, how tickets work, and how to get there.",
   "/bangkok/rajadamnern-seats/",
 );

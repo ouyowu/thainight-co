@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Bangkok Rooftop Bar and Club Dress Codes, Venue by Venue",
-  "The dress, age and ID rules that Bangkok rooftop bars and clubs print on their own sites, side by side: what is banned at the door, who checks passports, and where shorts are fine.",
+  "Dress, age and ID rules that Bangkok rooftop bars and clubs print on their own sites: what is banned at the door, who checks passports, when shorts pass.",
   "/thailand/nightlife-dress-code/",
 );
 

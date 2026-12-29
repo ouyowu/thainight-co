@@ -6,8 +6,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Songkran in Pattaya 2027: Wan Lai Dates and Beach Road Closure",
-  "Pattaya’s biggest water day comes after Songkran. Wan Lai has been on 19 April, with Naklua on the 18th. What to expect in 2027, when Beach Road closes, and how to get out.",
+  "Songkran in Pattaya 2027: Wan Lai Dates, Road Closures",
+  "Pattaya’s biggest water day comes after Songkran: Wan Lai has been on 19 April, Naklua on the 18th. What to expect in 2027 and when Beach Road closes.",
   "/pattaya/songkran-wan-lai-2027/",
 );
 

@@ -104,6 +104,7 @@ export default function BangkokBarTypesPage() {
 
       <Related
         links={[
+          { href: "/bangkok/nightlife-without-alcohol/", label: "Bangkok nightlife without alcohol" },
           { href: "/bangkok/night-activities/", label: "Night activities" },
           { href: "/bangkok/prices/", label: "Bangkok prices" },
           { href: "/bangkok/one-night-plan/", label: "One night in Bangkok" },

@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Chiang Mai Dinner Cruise on the Ping River: Two Compared",
-  "Two dinner cruises on Chiang Mai’s Ping River, from the operators’ own sites: the 200 THB boat at The Riverside and the 18:30 Mae Ping cruise with hotel pick-up.",
+  "Two dinner cruises on Chiang Mai’s Ping River, from the operators’ sites: the 200 THB boat at The Riverside and the 18:30 Mae Ping cruise with pick-up.",
   "/chiang-mai/dinner-cruise/",
 );
 

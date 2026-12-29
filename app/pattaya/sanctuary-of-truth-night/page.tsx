@@ -9,8 +9,8 @@ import { photos } from "@/lib/photos";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Sanctuary of Truth at Night: Evening Tickets, Times and Rules",
-  "The evening session at Pattaya’s Sanctuary of Truth from its own site: when tickets are sold, the guided rounds by language, what it costs against the day ticket, and what to wear.",
+  "Sanctuary of Truth at Night: Evening Tickets, Times, Rules",
+  "The evening session at Pattaya’s Sanctuary of Truth from its own site: when tickets are sold, guided rounds by language, price against the day ticket.",
   "/pattaya/sanctuary-of-truth-night/",
 );
 

@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Haad Rin Hotels for the Full Moon Party: Five Compared",
-  "Five hotels in Haad Rin, Koh Phangan, compared by what each says on its own site: how far it is from the Full Moon Party beach, its pool, and whether it collects you from the pier.",
+  "Five hotels in Haad Rin, Koh Phangan, compared from their own sites: distance to the Full Moon Party beach, the pool, and whether they collect you.",
   "/koh-phangan/haad-rin-hotels/",
 );
 

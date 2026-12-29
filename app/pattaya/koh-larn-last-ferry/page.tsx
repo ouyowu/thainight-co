@@ -6,8 +6,8 @@ import { A, Bullets, Related, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
-  "Last Ferry From Koh Larn to Pattaya: 17:00 and 18:00, by Pier",
-  "The last ferry back from Koh Larn leaves Tawaen Pier at 17:00 and Na Baan Pier at 18:00. When to leave each beach, the 40 THB fare, and what to do if you miss it.",
+  "Last Ferry From Koh Larn to Pattaya: 17:00 or 18:00, by Pier",
+  "The last ferry back from Koh Larn leaves Tawaen Pier at 17:00 and Na Baan Pier at 18:00. When to leave each beach, the 40 THB fare, and if you miss it.",
   "/pattaya/koh-larn-last-ferry/",
 );
 

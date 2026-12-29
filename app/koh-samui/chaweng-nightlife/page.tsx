@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Chaweng Nightlife, Koh Samui: Beach Clubs, Bars, Muay Thai",
-  "A Chaweng night in order, from the venues’ own sites: ARKbar’s hourly fire show and free entry, CLUB SEEN’s age rules, Hush Bar until 3 am and Muay Thai on Tuesday, Friday and Sunday.",
+  "A Chaweng night from the venues’ own sites: ARKbar’s hourly fire show and free entry, CLUB SEEN’s age rules, Hush Bar until 3 am, and Muay Thai days.",
   "/koh-samui/chaweng-nightlife/",
 );
 
