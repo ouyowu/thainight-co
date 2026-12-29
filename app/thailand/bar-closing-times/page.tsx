@@ -177,6 +177,7 @@ export default function BarClosingTimesPage() {
 
       <Related
         links={[
+          { href: "/bangkok/late-night-food/", label: "Food open after midnight in Bangkok" },
           { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
           { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days 2026" },
           { href: "/thailand/alcohol-ban-days-2027/", label: "Alcohol ban days 2027" },

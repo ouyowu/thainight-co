@@ -156,6 +156,7 @@ export default function LastTrainPage() {
 
       <Related
         links={[
+          { href: "/bangkok/late-night-food/", label: "Food open after midnight in Bangkok" },
           { href: "/bangkok/impact-arena-getting-home/", label: "IMPACT Arena: last train home" },
           { href: "/bangkok/mrt-last-train/", label: "Last MRT train" },
           { href: "/bangkok/airport-after-midnight/", label: "Landing after midnight" },

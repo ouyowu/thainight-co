@@ -75,6 +75,9 @@ export default function BangkokNightActivitiesPage() {
 
       <Related
         links={[
+          { href: "/bangkok/siam-niramit-alternatives/", label: "Siam Niramit has closed: Thai dance shows now" },
+          { href: "/bangkok/nightlife-without-alcohol/", label: "Bangkok nightlife without alcohol" },
+          { href: "/bangkok/rainy-season-evenings/", label: "Evenings in the rainy season" },
           { href: "/bangkok/first-timer/", label: "First-timer" },
           { href: "/bangkok/one-night-plan/", label: "One-night plans" },
           { href: "/bangkok/bar-types/", label: "Bar types" },

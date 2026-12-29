@@ -68,6 +68,7 @@ export default function ChiangMaiNightMarketsPage() {
 
       <Related
         links={[
+          { href: "/thailand/vegetarian-halal-night-markets/", label: "Vegetarian and halal at night markets" },
           { href: "/chiang-mai/flower-festival-2027/", label: "Chiang Mai Flower Festival 2027" },
           { href: "/chiang-mai/getting-around-at-night/", label: "Getting around Chiang Mai at night" },
           { href: "/chiang-mai/khantoke-dinner/", label: "Khantoke dinner show" },

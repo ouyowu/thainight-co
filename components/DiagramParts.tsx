@@ -186,3 +186,35 @@ export function Evening({ steps }: { steps: EveningStep[] }) {
     </g>
   );
 }
+
+export type HourRow = { name: string; from: number; to: number; label: string; tone?: "yellow" | "green" | "red" };
+
+const BAR_FILL = { yellow: "var(--accent)", green: "var(--bottle)", red: "var(--tarp)" } as const;
+const clock = (hour: number) => `${String(hour % 24).padStart(2, "0")}:00`;
+
+/** Opening hours as bars on a shared clock. Hours run past 24 for after midnight. Each row is 42 units tall. */
+export function HourBars({ from, to, step, rows }: { from: number; to: number; step: number; rows: HourRow[] }) {
+  const at = (hour: number) => 28 + ((hour - from) / (to - from)) * 304;
+  const bottom = 30 + rows.length * 42;
+  const ticks = Array.from({ length: Math.floor((to - from) / step) + 1 }, (_, i) => from + i * step);
+  return (
+    <g>
+      {ticks.map((hour) => (
+        <g key={hour}>
+          <T x={at(hour)} y={18} lines={clock(hour)} ink="muted" anchor="middle" />
+          <path d={`M${at(hour)} 26V${bottom}`} stroke="var(--line)" strokeWidth={hour === 24 ? 3 : 1} />
+        </g>
+      ))}
+      {rows.map((row, i) => (
+        <g key={row.name}>
+          <T x={28} y={44 + i * 42} lines={row.name} bold />
+          <T x={332} y={44 + i * 42} lines={row.label} ink="muted" anchor="end" />
+          <rect x={at(row.from)} y={51 + i * 42} width={at(row.to) - at(row.from)} height={13} rx={3} fill={BAR_FILL[row.tone ?? "green"]} />
+        </g>
+      ))}
+    </g>
+  );
+}
+
+/** Height HourBars needs, for <Diagram height>. */
+export const hourBarsHeight = (rows: HourRow[]) => 40 + rows.length * 42;

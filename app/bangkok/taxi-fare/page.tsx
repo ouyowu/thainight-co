@@ -141,6 +141,7 @@ export default function TaxiFarePage() {
 
       <Related
         links={[
+          { href: "/bangkok/late-night-food/", label: "Food open after midnight in Bangkok" },
           { href: "/bangkok/mrt-last-train/", label: "Last MRT train by station" },
           { href: "/bangkok/airport/", label: "Airport to city" },
           { href: "/bangkok/airport-to-sukhumvit-taxi-price/", label: "Suvarnabhumi to Sukhumvit" },

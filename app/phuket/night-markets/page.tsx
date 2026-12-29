@@ -54,6 +54,7 @@ export default function PhuketNightMarketsPage() {
 
       <Related
         links={[
+          { href: "/thailand/vegetarian-halal-night-markets/", label: "Vegetarian and halal at night markets" },
           { href: "/phuket/carnival-magic/", label: "Carnival Magic tickets" },
           { href: "/phuket/", label: "Phuket nightlife" },
           { href: "/phuket/bangla-road/", label: "Bangla Road" },

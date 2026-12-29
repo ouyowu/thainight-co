@@ -139,6 +139,8 @@ export default function JoddFairsVsAsiatiquePage() {
 
       <Related
         links={[
+          { href: "/bangkok/late-night-food/", label: "Food open after midnight in Bangkok" },
+          { href: "/thailand/vegetarian-halal-night-markets/", label: "Vegetarian and halal at night markets" },
           { href: "/bangkok/train-night-market/", label: "Train Night Market: Ratchada or Srinakarin" },
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret" },

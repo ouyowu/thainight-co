@@ -102,7 +102,7 @@ export default function BangkokPricesPage() {
       <Section title="Tipping and paying">
         <Bullets>
           <li>Tipping is not required. Rounding up, or leaving 20–50 THB at a bar you liked, is normal.</li>
-          <li>Where ++ is charged, the service charge is already on the bill. No second tip is expected.</li>
+          <li>Where ++ is charged, the service charge is already on the bill. No second tip is expected. <A href="/thailand/tipping-bars-restaurants/">When you can refuse a service charge</A>.</li>
           <li>Street bars and most clubs are cash. Hotel bars and rooftops take cards.</li>
           <li>Run a tab only where you trust the venue, and check the bill against what you ordered.</li>
           <li>Carry 100s and 20s. Changing a 1,000 THB note at a small bar is slow.</li>

@@ -135,6 +135,7 @@ export default function KhantokeDinnerPage() {
 
       <Related
         links={[
+          { href: "/bangkok/siam-niramit-alternatives/", label: "Siam Niramit has closed: Thai dance shows now" },
           { href: "/chiang-mai/night-markets/", label: "Chiang Mai night markets" },
           { href: "/chiang-mai/first-night/", label: "Your first night in Chiang Mai" },
           { href: "/chiang-mai/old-city-nightlife/", label: "Old City and riverside" },

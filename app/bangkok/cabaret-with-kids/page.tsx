@@ -135,6 +135,7 @@ export default function CabaretWithKidsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/siam-niramit-alternatives/", label: "Siam Niramit has closed: Thai dance shows now" },
           { href: "/bangkok/calypso-vs-golden-dome/", label: "Calypso vs Golden Dome" },
           { href: "/bangkok/calypso-cabaret/", label: "Calypso Cabaret tickets" },
           { href: "/bangkok/asiatique-evening/", label: "An evening at Asiatique" },

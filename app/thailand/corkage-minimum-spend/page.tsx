@@ -161,6 +161,7 @@ export default function CorkageMinimumSpendPage() {
 
       <Related
         links={[
+          { href: "/thailand/tipping-bars-restaurants/", label: "Tipping and service charge" },
           { href: "/prices/", label: "Prices" },
           { href: "/cash/", label: "Cash and payments" },
           { href: "/phuket/beach-clubs/", label: "Phuket beach clubs" },

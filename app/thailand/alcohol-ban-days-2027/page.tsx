@@ -108,6 +108,7 @@ export default function AlcoholBanDays2027Page() {
       />
       <Related
         links={[
+          { href: "/bangkok/nightlife-without-alcohol/", label: "Bangkok nightlife without alcohol" },
           { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
           { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days in 2026" },
           { href: "/thailand/bar-closing-times/", label: "Bar closing times in Thailand" },
