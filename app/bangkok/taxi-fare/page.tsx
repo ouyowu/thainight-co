@@ -147,6 +147,8 @@ export default function TaxiFarePage() {
           { href: "/bangkok/don-mueang-to-sukhumvit-taxi-price/", label: "Don Mueang to Sukhumvit" },
           { href: "/pattaya/bangkok-airport-to-pattaya-taxi-price/", label: "Airport to Pattaya taxi price" },
           { href: "/cash/", label: "Cash & payments" },
+          { href: "/bangkok/motorbike-taxi-at-night/", label: "Motorbike taxis at night" },
+          { href: "/bangkok/khao-san-getting-home/", label: "Khao San Road: getting home at night" },
         ]}
       />
     </PageShell>

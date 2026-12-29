@@ -116,6 +116,8 @@ export default function SafetyPage() {
           { href: "/prices/", label: "Prices" },
           { href: "/cash/", label: "Cash & payments" },
           { href: "/budgets/", label: "Budgets" },
+          { href: "/thailand/emergency-numbers-at-night/", label: "Emergency numbers: who to call at night" },
+          { href: "/thailand/lost-passport/", label: "Lost passport: what to do" },
         ]}
       />
     </PageShell>

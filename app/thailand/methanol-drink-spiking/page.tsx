@@ -122,6 +122,7 @@ export default function DrinkSafetyPage() {
           { href: "/phuket/bangla-road/", label: "Bangla Road" },
           { href: "/bangkok/khao-san-hotels/", label: "Khao San hotels" },
           { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving" },
+          { href: "/thailand/emergency-numbers-at-night/", label: "Emergency numbers: who to call at night" },
         ]}
       />
     </PageShell>

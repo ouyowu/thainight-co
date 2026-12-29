@@ -118,6 +118,7 @@ export default function ArrivalCardPage() {
           { href: "/thailand/carry-passport-night-out/", label: "Passport on a night out" },
           { href: "/cash/", label: "Cash and cards" },
           { href: "/scams/", label: "Scams to know" },
+          { href: "/thailand/lost-passport/", label: "Lost passport: what to do" },
         ]}
       />
     </PageShell>

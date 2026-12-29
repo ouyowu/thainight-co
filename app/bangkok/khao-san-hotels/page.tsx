@@ -94,6 +94,7 @@ export default function KhaoSanHotelsPage() {
           { href: "/bangkok/muay-thai/", label: "Muay Thai tickets" },
           { href: "/bangkok/where-to-stay/", label: "Where to stay in Bangkok" },
           { href: "/bangkok/last-train-getting-back/", label: "Last train and getting back" },
+          { href: "/bangkok/khao-san-getting-home/", label: "Khao San Road: getting home at night" },
         ]}
       />
     </PageShell>

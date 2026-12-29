@@ -142,6 +142,7 @@ export default function CarryPassportPage() {
           { href: "/scams/", label: "Scams" },
           { href: "/bangkok/faq/", label: "Bangkok FAQ" },
           { href: "/thailand/esim-for-tourists/", label: "Tourist eSIM" },
+          { href: "/thailand/lost-passport/", label: "Lost passport: what to do" },
         ]}
       />
     </PageShell>

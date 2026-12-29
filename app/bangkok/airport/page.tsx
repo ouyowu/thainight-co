@@ -135,6 +135,8 @@ export default function BangkokAirportPage() {
           { href: "/bangkok/don-mueang-to-sukhumvit-taxi-price/", label: "DMK to Sukhumvit price" },
           { href: "/bangkok/first-timer/", label: "First-timer" },
           { href: "/pattaya/airport/", label: "Bangkok → Pattaya" },
+          { href: "/bangkok/early-flight-first-train/", label: "Early flight: first train or taxi" },
+          { href: "/bangkok/luggage-storage-last-night/", label: "Luggage storage for your last night" },
         ]}
       />
     </PageShell>

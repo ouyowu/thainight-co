@@ -58,6 +58,7 @@ export default function BangkokGettingAroundPage() {
           { href: "/bangkok/first-timer/", label: "First-timer" },
           { href: "/bangkok/faq/", label: "FAQ" },
           { href: "/cash/", label: "Cash" },
+          { href: "/bangkok/motorbike-taxi-at-night/", label: "Motorbike taxis at night" },
         ]}
       />
     </PageShell>

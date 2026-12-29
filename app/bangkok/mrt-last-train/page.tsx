@@ -129,6 +129,8 @@ export default function MrtLastTrainPage() {
           { href: "/bangkok/taxi-fare/", label: "Taxi fares" },
           { href: "/bangkok/areas/rca-thonglor/", label: "RCA and Thong Lo" },
           { href: "/bangkok/chinatown-hotels/", label: "Chinatown hotels" },
+          { href: "/bangkok/khao-san-getting-home/", label: "Khao San Road: getting home at night" },
+          { href: "/bangkok/early-flight-first-train/", label: "Early flight: first train or taxi" },
         ]}
       />
     </PageShell>

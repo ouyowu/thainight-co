@@ -115,6 +115,7 @@ export default function AirportAfterMidnightPage() {
           { href: "/bangkok/last-train-getting-back/", label: "Last BTS train" },
           { href: "/chiang-mai/airport-late-arrival/", label: "Landing late in Chiang Mai" },
           { href: "/bangkok/hotels-nana-asok/", label: "Sukhumvit hotels" },
+          { href: "/bangkok/early-flight-first-train/", label: "Early flight: first train or taxi" },
         ]}
       />
     </PageShell>

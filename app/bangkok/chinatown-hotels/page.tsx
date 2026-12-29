@@ -116,6 +116,7 @@ export default function ChinatownHotelsPage() {
           { href: "/bangkok/night-markets/", label: "Bangkok night markets" },
           { href: "/bangkok/last-train-getting-back/", label: "Last train and getting back" },
           { href: "/bangkok/hotels-with-rooftop-bar/", label: "Hotels with their own rooftop bar" },
+          { href: "/bangkok/live-jazz-bars/", label: "Live jazz bars by night of the week" },
         ]}
       />
     </PageShell>

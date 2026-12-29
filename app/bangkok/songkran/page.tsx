@@ -161,6 +161,7 @@ export default function BangkokSongkranPage() {
           { href: "/bangkok/areas/soi-11/", label: "Soi 11" },
           { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days" },
           { href: "/safety/", label: "Safety" },
+          { href: "/chiang-mai/songkran-2027/", label: "Songkran in Chiang Mai 2027" },
         ]}
       />
     </PageShell>
