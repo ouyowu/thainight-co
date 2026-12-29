@@ -1,7 +1,9 @@
 import { BookingBox } from "@/components/BookingBox";
+import { Diagram } from "@/components/Diagram";
+import { Evening, eveningHeight, type EveningStep } from "@/components/DiagramParts";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, LinkList, Section } from "@/components/Prose";
+import { A, Bullets, LinkList, Section, Sources } from "@/components/Prose";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -9,6 +11,16 @@ export const metadata = pageMeta(
   "First night in Phuket: Simon Cabaret or Muay Thai, then Bangla Road in Patong. Beach clubs and Old Town if you want a quieter evening.",
   "/phuket/first-timer/",
 );
+
+const evening: EveningStep[] = [
+  { time: "18:00", title: "Simon Cabaret", note: ["Shows at 18:00, 19:30 and 21:00,", "about 70 minutes each"], tone: "yellow" },
+  { time: "19:30", title: "Dinner in Patong", note: ["Bangla Road is closed to cars by now"] },
+  { time: "21:00", title: "Last bus to Phuket Town", note: ["From the Patong Beach stop, 50 baht.", "The last one to the airport is at 20:20."], tone: "green" },
+  { time: "21:30", title: "Walk Bangla Road once", note: ["Then choose a bar or a club"], tone: "yellow" },
+  { time: "00:00", title: "Shops and restaurants stop", note: ["selling alcohol"], tone: "red" },
+  { time: "01:00", title: "Last bus to Karon and Kata", note: ["Smart Bus from the PEA Patong stop,", "100 baht. The one before is at 00:15."], tone: "green" },
+  { time: "04:00", title: "Latest a licensed club may close", note: ["Ride home by Grab or Bolt"], tone: "red" },
+];
 
 export default function PhuketFirstTimerPage() {
   return (
@@ -38,12 +50,20 @@ export default function PhuketFirstTimerPage() {
       </Section>
 
       <Section title="Recommended first night plan">
+        <Diagram
+          title="Your first night in Phuket, based in Patong, hour by hour"
+          desc="18:00: Simon Cabaret. Shows at 18:00, 19:30 and 21:00, about 70 minutes each. 19:30: Dinner in Patong. Bangla Road is closed to cars by now. 21:00: Last bus to Phuket Town. From the Patong Beach stop, 50 baht. The last one to the airport is at 20:20. 21:30: Walk Bangla Road once. Then choose a bar or a club. 00:00: Shops and restaurants stop. selling alcohol. 01:00: Last bus to Karon and Kata. Smart Bus from the PEA Patong stop, 100 baht. The one before is at 00:15. 04:00: Latest a licensed club may close. Ride home by Grab or Bolt."
+          height={eveningHeight(evening)}
+          caption="The plan is our suggestion. Show and bus times were read on 29 December 2026."
+        >
+          <Evening steps={evening} />
+        </Diagram>
         <ol className="list-decimal space-y-1 pl-5">
           <li>Late afternoon — beach time, or a sunset stop if you are already on the west coast</li>
           <li>18:00–20:30 — <A href="/phuket/simon-cabaret/">Simon Cabaret</A> or <A href="/phuket/muay-thai/">Muay Thai</A></li>
           <li>Dinner in Patong, or at a <A href="/phuket/night-markets/">night market</A> if the night is a market night</li>
           <li>21:00 onward — walk <A href="/phuket/bangla-road/">Bangla Road</A> once before you pick a club</li>
-          <li>Home by Grab or Bolt, booked a couple of blocks off the pedestrian street</li>
+          <li>Home by Grab or Bolt, booked a couple of blocks off the pedestrian street. Staying in Karon or Kata? The <A href="/phuket/smart-bus-last-bus/">last Smart Bus</A> south is at 01:00</li>
         </ol>
         <p>
           Ticket prices live on the cabaret and Muay Thai pages. Drink and cover prices live on the
@@ -79,6 +99,18 @@ export default function PhuketFirstTimerPage() {
           Agoda for the whole island.
         </p>
       </Section>
+
+      <Sources
+        checked="29 December 2026"
+        items={[
+          { href: "https://www.thrillark.com/simon-cabaret-phuket-t-1139/", label: "Thrillark: Simon Cabaret tickets", note: "Daily shows at 18:00, 19:30 and 21:00, about 70 minutes. We found no working official site." },
+          { href: "https://phuketsmartbus.com/timetable", label: "Phuket Smart Bus: timetable", note: "Last buses from Patong: 01:00 to Rawai by Karon and Kata, 21:00 to Phuket Town, 20:20 to the airport." },
+          { href: "https://www.phuketsmartbus.com/payment", label: "Phuket Smart Bus: fares", note: "100 THB on the airport, Patong and Rawai route; 50 THB between Patong and the bus terminal." },
+          { href: "https://traveltriangle.com/blog/bangla-road-at-phuket/", label: "TravelTriangle: Bangla Road", note: "Closed to traffic after 18:00." },
+          { href: "https://nationthailand.com/thailand/general/40033866", label: "The Nation, 16 December 2023", note: "Registered venues in Bangkok, Phuket, Chon Buri, Chiang Mai and Koh Samui may open until 4 am." },
+          { href: "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand/", label: "Tourism Authority of Thailand, 29 May 2026", note: "General alcohol sales from 11:00 to 24:00; some venues have their own conditions." },
+        ]}
+      />
 
       <Section title="Next steps">
         <LinkList

@@ -1,8 +1,12 @@
+import { AreaPriceMethod, AreaPriceSources } from "@/components/AreaPrices";
+import { Diagram } from "@/components/Diagram";
+import { MapSketch, PriceBars } from "@/components/DiagramParts";
 import { HotelCta } from "@/components/HotelCta";
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Related, Section } from "@/components/Prose";
+import { beachRoad, pattayaCoast, secondRoad, walkingStreet } from "@/lib/mapLines";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -11,74 +15,89 @@ export const metadata = pageMeta(
   "/pattaya/where-to-stay/",
 );
 
+const prices: { name: string; feb: [number, number]; jun: [number, number] }[] = [
+  { name: "Walking Street and Central", feb: [800, 1400], jun: [800, 1400] },
+  { name: "Beach Road", feb: [1200, 1900], jun: [1100, 1800] },
+  { name: "Pratumnak", feb: [900, 2300], jun: [900, 2300] },
+  { name: "Jomtien", feb: [900, 1600], jun: [700, 2200] },
+];
+
 export default function PattayaWhereToStayPage() {
   return (
     <PageShell
       path="/pattaya/where-to-stay/"
       title="Where to Stay in Pattaya"
-      opening="For nightlife, stay in Central Pattaya near Walking Street for the strip and a cabaret, on Beach Road to keep the sand on the same walk, in Jomtien for a calmer beach evening, or on Pratumnak for the hill between both beaches. There is no ranked winner; rates were checked 13 October 2026."
+      opening="For nightlife, stay in Central Pattaya near Walking Street for the strip and a cabaret, on Beach Road to keep the sand on the same walk, in Jomtien for a calmer beach evening, or on Pratumnak for the hill between both beaches. There is no ranked winner. Room prices were read on 29 December 2026."
       lead="Stay in Central Pattaya, near Walking Street, if the night is the strip and a cabaret. Stay on Beach Road if you want the sand on the same walk. Stay in Jomtien for a beach evening. Stay on Pratumnak if you want the hill between those two beaches. There is no ranked winner."
     >
+      <Diagram
+        title="Where to stay in Pattaya: the areas on a map, with prices"
+        desc="Map of the Pattaya coast from north to south: Beach Road along Pattaya Bay, Central Pattaya behind it, Walking Street at the south end of the bay, the Pratumnak headland, then Jomtien beach. Middle half of one-night prices for 3- and 4-star places: Walking Street and Central, ฿800–1,400 on 9 February 2027 and ฿800–1,400 on 9 June 2027. Beach Road, ฿1,200–1,900 on 9 February 2027 and ฿1,100–1,800 on 9 June 2027. Pratumnak, ฿900–2,300 on 9 February 2027 and ฿900–2,300 on 9 June 2027. Jomtien, ฿900–1,600 on 9 February 2027 and ฿700–2,200 on 9 June 2027."
+        height={562}
+        caption="Map to scale; the red line is Walking Street, blue is the shore. Bars show the middle half of prices for 3- and 4-star places, one night, before tax: 9 February and 9 June 2027, read 29 December 2026."
+      >
+        <MapSketch
+          south={12.87}
+          north={12.954}
+          west={100.845}
+          east={100.905}
+          height={290}
+          scaleKm={2}
+          lines={[
+            { points: pattayaCoast, kind: "coast" },
+            { points: beachRoad, kind: "road" },
+            { points: secondRoad, kind: "road" },
+            { points: walkingStreet, kind: "strip" },
+          ]}
+          spots={[
+            { at: [12.9335, 100.8862], n: 1, label: ["Walking Street", "and Central"] },
+            { at: [12.9425, 100.8836], n: 2, label: "Beach Road", anchor: "end" },
+            { at: [12.917, 100.8665], n: 3, label: "Pratumnak", anchor: "end" },
+            { at: [12.8785, 100.8874], n: 4, label: "Jomtien" },
+            { at: [12.9262, 100.8715], label: "Walking Street", anchor: "end", dy: -4 },
+          ]}
+        />
+        <PriceBars y={314} max={4400} rows={prices} />
+      </Diagram>
+
       <Section title="Which area?">
         <PriceTable
           caption="Pattaya areas for a nightlife trip"
-          headers={["Area", "Suits", "Nightlife already on this site", "Nightly range"]}
+          headers={["Area", "Suits", "Nightlife already on this site", "3- and 4-star, one night"]}
           rows={[
             [
               "Walking Street / Central",
               "First trip, walk to the strip",
               "Walking Street, cabaret shows",
-              "About ฿800–3,500",
+              "Feb ฿800–1,400; June ฿800–1,400",
             ],
             [
               "Beach Road",
               "Beach and a walk to the south end",
               "Walking Street, baht bus",
-              "About ฿800–3,500; beachfront often from ฿1,400",
+              "Feb ฿1,200–1,900; June ฿1,100–1,800",
             ],
             [
               "Jomtien",
               "A real beach and an earlier night",
               "Jomtien beach bars",
-              "About ฿600–2,400; sea-view about ฿1,800–4,500",
+              "Feb ฿900–1,600; June ฿700–2,200",
             ],
             [
               "Pratumnak",
               "Quieter hill between the two beaches",
               "Short ride to Walking Street or Jomtien",
-              "About ฿1,200–4,500",
+              "Feb ฿900–2,300; June ฿900–2,300",
             ],
           ]}
         />
         <p className="text-sm text-muted">
-          Ranges checked 13 October 2026. They move with the date, the view and the season.
-          Confirm on the spot. Thai Night does not rank hotels and does not take payment for
+          Prices read 29 December 2026 for two dates in 2027. They move with the date, the view and the season.
+          Thai Night does not rank hotels and does not take payment for
           placement. Each button below searches Agoda for the whole of Pattaya (city 8584), not
           one soi and not one hotel.
         </p>
-        <Bullets>
-          <li>
-            <strong>Walking Street / Central.</strong> A June 2026 area table puts a Central
-            Pattaya mid-range room (Beach Road and Soi 1–15) at about ฿900–3,500, and budget
-            doubles at the Walking Street end at about ฿600–1,100 (Go To Pattaya). Another
-            neighbourhood guide lists Central Pattaya at about ฿800–3,000 (3 Day Guide).
-          </li>
-          <li>
-            <strong>Beach Road.</strong> The same two guides fold Beach Road into that central
-            band (about ฿800–3,500 and about ฿800–3,000). Go To Pattaya separately lists rooms on
-            the beachfront itself at about ฿1,400–3,000 and up.
-          </li>
-          <li>
-            <strong>Jomtien.</strong> Go To Pattaya lists a mid-range room at about ฿1,000–2,400
-            and a sea-view beachfront room at about ฿1,800–4,500. 3 Day Guide lists typical
-            Jomtien doubles at about ฿600–2,000. A sampled mid-range average for central Jomtien
-            beach hotels is about US$71 a night (TrustedTrips).
-          </li>
-          <li>
-            <strong>Pratumnak.</strong> Go To Pattaya lists a mid-range room at about ฿1,400–2,800
-            (June 2026 note). 3 Day Guide lists Pratumnak Hill at about ฿1,200–4,500.
-          </li>
-        </Bullets>
+        <AreaPriceMethod warning="We did not check New Year, Songkran or festival weekends. Expect to pay more then." />
       </Section>
 
       <Section title="Walking Street / Central">
@@ -99,8 +118,8 @@ export default function PattayaWhereToStayPage() {
           does not repeat them.
         </p>
         <p>
-          Published 2026 bands for this cluster run about ฿800–3,500 a night, with cheaper rooms
-          at the Walking Street end from about ฿600. Confirm on the spot.
+          Half of the 3- and 4-star places we read here were ฿800–1,400 a night, in February and in
+          June alike.
         </p>
         <HotelCta label="Search hotels in Pattaya" link="hotelWalkingStreet" />
       </Section>
@@ -118,8 +137,8 @@ export default function PattayaWhereToStayPage() {
           itself.
         </p>
         <p>
-          Inland and central rooms share the ฿800–3,500 band. Beachfront rooms were listed from
-          about ฿1,400. Confirm on the spot.
+          Being on the front costs a little more: ฿1,200–1,900 in February and ฿1,100–1,800 in June on
+          the same check.
         </p>
         <HotelCta label="Search hotels in Pattaya" link="hotelBeachRoad" />
       </Section>
@@ -135,8 +154,8 @@ export default function PattayaWhereToStayPage() {
           <A href="/pattaya/areas/walking-street/">Walking Street</A> if you still want the strip.
         </p>
         <p>
-          Typical doubles are published at about ฿600–2,400. A sea-view beachfront room is a
-          separate band, about ฿1,800–4,500. Confirm on the spot.
+          The same check gave ฿900–1,600 in February and ฿700–2,200 in June. We did not
+          separate sea-view rooms, so filter for one and compare.
         </p>
         <HotelCta label="Search hotels in Pattaya" link="hotelPattaya" />
       </Section>
@@ -154,8 +173,7 @@ export default function PattayaWhereToStayPage() {
           midnight.
         </p>
         <p>
-          Published ranges run about ฿1,200–4,500 a night, with a June 2026 mid-range note of
-          about ฿1,400–2,800. Confirm on the spot.
+          The same check gave ฿900–2,300 on both dates.
         </p>
         <HotelCta label="Search hotels in Pattaya" link="hotelPattaya" />
       </Section>
@@ -177,8 +195,8 @@ export default function PattayaWhereToStayPage() {
             a: "Central Pattaya, near Walking Street, if you want to walk to the strip and the cabaret theatres. Jomtien or Pratumnak if the beach matters more and you will ride in for one night.",
           },
           {
-            q: "How much is a hotel in Pattaya per night in 2026?",
-            a: "Published bands: Central and Beach Road about ฿800–3,500, with beachfront Beach Road often from ฿1,400; Jomtien about ฿600–2,400, or about ฿1,800–4,500 for a sea-view room; Pratumnak about ฿1,200–4,500. Confirm the rate for your dates.",
+            q: "How much is a hotel in Pattaya per night?",
+            a: "For 3- and 4-star places on 9 February 2027, the middle half of Agoda prices was ฿800–1,400 around Walking Street and Central, ฿1,200–1,900 on Beach Road, ฿900–1,600 in Jomtien and ฿900–2,300 on Pratumnak. Read 29 December 2026, before tax.",
           },
           {
             q: "Does the hotel button book Walking Street only?",
@@ -186,6 +204,8 @@ export default function PattayaWhereToStayPage() {
           },
         ]}
       />
+
+      <AreaPriceSources city="Pattaya" href="https://www.agoda.com/city/pattaya-th.html" />
 
       <Related
         links={[

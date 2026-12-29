@@ -1,8 +1,12 @@
+import { AreaPriceMethod, AreaPriceSources } from "@/components/AreaPrices";
+import { Diagram } from "@/components/Diagram";
+import { MapSketch, PriceBars } from "@/components/DiagramParts";
 import { HotelCta } from "@/components/HotelCta";
 import { FaqList } from "@/components/FaqList";
 import { PageShell } from "@/components/PageShell";
 import { PriceTable } from "@/components/PriceTable";
-import { A, Bullets, Related, Section } from "@/components/Prose";
+import { A, Related, Section } from "@/components/Prose";
+import { phuketCoast } from "@/lib/mapLines";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
@@ -11,6 +15,12 @@ export const metadata = pageMeta(
   "/phuket/where-to-stay/",
 );
 
+const prices: { name: string; feb: [number, number]; jun: [number, number] }[] = [
+  { name: "Patong", feb: [3000, 5900], jun: [1400, 2500] },
+  { name: "Kata and Karon", feb: [4400, 8000], jun: [1400, 3100] },
+  { name: "Phuket Old Town", feb: [1400, 2500], jun: [1000, 1700] },
+];
+
 export default function PhuketWhereToStayPage() {
   return (
     <PageShell
@@ -18,55 +28,62 @@ export default function PhuketWhereToStayPage() {
       title="Where to Stay in Phuket"
       lead="Stay in Patong if the night is Bangla Road. Stay in Kata or Karon if the beach is the trip and Bangla is one taxi away. Stay in Phuket Old Town for the Sunday market and a cheaper room, with the west-coast beaches as a ride. There is no ranked winner."
     >
+      <Diagram
+        title="Where to stay in Phuket: the areas on a map, with prices"
+        desc="Map of Phuket island. The airport is in the north-west. Patong and Bangla Road are half way down the west coast, Karon and Kata just south of it, and Phuket Old Town on the east side. Middle half of one-night prices for 3- and 4-star places: Patong, ฿3,000–5,900 on 9 February 2027 and ฿1,400–2,500 on 9 June 2027. Kata and Karon, ฿4,400–8,000 on 9 February 2027 and ฿1,400–3,100 on 9 June 2027. Phuket Old Town, ฿1,400–2,500 on 9 February 2027 and ฿1,000–1,700 on 9 June 2027."
+        height={510}
+        caption="Map to scale; small islands left out. Bars show the middle half of prices for 3- and 4-star places, one night, before tax: 9 February and 9 June 2027, read 29 December 2026."
+      >
+        <MapSketch
+          south={7.755}
+          north={8.15}
+          west={98.2}
+          east={98.5}
+          height={300}
+          scaleKm={10}
+          lines={[{ points: phuketCoast, kind: "coast", land: true }]}
+          spots={[
+            { at: [7.8936, 98.2966], n: 1, label: ["Patong,", "Bangla Road"], anchor: "end" },
+            { at: [7.832, 98.2955], n: 2, label: "Kata, Karon", anchor: "end" },
+            { at: [7.8846, 98.3921], n: 3, label: "Old Town", dx: 26 },
+            { at: [8.1101, 98.3058], label: "Airport", anchor: "end", dx: -14 },
+          ]}
+        />
+        <PriceBars y={324} max={8400} rows={prices} />
+      </Diagram>
+
       <Section title="Which area?">
         <PriceTable
           caption="Phuket areas for a nightlife trip"
-          headers={["Area", "Suits", "Nightlife already on this site", "Nightly range"]}
+          headers={["Area", "Suits", "Nightlife already on this site", "3- and 4-star, one night"]}
           rows={[
             [
               "Patong",
               "Bangla Road on foot",
               "Bangla clubs, Muay Thai, Simon Cabaret",
-              "Mid-range about ฿1,500–5,000",
+              "Feb ฿3,000–5,900; June ฿1,400–2,500",
             ],
             [
               "Kata / Karon",
               "Beach days, an earlier night",
               "Kata and Karon markets; Bangla by taxi",
-              "High-season mid-range about ฿1,800–5,000",
+              "Feb ฿4,400–8,000; June ฿1,400–3,100",
             ],
             [
               "Phuket Old Town",
               "Food, Sunday market, a lower rate",
               "Old Town night markets",
-              "Private rooms about ฿900–3,000",
+              "Feb ฿1,400–2,500; June ฿1,000–1,700",
             ],
           ]}
         />
         <p className="text-sm text-muted">
-          Ranges checked 13 October 2026. High season (roughly December–February) sits at the top
-          of these bands. Confirm on the spot. Thai Night does not rank hotels and does not take
+          Prices read 29 December 2026 for two dates in 2027. In Patong, Kata and Karon the February night cost at least twice the June one.
+          Thai Night does not rank hotels and does not take
           payment for placement. Each button below searches Agoda for the whole of Phuket (city
           16056), not one beach and not one hotel.
         </p>
-        <Bullets>
-          <li>
-            <strong>Patong.</strong> A 2026 area guide lists a high-season mid-range double at
-            about ฿1,500–3,500 (Thailand Explorer). Another 2026 guide lists Patong budget rooms
-            at about ฿600–1,500 and mid-range rooms at about ฿2,000–5,000 (Travel Guides Tip).
-          </li>
-          <li>
-            <strong>Kata / Karon.</strong> Thailand Explorer lists a high-season mid-range double
-            at about ฿2,000–4,500 in Kata and about ฿1,800–4,000 in Karon. Travel Guides Tip lists
-            Kata mid-range at about ฿2,000–4,500 and Karon mid-range at about ฿2,500–5,000.
-          </li>
-          <li>
-            <strong>Old Town.</strong> Thailand Explorer lists a mid-range double at about
-            ฿900–2,500, and boutique guesthouses in restored shophouses from about ฿900–2,000.
-            Travel Guides Tip lists Old Town budget rooms at about ฿400–1,000 and mid-range rooms
-            at about ฿1,200–3,000.
-          </li>
-        </Bullets>
+        <AreaPriceMethod warning="We did not check Christmas and New Year. Expect to pay more than on the February date." />
       </Section>
 
       <Section title="Patong">
@@ -83,8 +100,8 @@ export default function PhuketWhereToStayPage() {
           <A href="/phuket/night-markets/">Banzaan and Malin Plaza</A> are in Patong.
         </p>
         <p>
-          Mid-range rooms are published at about ฿1,500–5,000 a night across the two 2026 guides,
-          with budget rooms from about ฿600. Confirm on the spot.
+          Half of the 3- and 4-star places we read here were ฿3,000–5,900 for a night in February and
+          ฿1,400–2,500 in June.
         </p>
         <HotelCta label="Search hotels in Phuket" link="hotelPhuket" />
       </Section>
@@ -102,8 +119,8 @@ export default function PhuketWhereToStayPage() {
           mostly further north.
         </p>
         <p>
-          High-season mid-range doubles are listed at about ฿1,800–5,000 across Kata and Karon in
-          the two 2026 guides. Confirm on the spot.
+          This had the widest swing of the season: ฿4,400–8,000 in February and ฿1,400–3,100 in June on
+          the same check.
         </p>
         <HotelCta label="Search hotels in Phuket" link="hotelPhuket" />
       </Section>
@@ -120,8 +137,8 @@ export default function PhuketWhereToStayPage() {
           evenings. Bangla is a planned outing, not a stroll.
         </p>
         <p>
-          Private rooms are published at about ฿900–3,000, with some budget rooms from about ฿400.
-          Confirm on the spot.
+          The same check gave ฿1,400–2,500 in February and ฿1,000–1,700 in June, the lowest of the three
+          areas on both dates.
         </p>
         <HotelCta label="Search hotels in Phuket" link="hotelPhuket" />
       </Section>
@@ -143,8 +160,8 @@ export default function PhuketWhereToStayPage() {
             a: "Patong, if you want Bangla Road on foot. Kata or Karon if the beach comes first and you will taxi to Bangla. Phuket Old Town if the Sunday market and a lower rate matter more than the beach.",
           },
           {
-            q: "How much is a hotel in Phuket per night in 2026?",
-            a: "Published mid-range bands: Patong about ฿1,500–5,000, Kata and Karon about ฿1,800–5,000 in high season, and Old Town private rooms about ฿900–3,000. Budget rooms start lower. Confirm the rate for your dates.",
+            q: "How much is a hotel in Phuket per night?",
+            a: "For 3- and 4-star places on 9 February 2027, the middle half of Agoda prices was ฿3,000–5,900 in Patong, ฿4,400–8,000 in Kata and Karon and ฿1,400–2,500 in Phuket Old Town. On 9 June 2027 it was ฿1,400–2,500, ฿1,400–3,100 and ฿1,000–1,700. Read 29 December 2026, before tax.",
           },
           {
             q: "Does the hotel button book Patong only?",
@@ -152,6 +169,8 @@ export default function PhuketWhereToStayPage() {
           },
         ]}
       />
+
+      <AreaPriceSources city="Phuket" href="https://www.agoda.com/city/phuket-th.html" />
 
       <Related
         links={[

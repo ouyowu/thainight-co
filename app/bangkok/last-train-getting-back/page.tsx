@@ -1,3 +1,5 @@
+import { Diagram, T } from "@/components/Diagram";
+import { LineTimes } from "@/components/DiagramParts";
 import { FaqList } from "@/components/FaqList";
 import { GuidePhoto } from "@/components/GuidePhoto";
 import { PageShell } from "@/components/PageShell";
@@ -23,6 +25,29 @@ export default function LastTrainPage() {
     >
       <GuidePhoto {...photos.asokDusk} />
 
+      <Diagram
+        title="Last through BTS trains on the Sukhumvit Line, by station and direction"
+        desc="Last full-line trains. Northbound, towards Mo Chit and Khu Khot: Ekkamai 23:48, Thong Lo 23:49, Asok 23:53, Nana 23:55, Siam 00:02, Phaya Thai 00:05, Mo Chit 00:16. Southbound, towards Samrong and Kheha: Mo Chit 23:46, Phaya Thai 23:56, Siam 00:02, Nana 00:07, Asok 00:09, Thong Lo 00:13, Ekkamai 00:14. At Siam, 00:02 is the last train that connects to every station."
+        height={318}
+        caption="Find your station, then read the side for the way you are going. BTS marks these times as approximate. Read 29 December 2026."
+      >
+        <LineTimes
+          y={8}
+          up={["↑ Going north", "to Mo Chit"]}
+          down={["↓ Going south", "to Samrong"]}
+          stations={[
+            { name: "Mo Chit", up: "00:16", down: "23:46" },
+            { name: "Phaya Thai", up: "00:05", down: "23:56" },
+            { name: "Siam (change here)", up: "00:02", down: "00:02", key: true },
+            { name: "Nana", up: "23:55", down: "00:07" },
+            { name: "Asok", up: "23:53", down: "00:09" },
+            { name: "Thong Lo", up: "23:49", down: "00:13" },
+            { name: "Ekkamai", up: "23:48", down: "00:14" },
+          ]}
+        />
+        <T x={180} y={290} lines={["00:02 at Siam is the last train", "that still connects to every station."]} anchor="middle" />
+      </Diagram>
+
       <Section title="Last trains from the stations you are likely to use">
         <p>Times as published by BTS, effective from 1 January 2026. BTS marks them “approx”.</p>
         <PriceTable
@@ -45,8 +70,8 @@ export default function LastTrainPage() {
           ]}
         />
         <p>
-          BTS lists the later Silom Line trains separately from the last full-line train; we did not
-          note how far they run, so check the platform board before relying on one.
+          The later Silom Line trains also run through: 00:20 and 00:27 go to Bang Wa, and 00:09 and
+          00:01 go to National Stadium. By then the connections at Siam are partial, as below.
         </p>
         <p>
           From ICONSIAM, the Gold Line’s last train from Charoen Nakhon to Krung Thon Buri is at
@@ -72,6 +97,28 @@ export default function LastTrainPage() {
         </Bullets>
       </Section>
 
+      <Section title="First trains in the morning" id="first-trains">
+        <PriceTable
+          caption="First BTS trains, as published by BTS"
+          headers={["Station", "Northbound or to National Stadium", "Southbound or to Bang Wa"]}
+          rows={[
+            ["Ekkamai", "05:30", "05:42"],
+            ["Thong Lo", "05:32", "05:40"],
+            ["Phrom Phong", "05:34", "05:38"],
+            ["Asok", "05:36", "05:36"],
+            ["Nana", "05:38", "05:35"],
+            ["Siam (Sukhumvit Line)", "05:43", "05:29"],
+            ["Phaya Thai (Airport Rail Link)", "05:47", "05:25"],
+            ["Mo Chit", "05:57", "05:15"],
+            ["Sala Daeng (Silom Line)", "05:49", "05:37"],
+            ["Saphan Taksin (Silom Line)", "05:41", "05:44"],
+          ]}
+        />
+        <p>
+          Catching a plane? See <A href="/bangkok/early-flight-first-train/">early flight: first train or taxi</A>.
+        </p>
+      </Section>
+
       <Section title="If you have missed it">
         <Bullets>
           <li><strong>Metered taxi.</strong> The meter starts at 35 THB; <A href="/bangkok/taxi-fare/">the fares page on this site</A> has the full rates and their source. Flag a moving taxi on the main road and ask for the meter before you get in.</li>
@@ -91,17 +138,17 @@ export default function LastTrainPage() {
       <BookingBox title="Stay online" items={[{ label: "Thailand eSIM, for booking a ride after the last train", link: "esim" }]} />
 
       <Sources
-        checked="28 December 2026"
+        checked="29 December 2026"
         items={[
-          { href: "https://metro.bemplc.co.th/Fare-Calculation?lang=en", label: "MRT operator: first and last trains", note: "The two Sukhumvit times, shown for 28 December 2026." },
-          { href: "https://www.bts.co.th/traintime-frequency/", label: "BTS: train times and frequency", note: "The last-train times by station in the table, station opening hours, how often trains run late at night, and that the times are approximate." },
+          { href: "https://metro.bemplc.co.th/Fare-Calculation?lang=en", label: "MRT operator: first and last trains", note: "The two Sukhumvit times, shown for 29 December 2026." },
+          { href: "https://www.bts.co.th/eng/traintime-frequency/", label: "BTS: train times and frequency", note: "The first-train and last-train times by station, station opening hours, how often trains run late at night, and that the times are approximate." },
         ]}
       />
 
       <FaqList
         items={[
           { q: "What time is the last BTS train from Nana?", a: "About 23:55 towards Khu Khot and 00:07 towards Kheha. Later trains at about 00:10 and 00:20 go only part of the way." },
-          { q: "Does the BTS run all night?", a: "No. Stations are open 05:00 to 01:00." },
+          { q: "Does the BTS run all night?", a: "No. Stations are open 05:00 to 01:00. The first trains leave Asok at about 05:36 in both directions." },
           { q: "What about the MRT?", a: "The last Blue Line trains leave Sukhumvit at 23:58 towards Si Lom and Hua Lamphong, and at 23:42 towards Phra Ram 9 and Chatuchak Park. The MRT page has every main station." },
           { q: "Do trains run later on New Year's Eve?", a: "Operators have extended hours on New Year's Eve in the past. See the New Year's Eve page for this year's announcements." },
         ]}
@@ -109,6 +156,7 @@ export default function LastTrainPage() {
 
       <Related
         links={[
+          { href: "/bangkok/impact-arena-getting-home/", label: "IMPACT Arena: last train home" },
           { href: "/bangkok/mrt-last-train/", label: "Last MRT train" },
           { href: "/bangkok/airport-after-midnight/", label: "Landing after midnight" },
           { href: "/bangkok/river-boats-last-boat/", label: "Last public river boat" },

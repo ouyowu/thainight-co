@@ -78,7 +78,7 @@ export default function PattayaGettingAroundPage() {
 
       <Section title="Walking at night">
         <Bullets>
-          <li>Central Pattaya is compact: Soi Buakhao to Walking Street is about ten minutes on foot.</li>
+          <li>Central Pattaya is compact: the south end of Soi Buakhao to Walking Street is about ten minutes on foot.</li>
           <li>Pavements are uneven and often blocked. Watch your step rather than your phone.</li>
           <li>Beach Road after dark draws more approaches than Second Road. Neither is dangerous, but one is quieter.</li>
           <li>Crossing Second Road takes patience. There are few signalled crossings and traffic does not stop.</li>

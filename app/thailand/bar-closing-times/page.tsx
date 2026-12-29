@@ -1,3 +1,4 @@
+import { Diagram, T } from "@/components/Diagram";
 import { FaqList } from "@/components/FaqList";
 import { GuidePhoto } from "@/components/GuidePhoto";
 import { PageShell } from "@/components/PageShell";
@@ -12,6 +13,16 @@ export const metadata = pageMeta(
   "/thailand/bar-closing-times/",
 );
 
+const HOUR = 26;
+const hourAt = (hour: number) => 26 + (hour - 18) * HOUR;
+
+const closing: { who: string[]; until: number; label: string; fill: string; ink: "cream" | "dark" }[] = [
+  { who: ["Shops, and restaurants without", "an entertainment licence"], until: 24, label: "sales stop 00:00", fill: "var(--tarp)", ink: "cream" },
+  { who: ["Bars and clubs outside the", "4 am areas"], until: 26, label: "close by 02:00", fill: "var(--accent)", ink: "dark" },
+  { who: ["Licensed venues in the 4 am areas,", "and bars inside hotels"], until: 28, label: "may open until 04:00", fill: "var(--bottle)", ink: "cream" },
+  { who: ["New Year’s Eve only, licensed", "venues everywhere"], until: 30, label: "may open until 06:00", fill: "var(--bottle)", ink: "cream" },
+];
+
 export default function BarClosingTimesPage() {
   return (
     <PageShell
@@ -21,6 +32,33 @@ export default function BarClosingTimesPage() {
       lead="Being allowed to open until 4 am is a ceiling for venues that hold an entertainment licence, not a promise. Plenty of bars close earlier, and a restaurant without that licence stops serving at midnight."
     >
       <GuidePhoto {...photos.rca} />
+
+      <Diagram
+        title="How late you can be served in Thailand, by kind of place"
+        desc="Shops, and restaurants without an entertainment licence, stop selling alcohol at midnight. Bars and clubs outside the 4 am areas close by 2 am. Licensed venues in the 4 am areas, and bars inside hotels, may open until 4 am. On New Year’s Eve licensed venues everywhere may open until 6 am. The 4 am areas are: in Bangkok, Silom and Patpong, RCA and New Phetchaburi Road, and Ratchadaphisek; plus Phuket, Chon Buri including Pattaya, Chiang Mai and Koh Samui."
+        height={378}
+        caption="The legal limits, not opening hours: many places close earlier. Read 29 December 2026."
+      >
+        {[18, 20, 22, 24, 26, 28, 30].map((hour) => (
+          <g key={hour}>
+            <path d={`M${hourAt(hour)} 28V286`} stroke="var(--line)" strokeWidth={1} />
+            <T x={hourAt(hour)} y={20} lines={String(hour % 24).padStart(2, "0")} ink="muted" anchor="middle" />
+          </g>
+        ))}
+        {closing.map((row, i) => {
+          const y = 34 + i * 64;
+          return (
+            <g key={row.label}>
+              <rect x={24} y={y} width={330} height={33} fill="var(--card)" />
+              <T x={26} y={y + 12} lines={row.who} />
+              <rect x={hourAt(18)} y={y + 35} width={hourAt(row.until) - hourAt(18)} height={22} rx={4} fill={row.fill} />
+              <T x={hourAt(18) + 8} y={y + 51} lines={row.label} bold ink={row.ink} />
+            </g>
+          );
+        })}
+        <T x={26} y={308} lines="Where 4 am applies" size={14} bold ink="yellow" />
+        <T x={26} y={327} lines={["Bangkok: Silom, RCA, Ratchadaphisek only.", "Phuket, Chon Buri (Pattaya), Chiang Mai,", "Koh Samui: venues with a licence."]} />
+      </Diagram>
 
       <Section title="The three limits">
         <PriceTable
@@ -109,7 +147,7 @@ export default function BarClosingTimesPage() {
       </Section>
 
       <Sources
-        checked="27 December 2026"
+        checked="29 December 2026"
         items={[
           { href: "https://www.tatnews.org/2026/05/alcohol-sales-and-consumption-rules-updated-in-thailand/", label: "Tourism Authority of Thailand newsroom (29 May 2026)", note: "“Effective 29 May 2026, alcoholic beverages may generally be sold from 11.00 to 24.00 Hrs.”; the 14.00–17.00 period; the places with different conditions; “The legal drinking age in Thailand is 20”." },
           { href: "https://en.thairath.co.th/news/society/2936028", label: "Thairath English (28 May 2026)", note: "The articles of the notice on sales hours, with the earlier notice of 1 December 2025 repealed." },

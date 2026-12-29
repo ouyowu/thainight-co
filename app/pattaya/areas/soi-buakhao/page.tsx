@@ -122,7 +122,7 @@ export default function SoiBuakhaoPage() {
           },
           {
             q: "Is Soi Buakhao walkable from Walking Street?",
-            a: "Yes, about ten minutes. Most people drink on Soi Buakhao early and walk down later.",
+            a: "Yes, about ten minutes from its south end, and closer to half an hour from the north end. Most people drink on Soi Buakhao early and walk down later.",
           },
           {
             q: "Do Soi Buakhao bars take cards?",

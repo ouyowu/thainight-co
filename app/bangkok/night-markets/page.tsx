@@ -27,7 +27,7 @@ export default function BangkokNightMarketsPage() {
       <Section title="Patpong and the rest">
         <Bullets>
           <li><A href="/bangkok/areas/patpong/">Patpong</A> is a compact Silom market. Stay on the ground-floor stalls; skip upstairs show offers.</li>
-          <li>Train Night Market Ratchada behind Esplanade is a separate site near the same MRT. Confirm it is open before you go.</li>
+          <li>Train Night Market Ratchada, behind Esplanade near the same MRT, reopened in March 2026. Friday to Sunday is the safe choice: <A href="/bangkok/train-night-market/">Ratchada or Srinakarin</A>.</li>
           <li>Chatuchak weekend day market is not a nightlife stop.</li>
         </Bullets>
       </Section>
