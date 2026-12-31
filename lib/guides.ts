@@ -30,6 +30,8 @@ export const bangkokGuides = [
   { href: "/bangkok/nightlife-without-alcohol/", label: "Nightlife without alcohol" },
   { href: "/bangkok/rainy-season-evenings/", label: "Evenings in the rainy season" },
   { href: "/bangkok/late-night-food/", label: "Late-night food: open after midnight" },
+  { href: "/bangkok/rajamangala-stadium-getting-home/", label: "Rajamangala Stadium: getting home" },
+  { href: "/bangkok/lumpinee-one-friday-fights/", label: "ONE Friday Fights at Lumpinee" },
   { href: "/bangkok/bar-types/", label: "Bar & club types" },
   { href: "/bangkok/live-jazz-bars/", label: "Live jazz bars by night of the week" },
   { href: "/bangkok/ladies-night/", label: "Ladies night & promo nights" },
@@ -140,6 +142,7 @@ export const phuketGuides = [
   { href: "/phuket/airport-to-patong-taxi-price/", label: "Airport → Patong taxi price" },
   { href: "/phuket/bang-tao-hotels/", label: "Bang Tao hotels" },
   { href: "/phuket/kata-karon-hotels/", label: "Kata and Karon hotels" },
+  { href: "/phuket/bangkok-to-phuket-overnight/", label: "Bangkok to Phuket overnight" },
 ] as const;
 
 export const generalGuides = [
@@ -173,6 +176,9 @@ export const generalGuides = [
   { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?" },
   { href: "/thailand/tipping-bars-restaurants/", label: "Tipping and service charge" },
   { href: "/thailand/vegetarian-halal-night-markets/", label: "Vegetarian and halal at night markets" },
+  { href: "/thailand/smoking-law-bars-beaches/", label: "Smoking: bars, markets and beaches" },
+  { href: "/koh-samui/bangkok-to-samui-overnight-train/", label: "Bangkok to Koh Samui overnight" },
+  { href: "/thailand/bangkok-to-koh-tao-overnight/", label: "Bangkok to Koh Tao overnight" },
   { href: "/koh-phangan/full-moon-party-dates-2027/", label: "Full Moon Party dates 2027" },
   { href: "/koh-phangan/full-moon-party-ferries/", label: "Full Moon Party: ferries to Koh Phangan" },
   { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },

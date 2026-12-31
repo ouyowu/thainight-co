@@ -112,6 +112,7 @@ export default function BangkokChiangMaiNightTrainPage() {
       />
       <Related
         links={[
+          { href: "/koh-samui/bangkok-to-samui-overnight-train/", label: "Bangkok to Koh Samui overnight" },
           { href: "/chiang-mai/first-night/", label: "Your first night in Chiang Mai" },
           { href: "/chiang-mai/first-timer/", label: "Chiang Mai for first-timers" },
           { href: "/chiang-mai/where-to-stay/", label: "Where to stay in Chiang Mai" },

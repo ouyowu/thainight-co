@@ -148,6 +148,7 @@ export default function MrtLastTrainPage() {
 
       <Related
         links={[
+          { href: "/bangkok/rajamangala-stadium-getting-home/", label: "Rajamangala Stadium: getting home" },
           { href: "/bangkok/impact-arena-getting-home/", label: "IMPACT Arena: last train home" },
           { href: "/bangkok/last-train-getting-back/", label: "Last BTS train" },
           { href: "/bangkok/river-boats-last-boat/", label: "Last river boat" },

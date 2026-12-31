@@ -135,6 +135,7 @@ export default function PhuketAirportPatongPage() {
 
       <Related
         links={[
+          { href: "/phuket/bangkok-to-phuket-overnight/", label: "Bangkok to Phuket overnight" },
           { href: "/thailand/arrival-card-tdac/", label: "Arrival card (TDAC): it is free" },
           { href: "/phuket/bangla-road/", label: "Bangla Road" },
           { href: "/phuket/where-to-stay/", label: "Where to stay in Phuket" },

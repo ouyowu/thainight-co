@@ -68,6 +68,10 @@ export default function MuayThaiBangkokPage() {
             ["ONE Lumpinee (Friday)", "Cat 3 / Cat 2 / Cat 1 / Ringside", "1,000 / 2,000 / 2,750 / 3,500"],
           ]}
         />
+        <p>
+          ONE’s Friday nights at Lumpinee restart on 22 January 2027 with new prices. They are on{" "}
+          <A href="/bangkok/lumpinee-one-friday-fights/">ONE Friday Fights at Lumpinee</A>.
+        </p>
         <p>Online booking platforms often sell below door price; the official Rajadamnern site adds a small card fee.</p>
         <CheckedNote />
       </Section>

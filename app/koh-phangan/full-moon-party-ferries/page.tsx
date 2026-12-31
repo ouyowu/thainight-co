@@ -155,6 +155,7 @@ export default function FullMoonPartyFerriesPage() {
 
       <Related
         links={[
+          { href: "/koh-samui/bangkok-to-samui-overnight-train/", label: "Bangkok to Samui and Koh Phangan overnight" },
           { href: "/koh-phangan/full-moon-party-dates-2027/", label: "Full Moon Party dates 2027" },
           { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs" },
           { href: "/koh-phangan/haad-rin-hotels/", label: "Hotels in Haad Rin" },

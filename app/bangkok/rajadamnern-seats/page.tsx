@@ -146,6 +146,7 @@ export default function RajadamnernSeatsPage() {
 
       <Related
         links={[
+          { href: "/bangkok/lumpinee-one-friday-fights/", label: "ONE Friday Fights at Lumpinee" },
           { href: "/bangkok/muay-thai/", label: "Muay Thai tickets in Bangkok" },
           { href: "/bangkok/muay-thai-first-night/", label: "Your first Muay Thai night" },
           { href: "/bangkok/areas/khao-san/", label: "Khao San Road, a short ride away" },
