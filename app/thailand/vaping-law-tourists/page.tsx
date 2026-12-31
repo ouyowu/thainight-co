@@ -74,7 +74,7 @@ export default function VapingLawPage() {
         <p>
           Cigarettes are legal, but where you light one matters. The UK’s advice is that smoking in public places is illegal, with a fine of up
           to 5,000 THB. Look for the marked smoking area outside a bar or club and ask the staff. Do not smoke on a beach unless a sign shows a
-          smoking area.
+          smoking area. Place by place: <A href="/thailand/smoking-law-bars-beaches/">smoking in bars, markets and on beaches</A>.
         </p>
       </Section>
 

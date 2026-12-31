@@ -125,6 +125,7 @@ export default function MuayThaiFirstNightPage() {
 
       <Related
         links={[
+          { href: "/bangkok/lumpinee-one-friday-fights/", label: "ONE Friday Fights at Lumpinee" },
           { href: "/bangkok/rajadamnern-seats/", label: "Rajadamnern seats: which tier" },
           { href: "/bangkok/muay-thai/", label: "Muay Thai tickets in Bangkok" },
           { href: "/bangkok/areas/khao-san/", label: "Khao San Road" },

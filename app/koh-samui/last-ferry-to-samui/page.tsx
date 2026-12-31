@@ -128,6 +128,7 @@ export default function LastFerryToSamuiPage() {
       />
       <Related
         links={[
+          { href: "/koh-samui/bangkok-to-samui-overnight-train/", label: "Bangkok to Koh Samui overnight" },
           { href: "/thailand/koh-chang-last-ferry/", label: "Last ferry to Koh Chang" },
           { href: "/koh-samui/chaweng-nightlife/", label: "Chaweng nightlife" },
           { href: "/koh-samui/where-to-stay/", label: "Where to stay on Koh Samui" },

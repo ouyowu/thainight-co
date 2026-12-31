@@ -31,6 +31,7 @@ const rules: Guide[] = [
   { href: "/thailand/alcohol-ban-days-2026/", label: "Alcohol ban days 2026", answer: "The dates for the year now ending." },
   { href: "/thailand/beer-photo-law/", label: "Can you post a beer photo?", answer: "Taking it is not the problem. Posting it may be." },
   { href: "/thailand/vaping-law-tourists/", label: "Vaping", answer: "Illegal, for tourists too." },
+  { href: "/thailand/smoking-law-bars-beaches/", label: "Smoking", answer: "Banned in bars and night markets. Beaches are less clear." },
   { href: "/thailand/scooter-drink-driving-law/", label: "Scooters and drink-driving", answer: "A car licence alone does not cover a scooter." },
 ];
 
@@ -70,6 +71,8 @@ const islands: Guide[] = [
   { href: "/thailand/koh-samet-last-ferry/", label: "Last ferry to Koh Samet", answer: "Plan for 17:00, not 18:00." },
   { href: "/thailand/koh-chang-last-ferry/", label: "Last ferry to Koh Chang", answer: "18:30, from one pier only." },
   { href: "/koh-samui/last-ferry-to-samui/", label: "Last ferry to Koh Samui", answer: "19:00 from Donsak with Raja Ferry." },
+  { href: "/koh-samui/bangkok-to-samui-overnight-train/", label: "Bangkok to Koh Samui overnight", answer: "Train at 19:50, on the island at 11:45." },
+  { href: "/thailand/bangkok-to-koh-tao-overnight/", label: "Bangkok to Koh Tao overnight", answer: "Train or bus to Chumphon, ashore at 08:45." },
   { href: "/koh-phangan/full-moon-party-ferries/", label: "Ferries to the Full Moon Party", answer: "From Samui, Donsak, Surat Thani and Chumphon." },
   { href: "/koh-phangan/full-moon-party-safety-costs/", label: "Full Moon Party: safety and costs", answer: "What two governments warn about." },
   { href: "/koh-phangan/haad-rin-hotels/", label: "Haad Rin hotels", answer: "How far each one is from the party beach." },

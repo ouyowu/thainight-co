@@ -196,6 +196,7 @@ export default function ImpactArenaPage() {
 
       <Related
         links={[
+          { href: "/bangkok/rajamangala-stadium-getting-home/", label: "Rajamangala Stadium: getting home" },
           { href: "/bangkok/last-train-getting-back/", label: "Last BTS by station" },
           { href: "/bangkok/mrt-last-train/", label: "Last MRT by station" },
           { href: "/bangkok/taxi-fare/", label: "Bangkok taxi fares" },

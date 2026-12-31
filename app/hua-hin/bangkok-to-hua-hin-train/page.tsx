@@ -151,6 +151,7 @@ export default function BangkokHuaHinTrainPage() {
       />
       <Related
         links={[
+          { href: "/thailand/bangkok-to-koh-tao-overnight/", label: "Bangkok to Koh Tao overnight" },
           { href: "/hua-hin/night-markets-evening/", label: "Hua Hin in the evening" },
           { href: "/chiang-mai/bangkok-to-chiang-mai-night-train/", label: "Night train to Chiang Mai" },
           { href: "/pattaya/bangkok-to-pattaya/", label: "Bangkok to Pattaya" },
