@@ -24,14 +24,14 @@ export default function ChiangMaiNightMarketsPage() {
           headers={["Market", "When", "Best for"]}
           rows={[
             ["Sunday Walking Street (Ratchadamnoen Rd, from Tha Phae Gate)", "Sun ~16:00–23:00", "Biggest: crafts, food, street music"],
-            ["Wualai Saturday Walking Street (south of the moat)", "Sat ~16:00–22:30", "Silverwork, ceramics, textiles"],
+            ["Wualai Saturday Walking Street (south of the moat)", "Sat ~16:00–22:00", "Silverwork, ceramics, textiles"],
             ["Night Bazaar (Chang Klan Rd)", "Daily ~17:00–24:00", "Souvenirs, food courts"],
             ["Anusarn Market (south end of Chang Klan)", "Daily ~17:00–24:00", "Seafood and Thai food court"],
             ["Chang Phueak Gate market", "Daily ~17:00–24:00", "Local food; famous khao soi"],
             ["Chiang Mai Gate market", "Daily, morning and ~18:00–24:00", "Cheap local dinners"],
           ]}
         />
-        <CheckedNote what="Days and hours" />
+        <CheckedNote what="Days and hours" month="January 2027" />
         <p className="mt-3">
           Going on to Chiang Rai? Its bazaar, weekend streets and clock tower show are on{" "}
           <A href="/chiang-rai/night-bazaar-clock-tower/">Chiang Rai at night</A>.

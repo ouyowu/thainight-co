@@ -26,12 +26,12 @@ export default function Soi11RooftopsPage() {
           rows={[
             ["Above Eleven (Fraser Suites)", "Soi 11 · ~6 min from BTS Nana", "33rd–34th · ~18:00–02:00", "Japanese-Peruvian food, cocktails; book ahead"],
             ["Pastel Rooftop (Aira Hotel)", "Soi 11 · ~3 min from BTS Nana", "22nd · ~17:00–01:00", "Pretty sunset spot, easy first stop"],
-            ["Spectrum (Hyatt Regency)", "Soi 13 · direct from BTS Nana", "29th–30th · ~17:30–24:00", "Live music, polished"],
+            ["Spectrum (Hyatt Regency)", "Soi 13 · direct from BTS Nana", "29th–30th · ~17:30–01:00", "Live music, polished"],
             ["RedSquare (Novotel Sukhumvit 4)", "Soi 4 · ~4 min from BTS Nana", "25th · ~18:00–01:00", "More affordable"],
-            ["Belga (Sofitel Sukhumvit)", "Sukhumvit Rd, Nana–Asok", "32nd · ~17:00–24:00", "Belgian beers, relaxed"],
+            ["Belga (Sofitel Sukhumvit)", "Sukhumvit Rd, Nana–Asok", "32nd · ~17:00–01:00", "Belgian beers, relaxed"],
           ]}
         />
-        <CheckedNote what="Hours and prices" />
+        <CheckedNote what="Hours and prices" month="January 2027" />
       </Section>
 
       <Section title="What a drink costs">
