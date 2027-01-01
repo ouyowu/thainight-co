@@ -93,10 +93,16 @@ export function Sources({
 }
 
 /** Shown near price tables so readers know how fresh the numbers are. */
-export function CheckedNote({ what = "Prices" }: { what?: string }) {
+export function CheckedNote({
+  what = "Prices",
+  month = "October 2026",
+}: {
+  what?: string;
+  month?: string;
+}) {
   return (
     <p className="text-sm text-muted">
-      {what} checked October 2026 against operator pages, booking platforms and recent visitor
+      {what} checked {month} against operator pages, booking platforms and recent visitor
       reports. They change — confirm before you pay.
     </p>
   );
